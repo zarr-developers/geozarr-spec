@@ -1,0 +1,25 @@
+== Core
+
+The Core requirements class defines the minimum for a GeoZarr dataset: a Zarr version 3 hierarchy that declares the conventions that it uses and that has at least one array with a coordinate reference system.
+
+include::../requirements/requirements_class_core.adoc[]
+
+[NOTE]
+====
+EDITOR'S NOTE (Zarr version): This draft covers Zarr version 3 only. The schemas of the three conventions describe `zarr.json` documents (`zarr_format`, `node_type`, `attributes`). This differs from https://github.com/zarr-developers/geozarr-spec/issues/108[issue 108], which says "Zarr v2 or v3".
+====
+
+[NOTE]
+====
+EDITOR'S NOTE (minimum content): `/req/core/minimum` follows the proposal in https://github.com/zarr-developers/geozarr-spec/issues/87[issue 87]: `proj` is necessary, and `spatial` too for data with two or more dimensions. Two consequences to confirm: a hierarchy that uses `spatial` without `proj` (data with no coordinate reference system) or only `multiscales` is not a GeoZarr dataset, although each convention permits it; and "two or more dimensions" counts all dimensions of the array, which includes arrays such as (time, station).
+====
+
+[NOTE]
+====
+EDITOR'S NOTE (open question 2, version identification): A declaration with only the `uuid` is valid, but it does not say which version of the convention the data uses, because the UUID is the same for all versions. Options: (a) accept this, as the Zarr Conventions Specification does; (b) require `schema_url` or `spec_url` for a GeoZarr 1.0 conformance claim. This draft has (a).
+====
+
+[NOTE]
+====
+EDITOR'S NOTE (open question 3): https://github.com/zarr-developers/geozarr-spec/issues/108[Issue 108] lists a class "Full GeoZarr" (`proj` + `spatial`, "consistent between conventions"). This draft does not define it: `/req/core/minimum` gives the same result, and "consistent" has no test.
+====
