@@ -1,0 +1,7 @@
+== GeoZarr dataset
+
+The GeoZarr dataset requirements class defines the minimum for a GeoZarr dataset: a hierarchy that conforms to the Core requirements class and that has at least one array with a coordinate reference system.
+
+include::../requirements/requirements_class_dataset.adoc[]
+
+NOTE: A hierarchy that uses `spatial` without `proj` (data with no coordinate reference system), or only `multiscales`, can conform to those conventions, but it is not a GeoZarr dataset. "Two or more dimensions" counts all dimensions of the array.

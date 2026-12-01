@@ -47,25 +47,3 @@ For each such object, verify that `uuid`, `schema_url` and `spec_url`, where pre
 --
 =====
 ====
-
-[[ats_core_minimum]]
-[abstract_test]
-====
-[%metadata]
-label:: /conf/core/minimum
-subject:: /req/core/minimum
-test-purpose:: Verify that the hierarchy has at least one array with a coordinate reference system.
-
-[.component,class=test method]
-=====
-[.component,class=step]
---
-Find the arrays that pass the abstract tests of the conformance class "Proj". Verify that there is at least one.
---
-
-[.component,class=step]
---
-For each of these arrays that has two or more dimensions, verify that it passes the abstract tests of the conformance class "Spatial".
---
-=====
-====

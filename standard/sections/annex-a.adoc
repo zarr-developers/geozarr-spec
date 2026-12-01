@@ -1,3 +1,9 @@
 == Abstract Test Suite
 
 include::../abstract_tests/ATS_class_core.adoc[]
+
+include::../abstract_tests/ATS_class_proj.adoc[]
+
+include::../abstract_tests/ATS_class_spatial.adoc[]
+
+include::../abstract_tests/ATS_class_dataset.adoc[]

@@ -1,0 +1,23 @@
+[[rc_proj]]
+[requirement,type="class",id="http://www.opengis.net/spec/geozarr/1.0/req/proj",obligation="requirement"]
+====
+[%metadata]
+target-type:: Zarr array
+dependency:: http://www.opengis.net/spec/geozarr/1.0/req/core
+dependency:: Zarr convention `proj`, tag `v1.0` (https://github.com/zarr-conventions/proj/blob/v1.0/README.md)
+
+[requirement,type="general",label="/req/proj/crs"]
+======
+The attributes of the array, or the attributes of its parent group, SHALL contain one or more of the properties `proj:code`, `proj:wkt2` and `proj:projjson`, as the clauses "Properties" and "Inheritance Model" of the `proj` convention specify.
+======
+
+[requirement,type="general",label="/req/proj/values"]
+======
+Each of the properties `proj:code`, `proj:wkt2` and `proj:projjson` that is present SHALL have a value as the clause of the `proj` convention with the name of the property specifies.
+======
+
+[requirement,type="general",label="/req/proj/schema"]
+======
+The `zarr.json` document that contains these properties SHALL be valid against the schema of the `proj` convention that <<table-convention-identifiers>> gives.
+======
+====

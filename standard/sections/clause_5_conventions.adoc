@@ -28,18 +28,10 @@ The normative statements of each convention stay in the convention text. This St
 |`https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md`
 |===
 
-[NOTE]
-====
-EDITOR'S NOTE: The tags do not exist yet. They are planned after the SWG meeting of 10 December 2026. The tag name `v1.0` is a proposal (see https://github.com/zarr-developers/geozarr-spec/issues/102[issue 102]).
-====
+NOTE: The tags are planned for December 2026, after the SWG meeting of 10 December. The URLs of <<table-convention-identifiers>> resolve from that date.
 
 === Requirement keywords
 
 This Standard uses the keywords SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY as described in OGC Policy Directive 49.
 
 The convention texts use the keywords MUST, MUST NOT, SHOULD, SHOULD NOT and MAY as described in RFC 2119. In this Standard, MUST in a convention text has the same meaning as SHALL, and MUST NOT has the same meaning as SHALL NOT.
-
-[NOTE]
-====
-EDITOR'S NOTE (open question 1, https://github.com/zarr-developers/geozarr-spec/issues/109[issue 109]): Is this equivalence statement sufficient for OGC, or must the convention texts change to SHALL? Proposal: the statement is sufficient. The conventions keep MUST because they are also used outside OGC.
-====
