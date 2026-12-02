@@ -21,7 +21,12 @@ include::sections/clause_7_proj.adoc[]
 
 include::sections/clause_8_spatial.adoc[]
 
+include::sections/clause_9_multiscales.adoc[]
+
 include::sections/clause_10_dataset.adoc[]
 
 [appendix,obligation="normative"]
 include::sections/annex-a.adoc[]
+
+[appendix,obligation="informative"]
+include::sections/annex-b.adoc[]

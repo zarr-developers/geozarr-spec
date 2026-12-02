@@ -2,8 +2,10 @@
 [conformance_class]
 ====
 [%metadata]
-label:: http://www.opengis.net/spec/geozarr/1.0/conf/spatial
-subject:: Requirements Class "Spatial"
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/spatial
+target:: http://www.opengis.net/spec/geozarr/1.0/req/spatial
+conformance-test:: /conf/spatial/dimensions
+conformance-test:: /conf/spatial/transform
 classification:: Target Type:Zarr array
 ====
 
@@ -13,8 +15,9 @@ classification:: Target Type:Zarr array
 [abstract_test]
 ====
 [%metadata]
-label:: /conf/spatial/dimensions
-subject:: /req/spatial/dimensions, /req/spatial/schema
+identifier:: /conf/spatial/dimensions
+target:: /req/spatial/dimensions
+target:: /req/spatial/schema
 test-purpose:: Verify that the two horizontal dimensions of the array are identified.
 
 [.component,class=test method]
@@ -40,8 +43,9 @@ Validate each `zarr.json` document that was read against the schema of the `spat
 [abstract_test]
 ====
 [%metadata]
-label:: /conf/spatial/transform
-subject:: /req/spatial/transform, /req/spatial/multiscales
+identifier:: /conf/spatial/transform
+target:: /req/spatial/transform
+target:: /req/spatial/multiscales
 test-purpose:: Verify that the array has a transform from array indices to coordinates.
 
 [.component,class=test method]

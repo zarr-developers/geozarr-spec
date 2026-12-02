@@ -2,8 +2,9 @@
 [conformance_class]
 ====
 [%metadata]
-label:: http://www.opengis.net/spec/geozarr/1.0/conf/proj
-subject:: Requirements Class "Proj"
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/proj
+target:: http://www.opengis.net/spec/geozarr/1.0/req/proj
+conformance-test:: /conf/proj/crs
 classification:: Target Type:Zarr array
 ====
 
@@ -13,8 +14,10 @@ classification:: Target Type:Zarr array
 [abstract_test]
 ====
 [%metadata]
-label:: /conf/proj/crs
-subject:: /req/proj/crs, /req/proj/values, /req/proj/schema
+identifier:: /conf/proj/crs
+target:: /req/proj/crs
+target:: /req/proj/values
+target:: /req/proj/schema
 test-purpose:: Verify that the array has a coordinate reference system that the `proj` convention gives.
 
 [.component,class=test method]

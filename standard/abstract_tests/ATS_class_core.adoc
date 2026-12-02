@@ -2,8 +2,10 @@
 [conformance_class]
 ====
 [%metadata]
-label:: http://www.opengis.net/spec/geozarr/1.0/conf/core
-subject:: Requirements Class "Core"
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/core
+target:: http://www.opengis.net/spec/geozarr/1.0/req/core
+conformance-test:: /conf/core/zarr
+conformance-test:: /conf/core/declaration
 classification:: Target Type:Zarr hierarchy
 ====
 
@@ -13,8 +15,8 @@ classification:: Target Type:Zarr hierarchy
 [abstract_test]
 ====
 [%metadata]
-label:: /conf/core/zarr
-subject:: /req/core/zarr
+identifier:: /conf/core/zarr
+target:: /req/core/zarr
 test-purpose:: Verify that the hierarchy is a Zarr version 3 hierarchy.
 
 [.component,class=test method]
@@ -30,8 +32,9 @@ Open the root of the hierarchy with a Zarr version 3 implementation. Verify that
 [abstract_test]
 ====
 [%metadata]
-label:: /conf/core/declaration
-subject:: /req/core/declaration, /req/core/version
+identifier:: /conf/core/declaration
+target:: /req/core/declaration
+target:: /req/core/version
 test-purpose:: Verify that each node declares the GeoZarr conventions that it uses, with the identifiers of the tag `v1.0`.
 
 [.component,class=test method]

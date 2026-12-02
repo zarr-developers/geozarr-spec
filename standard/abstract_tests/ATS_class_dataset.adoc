@@ -2,8 +2,9 @@
 [conformance_class]
 ====
 [%metadata]
-label:: http://www.opengis.net/spec/geozarr/1.0/conf/dataset
-subject:: Requirements Class "GeoZarr dataset"
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/dataset
+target:: http://www.opengis.net/spec/geozarr/1.0/req/dataset
+conformance-test:: /conf/dataset/minimum
 classification:: Target Type:Zarr hierarchy
 ====
 
@@ -13,8 +14,8 @@ classification:: Target Type:Zarr hierarchy
 [abstract_test]
 ====
 [%metadata]
-label:: /conf/dataset/minimum
-subject:: /req/dataset/minimum
+identifier:: /conf/dataset/minimum
+target:: /req/dataset/minimum
 test-purpose:: Verify that the hierarchy has at least one array with a coordinate reference system.
 
 [.component,class=test method]

@@ -1,14 +1,19 @@
 [[rc_dataset]]
-[requirement,type="class",id="http://www.opengis.net/spec/geozarr/1.0/req/dataset",obligation="requirement"]
+[requirements_class]
 ====
 [%metadata]
-target-type:: Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)
+identifier:: http://www.opengis.net/spec/geozarr/1.0/req/dataset
+subject:: Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/core
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/proj
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/spatial
+requirement:: /req/dataset/minimum
+====
 
-[requirement,type="general",label="/req/dataset/minimum"]
-======
+[requirement]
+====
+[%metadata]
+identifier:: /req/dataset/minimum
+
 The hierarchy SHALL contain at least one array that conforms to the requirements class "Proj". If that array has two or more dimensions, it SHALL also conform to the requirements class "Spatial".
-======
 ====

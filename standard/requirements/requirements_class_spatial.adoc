@@ -1,28 +1,45 @@
 [[rc_spatial]]
-[requirement,type="class",id="http://www.opengis.net/spec/geozarr/1.0/req/spatial",obligation="requirement"]
+[requirements_class]
 ====
 [%metadata]
-target-type:: Zarr array
+identifier:: http://www.opengis.net/spec/geozarr/1.0/req/spatial
+subject:: Zarr array
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/core
 dependency:: Zarr convention `spatial`, tag `v1.0` (https://github.com/zarr-conventions/spatial/blob/v1.0/README.md)
+requirement:: /req/spatial/dimensions
+requirement:: /req/spatial/transform
+requirement:: /req/spatial/multiscales
+requirement:: /req/spatial/schema
+====
 
-[requirement,type="general",label="/req/spatial/dimensions"]
-======
+[requirement]
+====
+[%metadata]
+identifier:: /req/spatial/dimensions
+
 The attributes of the array, or the attributes of its parent group, SHALL contain the property `spatial:dimensions`, as the clauses "spatial:dimensions" and "Inheritance Model" of the `spatial` convention specify. The metadata of the array SHALL have the field `dimension_names`, and each entry of `spatial:dimensions` SHALL be equal to one entry of `dimension_names`.
-======
+====
 
-[requirement,type="general",label="/req/spatial/transform"]
-======
+[requirement]
+====
+[%metadata]
+identifier:: /req/spatial/transform
+
 If the property `spatial:transform_type` is absent or has the value `affine`, the array SHALL have a `spatial:transform` property, as the clause "spatial:transform" of the `spatial` convention specifies.
-======
+====
 
-[requirement,type="general",label="/req/spatial/multiscales"]
-======
+[requirement]
+====
+[%metadata]
+identifier:: /req/spatial/multiscales
+
 If the parent group of the array declares the `spatial` convention and has the attribute `multiscales` with a `layout`, each item of the `layout` SHALL contain `spatial:transform`, and the attributes of the group SHALL NOT contain `spatial:transform` or `spatial:shape`, as the clause "Usage with multiscales convention" of the `spatial` convention specifies.
-======
+====
 
-[requirement,type="general",label="/req/spatial/schema"]
-======
+[requirement]
+====
+[%metadata]
+identifier:: /req/spatial/schema
+
 Each `zarr.json` document that contains a property of the `spatial` convention for the array SHALL be valid against the schema of the `spatial` convention that <<table-convention-identifiers>> gives.
-======
 ====
