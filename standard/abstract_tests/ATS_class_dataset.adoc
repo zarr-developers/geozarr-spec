@@ -1,0 +1,33 @@
+[[ats_dataset]]
+[conformance_class]
+====
+[%metadata]
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/dataset
+target:: http://www.opengis.net/spec/geozarr/1.0/req/dataset
+conformance-test:: /conf/dataset/minimum
+classification:: Target Type:Zarr hierarchy
+====
+
+=== Conformance Class "GeoZarr dataset"
+
+[[ats_dataset_minimum]]
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/dataset/minimum
+target:: /req/dataset/minimum
+test-purpose:: Verify that the hierarchy has at least one array with a coordinate reference system.
+
+[.component,class=test method]
+=====
+[.component,class=step]
+--
+Find the arrays that pass the abstract tests of the conformance class "Proj". Verify that there is at least one.
+--
+
+[.component,class=step]
+--
+For each of these arrays that has two or more dimensions, verify that it passes the abstract tests of the conformance class "Spatial".
+--
+=====
+====

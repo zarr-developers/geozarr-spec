@@ -1,0 +1,40 @@
+[[ats_proj]]
+[conformance_class]
+====
+[%metadata]
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/proj
+target:: http://www.opengis.net/spec/geozarr/1.0/req/proj
+conformance-test:: /conf/proj/crs
+classification:: Target Type:Zarr array
+====
+
+=== Conformance Class "Proj"
+
+[[ats_proj_crs]]
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/proj/crs
+target:: /req/proj/crs
+target:: /req/proj/values
+target:: /req/proj/schema
+test-purpose:: Verify that the array has a coordinate reference system that the `proj` convention gives.
+
+[.component,class=test method]
+=====
+[.component,class=step]
+--
+Read the `attributes` of the array. If they contain none of `proj:code`, `proj:wkt2` and `proj:projjson`, read the `attributes` of the parent group. Verify that one or more of the three properties is present.
+--
+
+[.component,class=step]
+--
+Validate the `zarr.json` document that contains the properties against the schema of the `proj` convention at tag `v1.0`.
+--
+
+[.component,class=step]
+--
+Verify that a CRS library can make a CRS from each property that is present.
+--
+=====
+====

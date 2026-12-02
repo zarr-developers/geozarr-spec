@@ -1,0 +1,37 @@
+== Conventions
+
+=== Zarr conventions that this Standard refers to
+
+This Standard refers to the Zarr conventions `proj`, `spatial` and `multiscales` at the tag `v1.0`. <<table-convention-identifiers>> gives their identifiers.
+
+The normative statements of each convention stay in the convention text. This Standard does not repeat them. Each requirement in this Standard points to a clause of a convention.
+
+[[table-convention-identifiers]]
+.Identifiers of the GeoZarr conventions at tag `v1.0`
+[cols="1,2,3,3"]
+|===
+|Convention |`uuid` |`schema_url` |`spec_url`
+
+|proj
+|`f17cb550-5864-4468-aeb7-f3180cfb622f`
+|`https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json`
+|`https://github.com/zarr-conventions/proj/blob/v1.0/README.md`
+
+|spatial
+|`689b58e2-cf7b-45e0-9fff-9cfc0883d6b4`
+|`https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json`
+|`https://github.com/zarr-conventions/spatial/blob/v1.0/README.md`
+
+|multiscales
+|`d35379db-88df-4056-af3a-620245f8e347`
+|`https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json`
+|`https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md`
+|===
+
+NOTE: The tags are planned for December 2026, after the SWG meeting of 10 December. The URLs of <<table-convention-identifiers>> resolve from that date.
+
+=== Requirement keywords
+
+This Standard uses the keywords SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY as described in OGC Policy Directive 49.
+
+The convention texts use the keywords MUST, MUST NOT, SHOULD, SHOULD NOT and MAY as described in RFC 2119. In this Standard, MUST in a convention text has the same meaning as SHALL, and MUST NOT has the same meaning as SHALL NOT.

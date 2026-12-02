@@ -1,0 +1,9 @@
+== Multiscales
+
+The Multiscales requirements class defines a group that contains the same data at more than one resolution. The resolution levels and the relations between them are given with the Zarr convention `multiscales`.
+
+include::../requirements/requirements_class_multiscales.adoc[]
+
+NOTE: The `multiscales` convention has no requirement on coordinates. If the group also declares the `spatial` convention, the requirement `/req/spatial/multiscales` applies to it.
+
+NOTE: This requirements class does not require that each array of a resolution level conforms to the requirements classes "Proj" and "Spatial".

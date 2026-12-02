@@ -1,0 +1,36 @@
+[[rc_multiscales]]
+[requirements_class]
+====
+[%metadata]
+identifier:: http://www.opengis.net/spec/geozarr/1.0/req/multiscales
+subject:: Zarr group
+dependency:: http://www.opengis.net/spec/geozarr/1.0/req/core
+dependency:: Zarr convention `multiscales`, tag `v1.0` (https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md)
+requirement:: /req/multiscales/layout
+requirement:: /req/multiscales/assets
+requirement:: /req/multiscales/schema
+====
+
+[requirement]
+====
+[%metadata]
+identifier:: /req/multiscales/layout
+
+The attributes of the group SHALL contain the property `multiscales` with a `layout`, as the clauses "layout" and "Layout Object" of the `multiscales` convention specify.
+====
+
+[requirement]
+====
+[%metadata]
+identifier:: /req/multiscales/assets
+
+Each `asset` value and each `derived_from` value of the `layout` SHALL be the path of a group or an array that exists in the hierarchy, relative to the group, as the clause "Asset Path Syntax" of the `multiscales` convention specifies.
+====
+
+[requirement]
+====
+[%metadata]
+identifier:: /req/multiscales/schema
+
+The `zarr.json` document of the group SHALL be valid against the schema of the `multiscales` convention that <<table-convention-identifiers>> gives.
+====

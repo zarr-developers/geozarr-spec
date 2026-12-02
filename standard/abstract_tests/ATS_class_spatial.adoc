@@ -1,0 +1,68 @@
+[[ats_spatial]]
+[conformance_class]
+====
+[%metadata]
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/spatial
+target:: http://www.opengis.net/spec/geozarr/1.0/req/spatial
+conformance-test:: /conf/spatial/dimensions
+conformance-test:: /conf/spatial/transform
+classification:: Target Type:Zarr array
+====
+
+=== Conformance Class "Spatial"
+
+[[ats_spatial_dimensions]]
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/spatial/dimensions
+target:: /req/spatial/dimensions
+target:: /req/spatial/schema
+test-purpose:: Verify that the two horizontal dimensions of the array are identified.
+
+[.component,class=test method]
+=====
+[.component,class=step]
+--
+Read `spatial:dimensions` from the `attributes` of the array. If it is absent, read it from the `attributes` of the parent group. Verify that it is present.
+--
+
+[.component,class=step]
+--
+Verify that the metadata of the array has `dimension_names` and that each entry of `spatial:dimensions` is equal to one entry of `dimension_names`.
+--
+
+[.component,class=step]
+--
+Validate each `zarr.json` document that was read against the schema of the `spatial` convention at tag `v1.0`.
+--
+=====
+====
+
+[[ats_spatial_transform]]
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/spatial/transform
+target:: /req/spatial/transform
+target:: /req/spatial/multiscales
+test-purpose:: Verify that the array has a transform from array indices to coordinates.
+
+[.component,class=test method]
+=====
+[.component,class=step]
+--
+If `spatial:transform_type` is present with a value that is not `affine`, the test passes with no more steps.
+--
+
+[.component,class=step]
+--
+If the parent group declares the `spatial` convention and has the attribute `multiscales` with a `layout`: verify that each item of the `layout` contains `spatial:transform`, and that the `attributes` of the group contain no `spatial:transform` and no `spatial:shape`.
+--
+
+[.component,class=step]
+--
+If not: verify that `spatial:transform` is in the `attributes` of the array or of the parent group.
+--
+=====
+====

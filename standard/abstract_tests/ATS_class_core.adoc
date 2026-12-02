@@ -1,0 +1,52 @@
+[[ats_core]]
+[conformance_class]
+====
+[%metadata]
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/core
+target:: http://www.opengis.net/spec/geozarr/1.0/req/core
+conformance-test:: /conf/core/zarr
+conformance-test:: /conf/core/declaration
+classification:: Target Type:Zarr hierarchy
+====
+
+=== Conformance Class "Core"
+
+[[ats_core_zarr]]
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/core/zarr
+target:: /req/core/zarr
+test-purpose:: Verify that the hierarchy is a Zarr version 3 hierarchy.
+
+[.component,class=test method]
+=====
+[.component,class=step]
+--
+Open the root of the hierarchy with a Zarr version 3 implementation. Verify that each `zarr.json` document is valid, with `zarr_format` equal to 3.
+--
+=====
+====
+
+[[ats_core_declaration]]
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/core/declaration
+target:: /req/core/declaration
+target:: /req/core/version
+test-purpose:: Verify that each node declares the GeoZarr conventions that it uses, with the identifiers of the tag `v1.0`.
+
+[.component,class=test method]
+=====
+[.component,class=step]
+--
+For each group and array, read the `attributes`. If an attribute name starts with `proj:` or `spatial:`, or is `multiscales`, verify that `zarr_conventions` has an object for that convention.
+--
+
+[.component,class=step]
+--
+For each such object, verify that `uuid`, `schema_url` and `spec_url`, where present, are equal to the values of <<table-convention-identifiers>>. Validation of the `zarr.json` document against the schema of the convention at tag `v1.0` does this check.
+--
+=====
+====

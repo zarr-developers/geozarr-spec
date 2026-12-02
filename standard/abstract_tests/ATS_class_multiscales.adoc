@@ -1,0 +1,52 @@
+[[ats_multiscales]]
+[conformance_class]
+====
+[%metadata]
+identifier:: http://www.opengis.net/spec/geozarr/1.0/conf/multiscales
+target:: http://www.opengis.net/spec/geozarr/1.0/req/multiscales
+conformance-test:: /conf/multiscales/layout
+conformance-test:: /conf/multiscales/assets
+classification:: Target Type:Zarr group
+====
+
+=== Conformance Class "Multiscales"
+
+[[ats_multiscales_layout]]
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/multiscales/layout
+target:: /req/multiscales/layout
+target:: /req/multiscales/schema
+test-purpose:: Verify that the group has a layout of resolution levels.
+
+[.component,class=test method]
+=====
+[.component,class=step]
+--
+Read the `attributes` of the group. Verify that `multiscales` is present and has a `layout` with one or more items.
+--
+
+[.component,class=step]
+--
+Validate the `zarr.json` document of the group against the schema of the `multiscales` convention at tag `v1.0`.
+--
+=====
+====
+
+[[ats_multiscales_assets]]
+[abstract_test]
+====
+[%metadata]
+identifier:: /conf/multiscales/assets
+target:: /req/multiscales/assets
+test-purpose:: Verify that each resolution level of the layout exists.
+
+[.component,class=test method]
+=====
+[.component,class=step]
+--
+For each item of the `layout`, open the node at the path `asset`, relative to the group. Verify that it is a group or an array. Do the same for `derived_from`, if it is present.
+--
+=====
+====
