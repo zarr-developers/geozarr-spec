@@ -41,7 +41,17 @@ test-purpose:: Verify that each node declares the GeoZarr conventions that it us
 =====
 [.component,class=step]
 --
-For each group and array, read the `attributes`. If an attribute name starts with `proj:` or `spatial:`, or is `multiscales`, verify that `zarr_conventions` has an object for that convention.
+For each group and array, read the `attributes`. Find the nodes that use a GeoZarr convention: an attribute name starts with `proj:` or `spatial:`, or the attribute with the name `multiscales` is present.
+--
+
+[.component,class=step]
+--
+For each of these nodes, verify that the attribute `zarr_conventions` is present and that its value is an array of Convention Metadata Objects.
+--
+
+[.component,class=step]
+--
+Verify that the array has an object for each GeoZarr convention that the node uses.
 --
 
 [.component,class=step]

@@ -6,4 +6,6 @@ include::../requirements/requirements_class_spatial.adoc[]
 
 NOTE: The properties `spatial:bbox`, `spatial:shape` and `spatial:registration` are optional. If they are present, the schema of the `spatial` convention checks their values. If `spatial:registration` is absent, the registration is `pixel`.
 
+NOTE: The `spatial` convention defines one transform type, `affine`, and permits other values of `spatial:transform_type`. For another value, this Standard does not specify how a reader gets the coordinates.
+
 NOTE: The `spatial` convention describes the two horizontal axes only. An array can have other dimensions (for example time or band); this requirements class does not describe them.

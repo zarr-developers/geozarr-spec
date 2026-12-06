@@ -18,7 +18,7 @@ identifier:: /conf/proj/crs
 target:: /req/proj/crs
 target:: /req/proj/values
 target:: /req/proj/schema
-test-purpose:: Verify that the array has a coordinate reference system that the `proj` convention gives.
+test-purpose:: Verify that the array identifies a coordinate reference system with the `proj` convention.
 
 [.component,class=test method]
 =====
@@ -34,7 +34,7 @@ Validate the `zarr.json` document that contains the properties against the schem
 
 [.component,class=step]
 --
-Verify that a CRS library can make a CRS from each property that is present.
+Verify that an external tool can identify a CRS from each property that is present.
 --
 =====
 ====

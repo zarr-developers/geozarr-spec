@@ -33,7 +33,7 @@ If the property `spatial:transform_type` is absent or has the value `affine`, th
 [%metadata]
 identifier:: /req/spatial/multiscales
 
-If the parent group of the array declares the `spatial` convention and has the attribute `multiscales` with a `layout`, each item of the `layout` SHALL contain `spatial:transform`, and the attributes of the group SHALL NOT contain `spatial:transform` or `spatial:shape`, as the clause "Usage with multiscales convention" of the `spatial` convention specifies.
+If the parent group of the array declares the `spatial` convention and has the attribute `multiscales` with a `layout`, the attributes of the group SHALL NOT contain `spatial:transform` or `spatial:shape`. If, in addition, the property `spatial:transform_type` is absent or has the value `affine`, each item of the `layout` SHALL contain `spatial:transform`. The clause "Usage with multiscales convention" of the `spatial` convention specifies these rules.
 ====
 
 [requirement]
