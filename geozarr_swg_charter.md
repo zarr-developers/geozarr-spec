@@ -16,7 +16,7 @@ Submission Date: &lt;2026-07-dd&gt;
 
 Approval Date: &lt;2026-07-dd&gt;
 
-Internal reference number of this OGC® document: YY-nnnrx 
+Internal reference number of this OGC® document: 23-046r1
 
 Category: OGC® Standards Working Group Charter
 
