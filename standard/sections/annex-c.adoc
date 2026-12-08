@@ -2,6 +2,8 @@
 
 This annex lists the implementations of the Zarr conventions `proj`, `spatial` and `multiscales` that are known to the SWG in December 2026. All of them implement the conventions at the tag `v0.1`. The tag `v1.0` has corrections and clarifications only.
 
+An implementation in this annex is software that reads or writes the metadata of the conventions with its own code. Software that gets this function from one of these implementations is not in the tables.
+
 === Implementations that write the conventions
 
 .Implementations that write the conventions
@@ -56,10 +58,6 @@ This annex lists the implementations of the Zarr conventions `proj`, `spatial` a
 |JavaScript
 |geozarr.org
 
-|https://github.com/radiantearth/stac-browser[STAC Browser] (through OpenLayers)
-|JavaScript
-|geozarr.org
-
 |https://github.com/EOPF-Explorer/titiler-eopf[TiTiler for EOPF]
 |Python
 |geozarr.org
@@ -71,11 +69,9 @@ This annex lists the implementations of the Zarr conventions `proj`, `spatial` a
 |https://github.com/developmentseed/deck.gl-raster[deck.gl-raster] (`@developmentseed/geozarr`)
 |TypeScript
 |geozarr.org
-
-|https://plugins.qgis.org/plugins/qgis_geozarr/[QGIS GeoZarr plugin] (through GDAL 3.13)
-|Python
-|geozarr.org
 |===
+
+Other software uses these implementations. Examples are STAC Browser (through OpenLayers) and the QGIS GeoZarr plugin (through GDAL).
 
 === Results of the tests by the editor
 
