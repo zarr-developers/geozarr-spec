@@ -206,8 +206,9 @@ Preliminary schedule, to be refined by the SWG:
 
 | Milestone | Target |
 |---|---|
-| Re-charter approval | November 2026 |
+| SWG approval of the re-charter | November 2026 |
 | Release candidate of the Version 1 convention suite | December 2026 |
+| TC approval of the re-charter | Q1 2027 |
 | OGC Architecture Board review | January 2027 |
 | Public comment period and comment resolution | February - March 2027 |
 | SWG vote to recommend adoption; TC adoption vote | April 2027 |
