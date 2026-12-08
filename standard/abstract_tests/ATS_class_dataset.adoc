@@ -16,7 +16,7 @@ classification:: Target Type:Zarr hierarchy
 [%metadata]
 identifier:: /conf/dataset/minimum
 target:: /req/dataset/minimum
-test-purpose:: Verify that the hierarchy has at least one array with a coordinate reference system.
+test-purpose:: Verify that the hierarchy has at least one array that identifies a coordinate reference system and, if it has two or more dimensions, that conforms to the requirements class "Spatial".
 
 [.component,class=test method]
 =====
@@ -27,7 +27,7 @@ Find the arrays that pass the abstract tests of the conformance class "Proj". Ve
 
 [.component,class=step]
 --
-For each of these arrays that has two or more dimensions, verify that it passes the abstract tests of the conformance class "Spatial".
+Verify that at least one of these arrays has fewer than two dimensions, or passes the abstract tests of the conformance class "Spatial".
 --
 =====
 ====
