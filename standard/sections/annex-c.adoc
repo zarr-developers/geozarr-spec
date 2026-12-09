@@ -1,6 +1,6 @@
 == Evidence of implementation
 
-This annex lists the implementations of the Zarr conventions `proj`, `spatial` and `multiscales` that are known to the SWG in December 2026. All of them implement the conventions at the tag `v0.1`. The tag `v1.0` has corrections and clarifications only.
+This annex lists the implementations of the Zarr conventions `proj`, `spatial` and `multiscales` that are known to the SWG in December 2026. All of them implement the conventions at the tag `v0.1`. The tag `v1.0` has corrections and clarifications, and one change that makes some `v0.1` data invalid: with a `multiscales` layout, `spatial:transform` is on each layout item and not on the group.
 
 An implementation in this annex is software that reads or writes the metadata of the conventions with its own code. Software that gets this function from one of these implementations is not in the tables.
 
