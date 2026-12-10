@@ -1,0 +1,36 @@
+[[rc_core]]
+[requirements_class]
+====
+[%metadata]
+identifier:: http://www.opengis.net/spec/geozarr/1.0/req/core
+subject:: Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)
+dependency:: Zarr core specification, version 3 (https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html)
+dependency:: Zarr Conventions Specification, version 1 (https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md)
+requirement:: /req/core/zarr
+requirement:: /req/core/declaration
+requirement:: /req/core/version
+====
+
+[requirement]
+====
+[%metadata]
+identifier:: /req/core/zarr
+
+The hierarchy SHALL be a valid Zarr version 3 hierarchy.
+====
+
+[requirement]
+====
+[%metadata]
+identifier:: /req/core/declaration
+
+Each group or array that uses a property of a GeoZarr convention SHALL declare that convention in its `zarr_conventions` attribute, as the Zarr Conventions Specification requires.
+====
+
+[requirement]
+====
+[%metadata]
+identifier:: /req/core/version
+
+A Convention Metadata Object that declares a GeoZarr convention SHALL identify the convention with the `uuid`, the `schema_url` or the `spec_url` that <<table-convention-identifiers>> gives. If the object has more than one of these fields, each of them SHALL have the value of <<table-convention-identifiers>>.
+====

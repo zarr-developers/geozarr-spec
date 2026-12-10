@@ -1,0 +1,32 @@
+= OGC GeoZarr Standard
+:doctype: standard
+:encoding: utf-8
+:lang: en
+:status: draft
+:committee: technical
+:draft: 1.0
+:mn-document-class: ogc
+:mn-output-extensions: xml,html,pdf
+
+////
+Working draft of the V1 requirements classes. The front material, scope, references
+and terms clauses are not in this branch yet.
+////
+
+include::sections/clause_5_conventions.adoc[]
+
+include::sections/clause_6_core.adoc[]
+
+include::sections/clause_7_proj.adoc[]
+
+include::sections/clause_8_spatial.adoc[]
+
+include::sections/clause_9_multiscales.adoc[]
+
+include::sections/clause_10_dataset.adoc[]
+
+[appendix,obligation="normative"]
+include::sections/annex-a.adoc[]
+
+[appendix,obligation="informative"]
+include::sections/annex-b.adoc[]

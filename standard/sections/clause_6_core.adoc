@@ -1,0 +1,9 @@
+== Core
+
+The Core requirements class defines the base for the other requirements classes: a Zarr version 3 hierarchy that declares the GeoZarr conventions that it uses.
+
+include::../requirements/requirements_class_core.adoc[]
+
+NOTE: This Standard covers Zarr version 3. The schemas of the three conventions describe `zarr.json` documents (`zarr_format`, `node_type`, `attributes`), which Zarr version 2 does not have.
+
+NOTE: A Convention Metadata Object with only the `uuid` conforms. It does not identify the version of the convention, because the UUID is the same for all versions. The Zarr Conventions Specification recommends to give the `schema_url` or the `spec_url` together with the `uuid`.

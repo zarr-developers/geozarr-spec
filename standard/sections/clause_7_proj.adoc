@@ -1,0 +1,9 @@
+== Proj
+
+The Proj requirements class defines an array that identifies a coordinate reference system (CRS). The CRS is given with the Zarr convention `proj`, on the array or on its parent group.
+
+include::../requirements/requirements_class_proj.adoc[]
+
+NOTE: The CRS that a group identifies applies to the arrays that are direct children of that group, and not to arrays deeper in the hierarchy.
+
+NOTE: If more than one of the three properties is present, the writer makes sure that they describe the same CRS. The `proj` convention does not require that a reader compares them.
