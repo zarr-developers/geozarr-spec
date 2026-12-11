@@ -1,0 +1,67 @@
+name: generate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - standard/**
+      - metanorma.yml
+      - .github/workflows/generate.yml
+  pull_request:
+    paths:
+      - standard/**
+      - metanorma.yml
+      - .github/workflows/generate.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build the Editor's draft
+    runs-on: ubuntu-latest
+    container:
+      image: metanorma/metanorma:latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # No font installation: the PDF uses the substitute fonts of the image.
+      - name: Generate site
+        run: metanorma site generate --no-install-fonts
+
+      # The Editor's draft was at this address before. Keep the old links valid.
+      - name: Redirect from the old address
+        run: |
+          mkdir -p _site/documents/standard/template
+          cat > _site/documents/standard/template/geozarr-spec.html <<'HTML'
+          <!DOCTYPE html>
+          <meta charset="utf-8">
+          <title>OGC GeoZarr Standard</title>
+          <meta http-equiv="refresh" content="0; url=../geozarr.html">
+          <link rel="canonical" href="../geozarr.html">
+          <p>The Editor's draft is at <a href="../geozarr.html">geozarr.html</a>.</p>
+          HTML
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editors-draft
+          path: _site
+
+  deploy:
+    name: Publish to GitHub Pages
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: editors-draft
+          path: _site
+
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site

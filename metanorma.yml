@@ -1,0 +1,9 @@
+---
+metanorma:
+  source:
+    files:
+      - standard/geozarr.adoc
+
+  collection:
+    organization: "OGC"
+    name: "OGC GeoZarr Standard"
