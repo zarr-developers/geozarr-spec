@@ -1,108 +1,57 @@
-<relaton-collection xmlns="https://open.ribose.com/relaton-xml"><title>OGC GeoZarr Specification</title><contributor><role type='author'/><organization><name>OGC</name></organization></contributor><relation type='partOf'><bibdata type="standard" schema-version="v1.2.9">
-  <title type="main" language="en">OGC (add title text)</title>
-  <uri type="xml">./documents/standard/template/geozarr-spec.xml</uri>
-  <uri type="pdf">./documents/standard/template/geozarr-spec.pdf</uri>
-  <uri type="doc">./documents/standard/template/geozarr-spec.doc</uri>
-  <uri type="html">./documents/standard/template/geozarr-spec.html</uri>
-  <uri type="rxl">./documents/standard/template/geozarr-spec.rxl</uri>
-  <docidentifier type="ogc-external">http://www.opengis.net/doc/{doc-type}/{standard}/{m.n}</docidentifier>
-  <docidentifier type="ogc-internal" primary="true">YY-999</docidentifier>
-  <docnumber>YY-999</docnumber>
-  <date type="published">
-    <on>2029-03-30</on>
-  </date>
-  <date type="issued">
-    <on>2029-03-30</on>
-  </date>
-  <date type="received">
-    <on>2029-03-30</on>
-  </date>
+<relaton-collection xmlns="https://open.ribose.com/relaton-xml">
+  <title>OGC GeoZarr Standard</title>
   <contributor>
     <role type="author"/>
     <organization>
-      <name>Organization One</name>
+      <name>OGC</name>
     </organization>
   </contributor>
-  <contributor>
-    <role type="author"/>
-    <organization>
-      <name>Organization Two</name>
-    </organization>
-  </contributor>
-  <contributor>
-    <role type="editor"/>
-    <person>
-      <name>
-        <completename>Christophe Noël</completename>
-      </name>
-    </person>
-  </contributor>
-  <contributor>
-    <role type="editor"/>
-    <person>
-      <name>
-        <completename>Brianna Pagán</completename>
-      </name>
-    </person>
-  </contributor>
-  <contributor>
-    <role type="author">
-      <description>committee</description>
-    </role>
-    <organization>
-      <name>Open Geospatial Consortium</name>
-      <subdivision>
-technical
-</subdivision>
-      <abbreviation>OGC</abbreviation>
-    </organization>
-  </contributor>
-  <contributor>
-    <role type="publisher"/>
-    <organization>
-      <name>Open Geospatial Consortium</name>
-      <abbreviation>OGC</abbreviation>
-    </organization>
-  </contributor>
-  <edition>1.0</edition>
-  <version>
-    <draft>3.0</draft>
-  </version>
-  <language>en</language>
-  <script>Latn</script>
-  <abstract>&lt;p&gt;Zarr provides efficient chunked storage for n-dimensional arrays but do not provide with the semantic constructs required for geospatial and scientific data workflows.&lt;/p&gt;
-
-&lt;p&gt;GeoZarr defines an abstract data model and a set of conventions for representing geospatial and scientific datasets in the Zarr format:&lt;/p&gt;
-
-&lt;ul&gt;&lt;li&gt;&lt;p&gt;GeoZarr bridges the Unidata CDM and the Zarr format. GeoZarr establishes the link between the Unidata Common Data Model (CDM) and the Zarr format by defining how the semantic constructs of the CDM are represented within Zarr’s storage model.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;Supports community metadata standards like CF, GeoTIFF, and GDAL.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;Extends CDM for geospatial through multiscale overviews and affine transformations.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;By providing a standardized framework for geospatial semantics, GeoZarr enables scientific and geospatial applications to fully utilize cloud-native storage architectures while maintaining the rich metadata and coordinate referencing required for Earth observation workflows. The result is a modern, scalable approach to storing and accessing geospatial data that meets the needs of both data providers and consumers.&lt;/p&gt;</abstract>
-  <status>
-    <stage>draft</stage>
-  </status>
-  <copyright>
-    <from>2025</from>
-    <owner>
-      <organization>
-        <name>Open Geospatial Consortium</name>
-        <abbreviation>OGC</abbreviation>
-      </organization>
-    </owner>
-  </copyright>
-  <keyword>ogcdoc</keyword>
-  <keyword>OGC document</keyword>
-  <keyword>API</keyword>
-  <keyword>openapi</keyword>
-  <keyword>html</keyword>
-  <ext>
-    <doctype>standard</doctype>
-    <subdoctype>implementation</subdoctype>
-  </ext>
-</bibdata></relation>
+  <relation type="partOf">
+    <bibdata type="standard" schema-version="v1.5.6">
+      <title language="en" type="main">OGC GeoZarr Standard</title>
+      <uri type="xml">./documents/standard/geozarr.xml</uri>
+      <uri type="pdf">./documents/standard/geozarr.pdf</uri>
+      <uri type="html">./documents/standard/geozarr.html</uri>
+      <uri type="rxl">./documents/standard/geozarr.rxl</uri>
+      <contributor>
+        <role type="author">
+          <description>committee</description>
+        </role>
+        <organization>
+          <name>Open Geospatial Consortium</name>
+          <subdivision type="Committee">
+            <name>technical</name>
+          </subdivision>
+          <abbreviation>OGC</abbreviation>
+        </organization>
+      </contributor>
+      <contributor>
+        <role type="publisher"/>
+        <organization>
+          <name>Open Geospatial Consortium</name>
+          <abbreviation>OGC</abbreviation>
+        </organization>
+      </contributor>
+      <version>1.0</version>
+      <language>en</language>
+      <script>Latn</script>
+      <status>
+        <stage>draft</stage>
+      </status>
+      <copyright>
+        <from>2026</from>
+        <owner>
+          <organization>
+            <name>Open Geospatial Consortium</name>
+            <abbreviation>OGC</abbreviation>
+          </organization>
+        </owner>
+      </copyright>
+      <ext>
+        <doctype>standard</doctype>
+        <subdoctype>implementation</subdoctype>
+        <flavor>ogc</flavor>
+      </ext>
+    </bibdata>
+  </relation>
 </relaton-collection>

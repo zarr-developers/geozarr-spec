@@ -1,0 +1,2272 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="en" xml:lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "Overpass", sans-serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Space Mono", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Space Mono", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Overpass", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "Overpass", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "Overpass", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.coverpage-maturity, .coverpage-stage {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1.3em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.icon-svg {
+  width: 100%;
+  color: #5ecf86;
+}
+
+.wrapper-top {
+  background: rgb(0, 51, 91);
+  background: linear-gradient(130deg, rgb(0, 51, 91) 45%, rgb(241, 248, 255) 100%);
+  color: #ffffff;
+  padding: 5em 0;
+  width: 100%;
+}
+
+.wrapper-top-bottom {
+  width: 0;
+  height: 0;
+  border-top: 100px solid #00335b;
+  border-right: 100px solid transparent;
+  position: absolute;
+}
+
+.document-type-band {
+  top: 260px;
+}
+
+.document-stage-band > :first-child {
+  height: 240px;
+}
+
+.coverpage-metadata {
+  margin-top: 35px;
+  padding-top: 15px;
+  margin-right: 25px;
+  border-top: solid 1px white;
+}
+
+.coverpage-metadata,
+.coverpage-alt-formats {
+  font-size: 12px;
+  font-family: "Overpass", sans-serif;
+  margin-left: 1em;
+  text-align: left;
+}
+.coverpage-metadata span,
+.coverpage-alt-formats span {
+  display: block;
+  text-align: left;
+}
+.coverpage-metadata span a,
+.coverpage-alt-formats span a {
+  color: white;
+}
+.coverpage-metadata span a:hover,
+.coverpage-alt-formats span a:hover {
+  text-decoration: underline;
+  background: none;
+  box-shadow: none !important;
+  font-weight: 400;
+}
+.coverpage-metadata .value,
+.coverpage-alt-formats .value {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+.coverpage-metadata .label,
+.coverpage-alt-formats .label {
+  font-size: 12px;
+  padding: 0;
+}
+
+.coverpage-alt-formats span {
+  display: inline;
+  text-align: left;
+}
+.coverpage-alt-formats span a {
+  padding-right: 5px;
+}
+
+.coverpage-title {
+  padding-bottom: 0.5em;
+  font-family: "Overpass", sans-serif;
+  font-weight: 100;
+  padding-left: 1em;
+  padding-right: 1em;
+}
+.coverpage-title span {
+  font-family: "Overpass", sans-serif;
+  font-size: 1.8em;
+  line-height: 1;
+}
+
+.docstage-box table {
+  width: auto;
+}
+.docstage-box th {
+  background-color: #93c0d6;
+}
+.docstage-box td {
+  vertical-align: top;
+  background-color: #daeef3;
+  padding: 0.5em;
+  border: 0;
+}
+.docstage-box th:first-child {
+  border-radius: 1em 0 0 0;
+}
+.docstage-box th:last-child {
+  border-radius: 0 1em 0 0;
+}
+.docstage-box tr:first-child {
+  border-radius: 0 0 0 1em;
+}
+.docstage-box tr:last-child {
+  border-radius: 0 1em 0 0;
+}
+.docstage-box tr:last-child > td:first-child {
+  border-radius: 0 0 0 1em;
+}
+.docstage-box tr:last-child > td:last-child {
+  border-radius: 0 0 1em 0;
+}
+
+.WordSection11 {
+  padding: 0 2em 0 3em;
+}
+
+.info-section {
+  padding: 0 2em 0 5em;
+}
+
+.prefatory-section {
+  padding: 0 3em 0 6em;
+}
+
+.zzSTDTitle1, .MsoCommentText {
+  display: none;
+}
+
+.coverpage {
+  text-align: center;
+  padding-left: 1.5em;
+}
+
+.coverpage-logo span, .coverpage-tc-name span {
+  font-family: "Overpass", sans-serif;
+  text-transform: none;
+  font-weight: 300;
+  margin-left: 1em;
+}
+
+.coverpage-logo img, .coverpage-logo svg {
+  width: 500px;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.coverpage-tc-name {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.copyright {
+  padding: 1em;
+  font-size: 0.9em;
+  text-align: left;
+}
+
+/* Document Identity */
+.coverpage-doc-identity {
+  font-size: 2em;
+  line-height: 2em;
+}
+
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-stage-block {
+  font-family: "Overpass", sans-serif;
+  font-weight: 600;
+  font-size: 1.25em;
+  margin: 2em 0em 2em 0em;
+  text-transform: uppercase;
+}
+
+.authors {
+  margin-top: 2em;
+}
+.authors span {
+  display: block;
+  line-height: 2;
+}
+.authors span.roletag {
+  display: inline-block;
+  font-size: 12px;
+  color: #00335b;
+  background-color: white;
+  padding: 2px 5px;
+  margin-left: 7px;
+  border-radius: 5px;
+}
+
+/* Draft Warning */
+.coverpage-warning {
+  border: #f36f36 solid 2px;
+  color: #f36f36 !important;
+  margin: 1em 2em;
+  color: #2e81c2;
+  padding: 2em 1em 1em 1em;
+  border-radius: 25px;
+}
+.coverpage-warning h1 {
+  font-family: "Overpass", sans-serif;
+  font-weight: 300;
+  text-transform: uppercase;
+  font-size: 1.2em;
+}
+
+@media print {
+  .document-info, .copyright {
+    page-break-before: always;
+  }
+  .coverpage {
+    height: 23cm;
+  }
+  .info-section {
+    display: none;
+  }
+  .wrapper-top {
+    top: 0;
+    padding-top: 4cm;
+    padding-bottom: 4cm;
+  }
+  .wrapper-top-bottom {
+    margin-top: -5px;
+    display: none;
+  }
+}
+/* For Requirement Test anchors */
+p.RecommendationTitle:hover > a.anchor,
+p.RecommendationTitle > a.anchor:hover,
+p.RecommendationTestTitle:hover > a.anchor,
+p.RecommendationTestTitle > a.anchor:hover {
+  visibility: visible;
+}
+
+table a.anchor {
+  margin-left: -2em;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #00335b;
+  background-color: #f6f8fa;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 360px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+dl {
+  grid-template-columns: minmax(0, 1fr) 93%;
+}
+dl pre {
+  overflow-x: scroll;
+}
+
+#toc ul, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul li a {
+  padding: 5px 10px;
+}
+#toc ul a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul a {
+  color: #00335b;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h2 {
+  padding-left: 30px;
+}
+#toc .h3, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h3 {
+  padding-left: 50px;
+}
+#toc .h4, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h4 {
+  padding-left: 70px;
+}
+#toc .h5, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h5 {
+  padding-left: 90px;
+}
+#toc .h6, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover {
+  background: #00335b;
+  box-shadow: inset -5px 0px 10px -5px #00335b !important;
+}
+#toc .toc-active a, #toc li:hover a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active a {
+    color: #00335b;
+  }
+  #toc li:hover a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover a {
+    color: black;
+  }
+}
+#toc li a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li a {
+  font-size: 14px;
+}
+#toc li::before, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li::before {
+  content: " ";
+  display: none;
+}
+#toc .toc-active, #toc li:hover, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) .toc-active, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover {
+  font-weight: 600;
+}
+#toc li:hover a, #toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) li:hover a {
+  background: none;
+  box-shadow: none;
+}
+
+#toc > ul :is(.h1, .h2, .h3, .h4, .h5, .h6) {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 323px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 30px;
+    background-color: #f1f8ff;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+@media screen and (min-width: 768px) {
+  nav {
+    margin-right: 30px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: #00335b;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #00335b;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  h1.toc-contents {
+    margin-top: 1em;
+  }
+  ul#toc-list, ul#toc-list > :is(.h1, .h2, .h3, .h4, .h5, .h6) {
+    padding: 0;
+    margin: 0;
+  }
+}
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list li {
+  list-style-type: none;
+}
+
+figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+figure > img, figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+table figure, figure pre {
+  padding: 0;
+  margin: 0;
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+#standard-band p {
+  height: 135px;
+}
+
+#proposal-band p {
+  height: 150px;
+}
+
+#standard-band,
+#published-band {
+  color: rgb(123, 168, 18);
+}
+
+#standard,
+#published {
+  color: #9ABD48;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  color: #00335b;
+  font-weight: 400;
+  margin-top: 1.6em;
+  margin-bottom: 0.3em;
+}
+
+h1, .h1 {
+  font-size: 1.8em;
+  text-transform: uppercase;
+  margin-top: 2em;
+}
+h1 #content, .h1 #content {
+  margin-top: 2em;
+}
+
+h2, .h2 {
+  margin-top: 1.3em;
+  font-size: 1.7em;
+  font-weight: 300;
+}
+h2 p, .h2 p {
+  display: inline;
+}
+
+h3, .h3 {
+  margin-top: 1.3em;
+  font-size: 1.5em;
+  font-weight: 100;
+}
+
+h4, .h4 {
+  font-size: 1.4em;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+  background: none;
+  box-shadow: 0 0 0 0;
+}
+.contact-info a, .contact-info a:hover {
+  color: #00335b;
+}
+.contact-info {
+  padding: 2em;
+  margin-top: 5em;
+  width: 280px;
+  text-align: left;
+  border: #00335b solid 2px;
+  color: #00335b !important;
+  border-radius: 25px;
+}
+.contact-info p, .contact-info a {
+  font-family: "Space Mono", monospace;
+  font-variant-ligatures: none;
+  font-weight: 400;
+}
+.contact-info #boilerplate-name {
+  font-weight: 700;
+  font-size: 1.2em;
+  margin-bottom: 0;
+}
+.contact-info #boilerplate-address {
+  font-size: 1em;
+  line-height: 1.3em;
+  margin-top: 0;
+}
+
+ul, ol {
+  margin-left: 1.2em;
+}
+
+ul > li {
+  list-style: none;
+}
+ul > li::before {
+  content: "—";
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+ul > li p:first-child {
+  display: inline;
+}
+ul > li:first-child {
+  margin-top: 1em;
+}
+
+ul ul > li:first-child {
+  margin-top: 0;
+}
+
+ol ul > li:first-child {
+  margin-top: 0;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  /*color: #010d16;*/
+}
+table thead tr th {
+  background-color: #5d99d6;
+}
+table td, table th {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+
+.docstage-box table,
+.docstage-box table th,
+.docstage-box table td {
+  border: none;
+}
+
+table.modspec {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table.modspec, table.modspec th, table.modspec td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table.modspec th, table.modspec td {
+  padding: 1em;
+}
+table.modspec td.header {
+  font-weight: 400;
+}
+table.modspec table.plain, table.modspec table.plain th, table.modspec table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table.modspec {
+  color: #010d16;
+}
+table.modspec tr:nth-child(even) {
+  background: #ffffff;
+}
+table.modspec tr:nth-child(odd) {
+  background: #ffffff;
+}
+table.modspec thead tr th {
+  background-color: #5d99d6;
+}
+table.modspec td, table.modspec th {
+  padding: 1em;
+}
+table.modspec td.header {
+  font-weight: 400;
+}
+
+td > p:first-child, th > p:first-child {
+  margin-top: 0em;
+}
+
+td > p:last-child, th > p:last-child {
+  margin-bottom: 0em;
+}
+
+table > caption {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 400;
+}
+
+/* Terms */
+.TermNum {
+  font-weight: 300;
+}
+
+.TermNum, .Terms, .AltTerms {
+  color: #00335b;
+  font-family: "Overpass", sans-serif;
+}
+
+h2.TermNum {
+  margin-bottom: 0;
+}
+
+p.AltTerms {
+  font-size: 24px;
+  margin-top: 1em;
+}
+
+span.AdmittedLabel, span.DeprecatedLabel {
+  color: #00335b;
+  background-color: #CFE2F3;
+  font-size: 70%;
+  vertical-align: top;
+}
+
+/* Links, selection */
+a, a:visited {
+  text-decoration: none;
+  color: #2e81c2;
+}
+
+a:hover {
+  color: #00335b;
+  background: #39CCCC;
+  box-shadow: 3px 0 0 #39CCCC, -3px 0 0 #39CCCC;
+}
+
+*::selection {
+  background: #39CCCC;
+  color: #00335b;
+}
+
+*::-moz-selection {
+  background: #39CCCC;
+  color: #00335b;
+}
+
+/* Bibliograhy */
+p.Biblio, p.NormRef, div.Biblio, div.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.Biblio.note, .Biblio.Note, .NormRef.note, .NormRef.Note {
+  margin-left: 3em;
+}
+
+/* Blocks */
+.SourceTitle, figcaption, summary {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.ListTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+  text-align: left;
+}
+
+ul.nobullet > li,
+ol.nobullet > li {
+  list-style: none;
+}
+
+ul.nobullet > li > p:first-child::before,
+ol.nobullet > li::before {
+  content: none !important;
+}
+
+pre, .sourcecode {
+  font-family: "Space Mono", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+  font-family: "Space Mono", monospace;
+  font-variant-ligatures: none;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  padding: 1em 1.2em 1.2em 1.2em;
+  margin: 1em 0 1em 0;
+  background-color: #fcad88;
+  border-top: 10px solid #eb5a06;
+  color: #290404;
+}
+.Admonition.AdmonitionImportant {
+  background-color: #f58cff;
+  color: #5d1364;
+  border-top: 10px solid #9503a8;
+}
+.Admonition.AdmonitionWarning {
+  background-color: #ff989d;
+  color: #270204;
+  border-top: 10px solid #e4010c;
+}
+.Admonition p, .Admonition.AdmonitionImportant p, .Admonition.AdmonitionWarning p {
+  margin: 0;
+}
+
+figure, pre, .pseudocode, .sourcecode {
+  background-color: #e1eef1;
+  color: #424242;
+  font-size: 0.8em;
+}
+
+.Note {
+  background-color: #fff8bb;
+  color: #7d760b;
+  padding: 1.2em;
+  margin: 1em 0 1em 0;
+}
+.Note p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  color: #424242;
+  padding: 1.2em;
+  margin: 2em 0 1em 0;
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-left: -1.5em;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.Quote {
+  background-color: #e1eef1;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f6f6f6;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+}
+
+.recommend .RecommendationTitle, .recommendtest .RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.require .RecommendationTitle, .requiretest .RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.permission .RecommendationTitle, .permissiontest .RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.RecommendationTestTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+/*
+.recommend {
+  &, .example_label {
+    background-color: #f8ffbd;
+  }
+  .example_label {
+    font-weight: bold;
+  }
+}
+
+.permission {
+  &, .example_label {
+    background-color: #cdfdbe;
+  }
+  .example_label {
+    font-weight: bold;
+  }
+}
+
+.require {
+  &, .example_label {
+    background-color: #d3e6ff;
+  }
+  .example_label {
+    font-weight: bold;
+  }
+}
+*/
+.recommend .RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.require .RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.permission .RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+tbody td.recommend p.RecommendationTitle, tbody td.recommend p.RecommendationTitle, tbody td.recommend p.RecommendationTitle {
+  font-weight: normal;
+  text-align: left;
+}
+
+#myBtn {
+  font-family: "Space Mono", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #00335b;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+a.anchorjs-link:hover {
+  background: none;
+  color: #2e81c2;
+  box-shadow: none;
+}
+
+@page {
+  margin: 2cm 1cm;
+}
+@media print {
+  h1, h2, h3, h4, .h1, .h2, .h3, .h4 {
+    page-break-after: avoid;
+    margin-top: 1.2em;
+  }
+  h1, .h1 {
+    font-size: 1.5em;
+    line-height: 1.5;
+  }
+  h1.content, .h1.content {
+    margin-top: 2em;
+    line-height: 2.5em;
+  }
+  h2, .h2 {
+    font-size: 1.2em;
+  }
+  h3, .h3 {
+    font-size: 1em;
+  }
+  .prefatory-section {
+    page-break-before: always;
+  }
+  .note, .pseudocode {
+    page-break-inside: avoid;
+  }
+  .Note {
+    background-color: #fff495;
+    color: #47430c;
+    padding: 5px;
+    margin: 2em 0 1em 0;
+  }
+  .Note p {
+    padding: 0 5px 0 5px;
+  }
+  nav {
+    line-height: 1;
+  }
+}
+/* Footnotes */
+a.footnote-number {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+span.fmt-hi {
+  background-color: yellow;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #1E90FF;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+</style><title>OGC GeoZarr Standard</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i|Space+Mono:400,700" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Teko:300,400,500" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<meta name="DC.title" lang="en" content="OGC GeoZarr Standard" xml:lang="en" /><link rel="profile" href="http://dublincore.org/documents/2008/08/04/dc-html/" />
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+<meta name="DC.language" content="en" />
+<meta name="DC.rights" lang="en" content="CC-BY-4.0" xml:lang="en" />
+<link rel="schema.DCTERMS" href="http://purl.org/dc/terms/" />
+<link rel="DCTERMS.license" href="https://www.ogc.org/license" />
+</head><body lang="EN-US" link="blue" vlink="#954F72" xml:lang="EN-US" class="container"><div class="title-section"><div class="document-stage-band" id="draft-band">
+    <p class="document-stage">Draft</p>
+</div>
+
+<div class="document-type-band" id="standard-band">
+    <p class="document-type">OGC Standard</p>
+</div>
+
+
+
+  <div id="toggle"> <span>•</span> </div>
+
+  <header>
+
+<!--<div class="WordSection1">-->
+  <div class="coverpage">
+    <div class="wrapper-top">
+
+  <div class="coverpage-doc-identity">
+
+    <div class="coverpage-title">
+      <span class="title-first">OGC GeoZarr Standard</span>
+      <!--<span class="title-second"></span>-->
+    </div>
+  </div>
+
+  <div class="coverpage-logo">
+    <span><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 1024.8 354.8" preserveaspectratio="xMidYMin slice">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-1" d="M270.5,73.63l-.36-.21-26.46-15.45-.27-.17-26.56-15.5-.18-.1-26.64-15.55-.09-.05-11.7-6.83c-9.29-5.42-20.77-5.42-30.06,0l-11.71,6.83-.09.05-26.64,15.55-.18.1-26.56,15.5-.26.16-26.47,15.46-.36.21-14.61,8.53c-5.26,3.07-5.26,10.66,0,13.73l14.61,8.53.35.21,26.48,15.46.26.14,26.56,15.51.18.1,26.64,15.55.09.05,11.7,6.83c9.29,5.42,20.78,5.42,30.06,0l11.7-6.83.09-.05,26.64-15.55.18-.1,26.56-15.51.27-.16,26.47-15.45.35-.21,14.61-8.53c5.26-3.07,5.26-10.66,0-13.73l-14.61-8.53ZM216.85,104.53l-.18.1-26.64,15.55-.09.05-19.21,11.22c-4.64,2.71-10.39,2.71-15.03,0l-19.22-11.22-.09-.05-26.64-15.55-.18-.1-20.68-12.07c-2.63-1.53-2.63-5.33,0-6.87l20.68-12.08.18-.09,26.64-15.56.09-.05,19.22-11.22c4.64-2.71,10.39-2.71,15.03,0l19.21,11.22.09.05,26.64,15.56.18.09,20.68,12.08c2.63,1.53,2.63,5.33,0,6.87l-20.68,12.07Z"></path>
+    <path class="cls-1" d="M292.88,121.08c7.95-4.64,17.94,1.1,17.94,10.3v37.1c0,2.83-1.5,5.44-3.94,6.87l-16.91,9.87c-2.65,1.55-5.98-.36-5.98-3.43v-20.83c0-1.53-1.66-2.49-2.99-1.72l-23.83,13.91-.35.21-26.47,15.45-.27.17-22.62,13.2c-2.44,1.43-3.94,4.04-3.94,6.87v85.62c0,1.53,1.66,2.49,2.99,1.72l23.57-13.77.27.17v-.32l26.47-15.45.35.21v-.41l24.85-14.51c1.22-.71,1.97-2.02,1.97-3.43v-24.37c0-2.83,1.5-5.44,3.94-6.87l16.91-9.87c2.65-1.55,5.98.37,5.98,3.43v24.29l-.53.31.53.31v23.75c0,4.24-2.25,8.16-5.92,10.3l-20.92,12.21-.43.26-26.38,15.4-.36.22-26.46,15.44-.27.17-26.56,15.5-.18.1-14.68,8.57c-5.3,3.09-11.96-.73-11.96-6.87v-137.67c0-2.83,1.5-5.44,3.94-6.87l22.7-13.25.18-.1,26.56-15.5.27-.17,26.46-15.44.36-.22,26.37-15.4.45-.26,8.89-5.19Z"></path>
+    <path class="cls-1" d="M123.05,235.69l.18.09,22.7,13.26c2.44,1.43,3.94,4.04,3.94,6.87v75.23c0,6.14-6.66,9.96-11.96,6.87-29.06-16.97-116.24-67.86-116.24-67.86-3.66-2.14-5.91-6.06-5.91-10.3v-128.46c0-9.21,9.99-14.94,17.94-10.3l8.88,5.18.45.26,26.37,15.4.36.22,26.47,15.45.26.16,26.56,15.5.18.1,22.7,13.25c2.44,1.43,3.94,4.04,3.94,6.87v19.73c0,3.07-3.33,4.98-5.98,3.43l-20.66-12.06-.18-.1-26.56-15.5-.26-.16-26.48-15.46-.35-.21-23.83-13.91c-1.33-.77-2.99.18-2.99,1.72v86.77c0,2.12,1.13,4.08,2.96,5.15l23.86,13.93.35.21,26.48,15.46.26.15,23.57,13.77c1.33.77,2.99-.18,2.99-1.72v-25.47c0-1.41-.75-2.72-1.97-3.43l-20.91-12.2c-2.44-1.43-3.94-4.04-3.94-6.87v-19.72c0-3.07,3.33-4.98,5.98-3.43l20.84,12.17Z"></path>
+  </g>
+  <path class="cls-1" d="M460.19,117.51c-21.6,0-37.47-15.77-37.47-36.96s15.87-36.96,37.47-36.96,37.37,15.77,37.37,36.96-15.77,36.96-37.37,36.96ZM485.78,80.55c0-14.64-10.85-25.7-25.59-25.7s-25.59,11.16-25.59,25.7,10.95,25.7,25.59,25.7c14.74-.1,25.59-10.95,25.59-25.7Z"></path>
+  <path class="cls-1" d="M539.12,59.97c16.38,0,28.36,12.29,28.36,28.77s-11.98,28.77-28.36,28.77c-7.06,0-13.31-2.46-18.22-6.65v24.98h-11.26V61.2h7.68l2.05,6.76c4.91-5.02,11.88-7.99,19.76-7.99ZM556.01,88.74c0-10.34-7.47-18.02-17.81-18.02s-18.02,7.78-18.02,18.02,7.58,18.02,18.02,18.02,17.81-7.68,17.81-18.02Z"></path>
+  <path class="cls-1" d="M631.47,88.85c0,1.33-.1,2.46-.31,3.79h-44.43c1.43,8.91,7.78,14.33,16.79,14.33,6.55,0,11.88-2.97,14.74-7.99h11.88c-4.4,11.57-14.33,18.63-26.62,18.63-16.07,0-28.15-12.49-28.15-28.77s12.18-28.77,28.15-28.77c16.18-.1,27.95,12.8,27.95,28.77ZM587.14,83.42h33.07c-2.05-8.29-8.29-13.21-16.69-13.21s-14.44,5.02-16.38,13.21Z"></path>
+  <path class="cls-1" d="M672.42,60.08c12.8,0,20.78,9.62,20.78,23.04v33.07h-11.26v-30.71c0-9.93-4.3-15.25-12.59-15.25s-14.74,6.86-14.74,16.59v29.38h-11.26v-54.98h7.88l2.25,7.68c4.2-5.43,10.95-8.8,18.94-8.8Z"></path>
+  <path class="cls-1" d="M495,178.12c-.2,21.81-14.95,37.47-35.83,37.47s-36.34-15.56-36.34-36.96,15.25-36.75,36.04-36.75c17.3,0,31.84,10.85,35.01,26.41h-12.08c-3.07-9.21-11.98-15.15-22.73-15.15-14.33,0-24.47,10.54-24.47,25.49s9.83,25.49,24.47,25.49c11.36,0,20.58-6.45,23.14-16.07h-25.39v-9.93h38.19Z"></path>
+  <path class="cls-1" d="M559.29,186.92c0,1.33-.1,2.46-.2,3.79h-44.53c1.43,8.91,7.78,14.33,16.79,14.33,6.55,0,11.88-2.97,14.74-7.99h11.88c-4.4,11.57-14.33,18.63-26.62,18.63-16.07,0-28.15-12.49-28.15-28.77s12.18-28.77,28.15-28.77c16.07-.1,27.95,12.69,27.95,28.77ZM514.96,181.5h33.07c-2.05-8.29-8.29-13.21-16.69-13.21-8.29-.2-14.64,5.02-16.38,13.21Z"></path>
+  <path class="cls-1" d="M596.56,215.49c-16.69,0-29.18-12.29-29.18-28.77s12.49-28.77,29.18-28.77,29.28,12.29,29.28,28.77-12.59,28.77-29.28,28.77ZM614.37,186.82c0-10.54-7.47-18.02-17.81-18.02s-17.81,7.47-17.81,18.02,7.47,18.02,17.81,18.02c10.34-.1,17.81-7.58,17.81-18.02Z"></path>
+  <path class="cls-1" d="M633.62,196.75h10.95c.2,5.84,5.12,8.8,11.77,8.8,6.04,0,10.75-2.56,10.75-7.17,0-5.22-5.84-6.35-12.59-7.47-9.21-1.54-19.96-3.58-19.96-16.28,0-9.83,8.5-16.59,21.19-16.59s20.99,6.96,21.19,17.61h-10.75c-.31-5.22-4.1-7.99-10.75-7.99-6.25,0-10.14,2.56-10.14,6.65,0,4.81,5.53,5.84,12.18,6.86,9.32,1.54,20.48,3.38,20.48,16.79,0,10.65-8.91,17.61-22.22,17.61-13-.1-21.81-7.47-22.11-18.84Z"></path>
+  <path class="cls-1" d="M719.82,158.05c16.48,0,28.36,12.29,28.36,28.77s-12.08,28.77-28.36,28.77c-7.06,0-13.31-2.46-18.22-6.65v24.88h-11.26v-74.53h7.68l2.05,6.76c5.02-5.02,11.88-7.99,19.76-7.99ZM736.71,186.82c0-10.34-7.47-18.02-17.81-18.02s-18.02,7.78-18.02,18.02,7.68,18.02,18.02,18.02,17.81-7.68,17.81-18.02Z"></path>
+  <path class="cls-1" d="M814.72,159.28v54.77h-9.01l-1.13-6.76c-4.91,5.02-11.88,7.99-19.86,7.99-16.28,0-28.46-12.29-28.46-28.77s12.18-28.77,28.46-28.77c7.99,0,14.95,3.07,20.07,8.19l1.33-6.86,8.6.2ZM803.46,186.82c0-10.34-7.47-18.02-17.81-18.02s-18.02,7.78-18.02,18.02,7.68,18.02,18.02,18.02c10.24-.2,17.81-7.78,17.81-18.02Z"></path>
+  <path class="cls-1" d="M861.41,203.92v10.24h-8.4c-11.98,0-19.45-7.37-19.45-19.55v-25.7h-9.83v-2.25l19.04-20.37h1.95v12.8h16.28v9.73h-16.18v24.78c0,6.65,3.58,10.24,10.24,10.24h6.35v.1Z"></path>
+  <path class="cls-1" d="M872.16,139.21h11.67v11.67h-11.67v-11.67ZM872.46,159.28h11.26v54.77h-11.26v-54.77Z"></path>
+  <path class="cls-1" d="M954.16,159.28v54.77h-9.01l-1.13-6.76c-4.91,5.02-11.88,7.99-19.96,7.99-16.28,0-28.46-12.29-28.46-28.77s12.18-28.77,28.46-28.77c7.99,0,15.05,3.07,20.07,8.19l1.33-6.86,8.7.2ZM942.9,186.82c0-10.34-7.47-18.02-17.81-18.02s-18.02,7.78-18.02,18.02,7.68,18.02,18.02,18.02c10.34-.2,17.81-7.78,17.81-18.02Z"></path>
+  <path class="cls-1" d="M970.23,139.62h11.26v74.53h-11.26v-74.53Z"></path>
+  <path class="cls-1" d="M422.82,276.71c0-21.29,15.56-36.75,36.45-36.75,16.79,0,30.3,10.44,33.99,26.52h-11.77c-3.38-9.42-11.67-15.15-22.22-15.15-14.23,0-24.67,10.75-24.67,25.49s10.44,25.49,24.67,25.49c10.85,0,19.25-6.04,22.42-16.18h11.77c-3.79,16.69-17.2,27.44-34.3,27.44-20.78-.1-36.34-15.77-36.34-36.86Z"></path>
+  <path class="cls-1" d="M530.11,313.46c-16.69,0-29.28-12.29-29.28-28.77s12.59-28.77,29.28-28.77,29.18,12.29,29.18,28.77c.1,16.59-12.39,28.77-29.18,28.77ZM547.93,284.69c0-10.54-7.47-18.02-17.81-18.02s-17.81,7.47-17.81,18.02,7.47,18.02,17.81,18.02,17.81-7.47,17.81-18.02Z"></path>
+  <path class="cls-1" d="M600.45,256.13c12.8,0,20.78,9.62,20.78,23.04v33.07h-11.26v-30.71c0-9.93-4.3-15.25-12.59-15.25s-14.74,6.86-14.74,16.59v29.38h-11.26v-54.87h7.88l2.25,7.68c3.99-5.63,10.75-8.91,18.94-8.91Z"></path>
+  <path class="cls-1" d="M632.39,294.83h10.95c.2,5.84,5.12,8.8,11.77,8.8,6.04,0,10.75-2.56,10.75-7.17,0-5.22-5.84-6.35-12.59-7.47-9.21-1.54-19.96-3.58-19.96-16.28,0-9.83,8.5-16.59,21.19-16.59s20.99,6.96,21.19,17.61h-10.75c-.31-5.22-4.1-7.99-10.75-7.99-6.25,0-10.14,2.56-10.14,6.65,0,4.81,5.53,5.84,12.18,6.86,9.32,1.54,20.48,3.38,20.48,16.79,0,10.65-8.91,17.61-22.22,17.61-13.21-.2-21.91-7.47-22.11-18.84Z"></path>
+  <path class="cls-1" d="M714.29,313.46c-16.69,0-29.28-12.29-29.28-28.77s12.59-28.77,29.28-28.77,29.18,12.29,29.18,28.77c.1,16.59-12.39,28.77-29.18,28.77ZM732.1,284.69c0-10.54-7.47-18.02-17.81-18.02s-17.81,7.47-17.81,18.02,7.47,18.02,17.81,18.02,17.81-7.47,17.81-18.02Z"></path>
+  <path class="cls-1" d="M786.67,256.95v10.65h-5.94c-9.32,0-13.92,5.32-13.92,15.25v29.28h-11.26v-54.77h7.58l1.95,7.47c3.89-5.22,9.32-7.78,16.79-7.78l4.81-.1Z"></path>
+  <path class="cls-1" d="M826.29,301.89v10.24h-8.4c-11.98,0-19.35-7.37-19.35-19.55v-25.7h-9.83v-2.25l19.04-20.37h1.95v12.8h16.28v9.73h-16.18v24.78c0,6.65,3.58,10.24,10.24,10.24h6.25v.1Z"></path>
+  <path class="cls-1" d="M836.94,237.19h11.67v11.67h-11.67v-11.67ZM837.25,257.26h11.26v54.77h-11.26v-54.77Z"></path>
+  <path class="cls-1" d="M863.66,288.99v-31.74h11.26v30.1c0,9.62,5.22,15.25,13.72,15.25s13.62-5.84,13.62-15.25v-30.1h11.26v31.74c0,14.74-9.73,24.47-24.88,24.47s-24.98-9.73-24.98-24.47Z"></path>
+  <path class="cls-1" d="M989.69,256.13c11.47,0,19.35,8.8,19.35,21.29v34.81h-11.26v-32.15c0-8.8-3.89-13.82-10.65-13.82-7.27,0-12.8,6.65-12.8,15.97v30.1h-10.85v-32.15c0-8.8-3.79-13.82-10.65-13.82-7.27,0-12.9,6.65-12.9,15.97v30.1h-11.26v-55.08h7.99l1.95,7.17c4.1-5.22,10.34-8.29,17.1-8.29,7.37,0,13.31,3.58,16.38,9.62,3.79-6.14,10.54-9.73,17.61-9.73Z"></path>
+</svg></span>
+  </div>
+
+  <!--
+  <div class="coverpage-tc-name">
+    <span>Technical</span>
+  </div>
+  -->
+
+  <div class="authors">
+    
+
+    
+
+    
+  </div>
+
+    <div class="coverpage-metadata">
+      <span class="label">Submission Date: </span> <span class="value">XXX</span>
+      <span class="label">Approval Date: </span> <span class="value">XXX</span>
+      <span class="label">Publication Date: </span> <span class="value">XXX</span>
+      
+      
+      <span class="label">External identifier of this OGC® document: <span class="docnumber value"></span></span>
+      <span class="label">Internal identifier of this OGC® document: <span class="docnumber value"></span></span>
+      
+      
+    </div>
+
+    <div class="coverpage-alt-formats">
+      
+    
+    </div>
+
+  </div>
+
+    <div class="wrapper-top-bottom"></div>
+
+  <div class="WordSection11">
+  <div class="coverpage-stage-block">
+    <span class="coverpage-stage" id="standard">OGC Standard</span>
+  </div>
+
+  <div class="coverpage-stage-block">
+    <p><span class="coverpage-maturity" id="draft">Draft</span></p>
+  </div>
+</div>
+
+  <div class="coverpage-warning">
+    <div class="boilerplate-legal">
+
+<div id="_d969cbc1-a2ce-fc29-9ca8-2b6bf8626cdf"><h1 class="IntroTitle"><a class="anchor" href="#_d969cbc1-a2ce-fc29-9ca8-2b6bf8626cdf"></a><a class="header" href="#_d969cbc1-a2ce-fc29-9ca8-2b6bf8626cdf">Notice for Drafts</a></h1>
+
+<p id="_da556f2c-cb53-8902-19fe-a5f8a6222f48">This document is not an OGC Standard. This document is distributed for review and comment. This document is subject to change without notice and may not be referred to as an OGC Standard.</p>
+
+<p id="_e8629e34-594d-6076-a18a-23d7b5df19ba">Recipients of this document are invited to submit, with their comments, notification of any relevant patent rights of which they are aware and to provide supporting documentation.</p>
+</div>
+</div>
+ </div>
+         
+
+
+<div class="docstage-box">
+  <table>
+    <tr><td>Document number:</td><td></td></tr>
+    <tr><td>Document type:</td><td>OGC Standard</td></tr>
+    <tr><td align="right">Document subtype:</td><td align="right">Implementation</td></tr>
+    <tr><td align="right">Document stage:</td><td align="right">Draft</td></tr>
+    <tr><td align="right">Document language:</td><td align="right">English</td></tr>
+  </table>
+</div>
+
+<div class="info-section">
+<div class="copyright">
+  <div class="boilerplate-copyright">
+
+<div id="_2cd773fc-8495-2dfa-91a1-d57da3fc5833"><h1 class="IntroTitle"><a class="anchor" href="#_2cd773fc-8495-2dfa-91a1-d57da3fc5833"></a><a class="header" href="#_2cd773fc-8495-2dfa-91a1-d57da3fc5833">Copyright notice</a></h1>
+
+<p id="_f3c4258f-6b29-424c-cd01-337c0e916a04" style="text-align:center;">Copyright © 2026 Open Geospatial Consortium<br /> To obtain additional rights of use, visit <a href="https://www.ogc.org/legal">https://www.ogc.org/legal</a></p>
+</div>
+
+<div id="_6908548e-204b-56e7-9062-6924cccf2315"><h1 class="IntroTitle"><a class="anchor" href="#_6908548e-204b-56e7-9062-6924cccf2315"></a><a class="header" href="#_6908548e-204b-56e7-9062-6924cccf2315">Note</a></h1>
+
+<p id="_e1d5d5c4-54c3-2761-be2c-22547f01c057" style="text-align:left;">Attention is drawn to the possibility that some of the elements of this document may be the subject of patent rights. The Open Geospatial Consortium shall not be held responsible for identifying any or all such patent rights.</p>
+
+<p id="_02892e94-7b43-630a-129c-d2e0f75ff92b" style="text-align:left;">Recipients of this document are requested to submit, with their comments, notification of any relevant patent claims or other intellectual property rights of which they may be aware that might be infringed by any implementation of the standard set forth in this document, and to provide supporting documentation.</p>
+</div>
+</div>
+</div>
+
+<div class="rule"></div>
+</div>
+  </div>
+</header></div><br /><div class="prefatory-section"><div class="license">
+  <div class="boilerplate-license">
+
+<div id="_45f6bdf5-80f3-f775-9740-2adafc90b1f7"><h1 class="IntroTitle"><a class="anchor" href="#_45f6bdf5-80f3-f775-9740-2adafc90b1f7"></a><a class="header" href="#_45f6bdf5-80f3-f775-9740-2adafc90b1f7">License Agreement</a></h1>
+
+<p id="_772872dd-928c-666f-92c5-676f7f5d3071">Use of this document is subject to the license agreement at <a href="https://www.ogc.org/license">https://www.ogc.org/license</a></p>
+</div>
+</div>
+
+
+<div class="boilerplate-feedback">
+
+<div id="boilerplate-standard-feedback"><p id="_cb0581b2-acf2-995c-21c5-080c40d2dfd0">Suggested additions, changes and comments on this document are welcome and encouraged. Such suggestions may be submitted using the online change request form on OGC web site: <a href="http://ogc.standardstracker.org/">http://ogc.standardstracker.org/</a></p>
+</div>
+</div>
+
+
+</div>
+
+<nav>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">Contents</a></h1><ul><li class="h1"><a href="#_11f014e9-c98a-c81d-eeb6-de3baa47ebea">      
+  
+  I<span class="fmt-clause-delim">.</span>  Security considerations
+</a></li>
+<li class="h1"><a href="#_e5b9ec99-c83a-14eb-e513-142fef55e3d2">      
+  
+  1<span class="fmt-clause-delim">.</span>  Conventions
+</a></li>
+<li class="h2"><a href="#_448318c4-01e5-4f11-02bb-e62c98ec7c6e">      
+  
+  1.1<span class="fmt-clause-delim">.</span>  Zarr conventions that this Standard refers to
+</a></li>
+<li class="h2"><a href="#_6922d21c-9333-135d-d8d9-c2cabea8617f">      
+  
+  1.2<span class="fmt-clause-delim">.</span>  Requirement keywords
+</a></li>
+<li class="h1"><a href="#_1171af49-5520-09e2-aec0-cc361b8c66f0">      
+  
+  2<span class="fmt-clause-delim">.</span>  Core
+</a></li>
+<li class="h1"><a href="#_d45fb171-849c-796f-6909-de196382ced5">      
+  
+  3<span class="fmt-clause-delim">.</span>  Proj
+</a></li>
+<li class="h1"><a href="#_fb46fe7a-69c1-9226-077a-bfef778c504f">      
+  
+  4<span class="fmt-clause-delim">.</span>  Spatial
+</a></li>
+<li class="h1"><a href="#_c85775f3-abbe-8970-47cf-88044923dda7">      
+  
+  5<span class="fmt-clause-delim">.</span>  Multiscales
+</a></li>
+<li class="h1"><a href="#_d409b006-54e3-f694-f10f-06ef191c3450">      
+  
+  6<span class="fmt-clause-delim">.</span>  GeoZarr dataset
+</a></li>
+<li class="h1"><a href="#_a44e031c-eb77-c61c-f9f5-a2e080599654">      Annex A  Abstract Test Suite</a></li>
+<li class="h2"><a href="#_bdc4c20f-2b26-5449-6ea8-b3e5c73a9aa7">      
+  
+  A.1<span class="fmt-clause-delim">.</span>  Conformance Class “Core”
+</a></li>
+<li class="h2"><a href="#_220171b5-aa09-2af5-7553-05ff8a95abc0">      
+  
+  A.2<span class="fmt-clause-delim">.</span>  Conformance Class “Proj”
+</a></li>
+<li class="h2"><a href="#_9b8ad072-c838-c90b-ad97-a147d1598809">      
+  
+  A.3<span class="fmt-clause-delim">.</span>  Conformance Class “Spatial”
+</a></li>
+<li class="h2"><a href="#_c96d0671-aeea-b4c5-bbbd-db204a47db02">      
+  
+  A.4<span class="fmt-clause-delim">.</span>  Conformance Class “Multiscales”
+</a></li>
+<li class="h2"><a href="#_9c443e41-4abd-2122-24f7-525805d17793">      
+  
+  A.5<span class="fmt-clause-delim">.</span>  Conformance Class “GeoZarr dataset”
+</a></li>
+<li class="h1"><a href="#_fe6473c8-b2bf-d5fb-44d8-4a26e950c184">      Annex B  Examples</a></li>
+<li class="h2"><a href="#_d19f60b9-ad3c-ae54-413f-d1fce4de8b95">      
+  
+  B.1<span class="fmt-clause-delim">.</span>  Array with a coordinate reference system and a transform
+</a></li>
+<li class="h2"><a href="#_772c4ca5-8ee4-5983-b166-520845a36663">      
+  
+  B.2<span class="fmt-clause-delim">.</span>  Group with resolution levels
+</a></li></ul></div>
+
+</nav>
+
+
+<div class="rule toc"></div>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+
+
+
+
+
+</div><br /><div class="Section3" id="_11f014e9-c98a-c81d-eeb6-de3baa47ebea"><h1 class="IntroTitle" id="_ed593cfd-cf19-7b2d-de9c-5d7f31ca2744"><a class="anchor" href="#_11f014e9-c98a-c81d-eeb6-de3baa47ebea"></a><a class="header" href="#_11f014e9-c98a-c81d-eeb6-de3baa47ebea">I<span class="fmt-clause-delim">.</span>  Security considerations</a></h1><p id="_87632f48-a936-3f14-4cc0-36d21a86a8b8">No security considerations have been made for this document.</p></div><div id="_e5b9ec99-c83a-14eb-e513-142fef55e3d2"><h1 id="_a66b2d1f-c66c-2858-ab71-62c3782df4d3"><a class="anchor" href="#_e5b9ec99-c83a-14eb-e513-142fef55e3d2"></a><a class="header" href="#_e5b9ec99-c83a-14eb-e513-142fef55e3d2">1<span class="fmt-clause-delim">.</span>  Conventions</a></h1><div id="_448318c4-01e5-4f11-02bb-e62c98ec7c6e"><h2 id="_ae9ed114-0856-ed50-78ef-550e57e0a642"><a class="anchor" href="#_448318c4-01e5-4f11-02bb-e62c98ec7c6e"></a><a class="header" href="#_448318c4-01e5-4f11-02bb-e62c98ec7c6e">1.1<span class="fmt-clause-delim">.</span>  Zarr conventions that this Standard refers to</a></h2>
+
+<p id="_d5191241-1950-05d5-6f04-a60f18efa1fe">This Standard refers to the Zarr conventions <tt>proj</tt>, <tt>spatial</tt> and <tt>multiscales</tt> at the tag <tt>v1.0</tt>. <a href="#table-convention-identifiers">Table 1</a> gives their identifiers.</p>
+
+<p id="_f0037e8f-53c3-3f16-1fdd-bc0dc1376b4c">The normative statements of each convention stay in the convention text. This Standard does not repeat them. Each requirement in this Standard points to a clause of a convention.</p>
+
+<table id="table-convention-identifiers" class="MsoISOTable" style="border-width:1px;border-spacing:0;table-layout:fixed;"><caption>Table 1 — Identifiers of the GeoZarr conventions at tag <tt>v1.0</tt></caption><colgroup><col style="width: 11.1111%;" /><col style="width: 22.2222%;" /><col style="width: 33.3333%;" /><col style="width: 33.3334%;" /></colgroup><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">Convention</th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col"><tt>uuid</tt></th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col"><tt>schema_url</tt></th><th style="font-weight:bold;text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col"><tt>spec_url</tt></th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">proj</td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>f17cb550-5864-4468-aeb7-f3180cfb622f</tt></td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt><a href="https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json">https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json</a></tt></td><td style="text-align:left;vertical-align:middle;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt><a href="https://github.com/zarr-conventions/proj/blob/v1.0/README.md">https://github.com/zarr-conventions/proj/blob/v1.0/README.md</a></tt></td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;">spatial</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;"><tt>689b58e2-cf7b-45e0-9fff-9cfc0883d6b4</tt></td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;"><tt><a href="https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json">https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json</a></tt></td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.0pt;"><tt><a href="https://github.com/zarr-conventions/spatial/blob/v1.0/README.md">https://github.com/zarr-conventions/spatial/blob/v1.0/README.md</a></tt></td></tr><tr><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;">multiscales</td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;"><tt>d35379db-88df-4056-af3a-620245f8e347</tt></td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;"><tt><a href="https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json">https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json</a></tt></td><td style="text-align:left;vertical-align:middle;border-top:none;border-bottom:solid windowtext 1.5pt;"><tt><a href="https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md">https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md</a></tt></td></tr></tbody><tfoot><tr><td colspan="4" style="border-top:0pt;border-bottom:solid windowtext 1.5pt;"><div id="_8e417472-2ea1-4f4b-da26-690574e9be0b" class="Note"><p><span class="note_label">NOTE:  </span>The tags are planned for December 2026, after the SWG meeting of 10 December. The URLs of <a href="#table-convention-identifiers">Table 1</a> resolve from that date.</p></div></td></tr></tfoot></table>
+
+
+</div><div id="_6922d21c-9333-135d-d8d9-c2cabea8617f"><h2 id="_cd5daf76-dd82-6ee0-972f-e6f6817859e7"><a class="anchor" href="#_6922d21c-9333-135d-d8d9-c2cabea8617f"></a><a class="header" href="#_6922d21c-9333-135d-d8d9-c2cabea8617f">1.2<span class="fmt-clause-delim">.</span>  Requirement keywords</a></h2>
+
+<p id="_634912f2-4be2-20a9-e5a1-e1cac53a0f54">This Standard uses the keywords SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY as described in OGC Policy Directive 49.</p>
+
+<p id="_04e8d6aa-304d-dbb2-68f4-b383c2faf335">The convention texts use the keywords MUST, MUST NOT, SHOULD, SHOULD NOT and MAY as described in RFC 2119. In this Standard, MUST in a convention text has the same meaning as SHALL, and MUST NOT has the same meaning as SHALL NOT.</p>
+</div></div><div id="_1171af49-5520-09e2-aec0-cc361b8c66f0"><h1 id="_78ee9c46-de1c-6168-cd2e-3a5ae486a0a2"><a class="anchor" href="#_1171af49-5520-09e2-aec0-cc361b8c66f0"></a><a class="header" href="#_1171af49-5520-09e2-aec0-cc361b8c66f0">2<span class="fmt-clause-delim">.</span>  Core</a></h1><p id="_feb1059a-b639-4533-178f-4d680418b6fd">The Core requirements class defines the base for the other requirements classes: a Zarr version 3 hierarchy that declares the GeoZarr conventions that it uses.</p><div class="require" id="_c816e064-05f3-453b-95fb-9ec0b9ffa9af"><table id="rc_core" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#rc_core"></a><a class="header" href="#rc_core">Requirements class 1</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/req/core</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Conformance class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Conformance class A.1: <tt><a href="#ats_core">http://www.opengis.net/spec/geozarr/1.0/conf/core</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Dependency</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr core specification, version 3 (<a href="https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html">https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html</a>)<br />Zarr Conventions Specification, version 1 (<a href="https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md">https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md</a>)</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Normative statements</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><a id="_f6fe7c00-452f-7537-e79d-2de5322254b0"></a>Requirement 1: <tt><a href="#_req_core_zarr">/req/core/zarr</a></tt><br /><a id="_e5dbcaaa-0e62-e149-3c84-56a49d2a99f3"></a>Requirement 2: <tt><a href="#_req_core_declaration">/req/core/declaration</a></tt><br /><a id="_419b25c5-ebc5-250f-f5f6-9a921c8686fa"></a>Requirement 3: <tt><a href="#_req_core_version">/req/core/version</a></tt></td></tr></tbody></table></div><div class="require" id="_f42c6cab-aa97-4af5-af5d-9ba8cf4046bc"><table id="_req_core_zarr" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_core_zarr"></a><a class="header" href="#_req_core_zarr">Requirement 1</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/core/zarr</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 1: <tt><a href="#rc_core">http://www.opengis.net/spec/geozarr/1.0/req/core</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_826aae70-cc3e-70f0-a621-a466670332d8">The hierarchy SHALL be a valid Zarr version 3 hierarchy.</p></td></tr></tbody></table></div><div class="require" id="_5f2bb05b-e76b-483a-81a4-d8bd29c101a7"><table id="_req_core_declaration" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_core_declaration"></a><a class="header" href="#_req_core_declaration">Requirement 2</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/core/declaration</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 1: <tt><a href="#rc_core">http://www.opengis.net/spec/geozarr/1.0/req/core</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_36c95f13-cfd5-7eeb-be5a-191223a28804">Each group or array that uses a property of a GeoZarr convention SHALL declare that convention in its <tt>zarr_conventions</tt> attribute, as the Zarr Conventions Specification requires.</p></td></tr></tbody></table></div><div class="require" id="_3c683a9d-3403-4a5d-b41d-34677fe7ad20"><table id="_req_core_version" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_core_version"></a><a class="header" href="#_req_core_version">Requirement 3</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/core/version</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 1: <tt><a href="#rc_core">http://www.opengis.net/spec/geozarr/1.0/req/core</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_f9478179-b6fd-787d-685b-67390b37af80">A Convention Metadata Object that declares a GeoZarr convention SHALL identify the convention with the <tt>uuid</tt>, the <tt>schema_url</tt> or the <tt>spec_url</tt> that <a href="#table-convention-identifiers">Table 1</a> gives. If the object has more than one of these fields, each of them SHALL have the value of <a href="#table-convention-identifiers">Table 1</a>.</p></td></tr></tbody></table></div><div id="_f17faca5-c8ec-c836-6072-f155e1660d29" class="Note"><p><span class="note_label">NOTE 1:  </span>This Standard covers Zarr version 3. The schemas of the three conventions describe <tt>zarr.json</tt> documents (<tt>zarr_format</tt>, <tt>node_type</tt>, <tt>attributes</tt>), which Zarr version 2 does not have.</p></div><div id="_cc663958-1252-d5f8-d2b7-7d353ae10b13" class="Note"><p><span class="note_label">NOTE 2:  </span>A Convention Metadata Object with only the <tt>uuid</tt> conforms. It does not identify the version of the convention, because the UUID is the same for all versions. The Zarr Conventions Specification recommends to give the <tt>schema_url</tt> or the <tt>spec_url</tt> together with the <tt>uuid</tt>.</p></div></div><div id="_d45fb171-849c-796f-6909-de196382ced5"><h1 id="_59849545-baee-ea07-9860-15eb1b2da4af"><a class="anchor" href="#_d45fb171-849c-796f-6909-de196382ced5"></a><a class="header" href="#_d45fb171-849c-796f-6909-de196382ced5">3<span class="fmt-clause-delim">.</span>  Proj</a></h1><p id="_d246ccd2-636c-2892-7888-2e740227e818">The Proj requirements class defines an array that identifies a coordinate reference system (CRS). The CRS is given with the Zarr convention <tt>proj</tt>, on the array or on its parent group.</p><div class="require" id="_6811d57c-2a71-46b9-84bc-90ca16e9adc0"><table id="rc_proj" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#rc_proj"></a><a class="header" href="#rc_proj">Requirements class 2</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/req/proj</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr array</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Conformance class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Conformance class A.2: <tt><a href="#ats_proj">http://www.opengis.net/spec/geozarr/1.0/conf/proj</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Dependency</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">
+  <a href="http://www.opengis.net/spec/geozarr/1.0/req/core">http://www.opengis.net/spec/geozarr/1.0/req/core</a>
+<br />Zarr convention <tt>proj</tt>, tag <tt>v1.0</tt> (<a href="https://github.com/zarr-conventions/proj/blob/v1.0/README.md">https://github.com/zarr-conventions/proj/blob/v1.0/README.md</a>)</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Normative statements</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><a id="_791ec0ed-1b46-dfc5-b932-ab4e0beac351"></a>Requirement 4: <tt><a href="#_req_proj_crs">/req/proj/crs</a></tt><br /><a id="_6d033058-4b0a-fcb1-198f-59493c144d40"></a>Requirement 5: <tt><a href="#_req_proj_values">/req/proj/values</a></tt><br /><a id="_9b22c33a-503f-381f-fdab-55ca1e717b54"></a>Requirement 6: <tt><a href="#_req_proj_schema">/req/proj/schema</a></tt></td></tr></tbody></table></div><div class="require" id="_eb1bd82d-a6f4-4790-be52-601f7b985710"><table id="_req_proj_crs" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_proj_crs"></a><a class="header" href="#_req_proj_crs">Requirement 4</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/proj/crs</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 2: <tt><a href="#rc_proj">http://www.opengis.net/spec/geozarr/1.0/req/proj</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_fc8c3298-69b1-74a3-860a-afab0c8fdbd5">The attributes of the array, or the attributes of its parent group, SHALL contain one or more of the properties <tt>proj:code</tt>, <tt>proj:wkt2</tt> and <tt>proj:projjson</tt>, as the clauses “Properties” and “Inheritance Model” of the <tt>proj</tt> convention specify.</p></td></tr></tbody></table></div><div class="require" id="_d88c4925-c8c8-4800-9ca9-48ccd57f6da6"><table id="_req_proj_values" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_proj_values"></a><a class="header" href="#_req_proj_values">Requirement 5</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/proj/values</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 2: <tt><a href="#rc_proj">http://www.opengis.net/spec/geozarr/1.0/req/proj</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_5d27bf4d-f800-0853-cfcb-cc5fec2dff31">Each of the properties <tt>proj:code</tt>, <tt>proj:wkt2</tt> and <tt>proj:projjson</tt> that is present SHALL have a value as the clause of the <tt>proj</tt> convention with the name of the property specifies.</p></td></tr></tbody></table></div><div class="require" id="_8f139dc4-958f-4bef-9b32-c209ba7635ff"><table id="_req_proj_schema" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_proj_schema"></a><a class="header" href="#_req_proj_schema">Requirement 6</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/proj/schema</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 2: <tt><a href="#rc_proj">http://www.opengis.net/spec/geozarr/1.0/req/proj</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_8a82ce47-b88e-0def-1e88-99956d2942c9">The <tt>zarr.json</tt> document that contains these properties SHALL be valid against the schema of the <tt>proj</tt> convention that <a href="#table-convention-identifiers">Table 1</a> gives.</p></td></tr></tbody></table></div><div id="_8667c66c-681f-6fdf-a203-b23941ab0cad" class="Note"><p><span class="note_label">NOTE 1:  </span>The CRS that a group identifies applies to the arrays that are direct children of that group, and not to arrays deeper in the hierarchy.</p></div><div id="_3792c541-9fd5-5a9b-87cd-9dd6edff8c39" class="Note"><p><span class="note_label">NOTE 2:  </span>If more than one of the three properties is present, the writer makes sure that they describe the same CRS. The <tt>proj</tt> convention does not require that a reader compares them.</p></div></div><div id="_fb46fe7a-69c1-9226-077a-bfef778c504f"><h1 id="_2a1c03db-8691-36e3-90cf-f5d33af54462"><a class="anchor" href="#_fb46fe7a-69c1-9226-077a-bfef778c504f"></a><a class="header" href="#_fb46fe7a-69c1-9226-077a-bfef778c504f">4<span class="fmt-clause-delim">.</span>  Spatial</a></h1><p id="_adaf3919-e65a-6cd4-19d8-aa80b78095dc">The Spatial requirements class defines an array for which the relation between the array indices and the coordinates of the two horizontal axes is known. The relation is given with the Zarr convention <tt>spatial</tt>.</p><div class="require" id="_007a0b32-1df4-4196-9561-78de89ddc5b8"><table id="rc_spatial" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#rc_spatial"></a><a class="header" href="#rc_spatial">Requirements class 3</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/req/spatial</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr array</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Conformance class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Conformance class A.3: <tt><a href="#ats_spatial">http://www.opengis.net/spec/geozarr/1.0/conf/spatial</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Dependency</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">
+  <a href="http://www.opengis.net/spec/geozarr/1.0/req/core">http://www.opengis.net/spec/geozarr/1.0/req/core</a>
+<br />Zarr convention <tt>spatial</tt>, tag <tt>v1.0</tt> (<a href="https://github.com/zarr-conventions/spatial/blob/v1.0/README.md">https://github.com/zarr-conventions/spatial/blob/v1.0/README.md</a>)</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Normative statements</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><a id="_f28f9325-0a76-48cd-91ec-1cbace91f5ab"></a>Requirement 7: <tt><a href="#_req_spatial_dimensions">/req/spatial/dimensions</a></tt><br /><a id="_81227c85-20bc-4c35-b2aa-b2095a80cda9"></a>Requirement 8: <tt><a href="#_req_spatial_transform">/req/spatial/transform</a></tt><br /><a id="_b0f71757-4356-425e-6199-aa12b332aed6"></a>Requirement 9: <tt><a href="#_req_spatial_multiscales">/req/spatial/multiscales</a></tt><br /><a id="_47598459-51eb-16d4-bdc3-807987eb47a1"></a>Requirement 10: <tt><a href="#_req_spatial_schema">/req/spatial/schema</a></tt></td></tr></tbody></table></div><div class="require" id="_89b7cde3-2ceb-47c9-8ebc-a05a2d8a791e"><table id="_req_spatial_dimensions" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_spatial_dimensions"></a><a class="header" href="#_req_spatial_dimensions">Requirement 7</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/spatial/dimensions</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 3: <tt><a href="#rc_spatial">http://www.opengis.net/spec/geozarr/1.0/req/spatial</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_2056a4a2-dc7e-83d7-2823-90b4bc1206b9">The attributes of the array, or the attributes of its parent group, SHALL contain the property <tt>spatial:dimensions</tt>, as the clauses “spatial:dimensions” and “Inheritance Model” of the <tt>spatial</tt> convention specify. The metadata of the array SHALL have the field <tt>dimension_names</tt>, and each entry of <tt>spatial:dimensions</tt> SHALL be equal to one entry of <tt>dimension_names</tt>.</p></td></tr></tbody></table></div><div class="require" id="_55e49f4e-a88a-4283-9d28-bf99175423d8"><table id="_req_spatial_transform" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_spatial_transform"></a><a class="header" href="#_req_spatial_transform">Requirement 8</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/spatial/transform</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 3: <tt><a href="#rc_spatial">http://www.opengis.net/spec/geozarr/1.0/req/spatial</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_6ba41a61-67cb-ef28-ecea-acaa45c11e17">If the property <tt>spatial:transform_type</tt> is absent or has the value <tt>affine</tt>, the array SHALL have a <tt>spatial:transform</tt> property, as the clause “spatial:transform” of the <tt>spatial</tt> convention specifies.</p></td></tr></tbody></table></div><div class="require" id="_86bcb043-e710-4f15-afb0-29257dfe6dbe"><table id="_req_spatial_multiscales" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_spatial_multiscales"></a><a class="header" href="#_req_spatial_multiscales">Requirement 9</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/spatial/multiscales</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 3: <tt><a href="#rc_spatial">http://www.opengis.net/spec/geozarr/1.0/req/spatial</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_2164d1ba-84b1-a142-465a-034e5b01f118">If the parent group of the array declares the <tt>spatial</tt> convention and has the attribute <tt>multiscales</tt> with a <tt>layout</tt>, the attributes of the group SHALL NOT contain <tt>spatial:transform</tt> or <tt>spatial:shape</tt>. If, in addition, the property <tt>spatial:transform_type</tt> is absent or has the value <tt>affine</tt>, each item of the <tt>layout</tt> SHALL contain <tt>spatial:transform</tt>. The clause “Usage with multiscales convention” of the <tt>spatial</tt> convention specifies these rules.</p></td></tr></tbody></table></div><div class="require" id="_4be356f1-e238-495d-bfaf-e6555353420f"><table id="_req_spatial_schema" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_spatial_schema"></a><a class="header" href="#_req_spatial_schema">Requirement 10</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/spatial/schema</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 3: <tt><a href="#rc_spatial">http://www.opengis.net/spec/geozarr/1.0/req/spatial</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_75e292ce-7379-5d52-6df1-dcf603fa3efb">Each <tt>zarr.json</tt> document that contains a property of the <tt>spatial</tt> convention for the array SHALL be valid against the schema of the <tt>spatial</tt> convention that <a href="#table-convention-identifiers">Table 1</a> gives.</p></td></tr></tbody></table></div><div id="_d745849b-6c2e-58ae-63eb-0ae59084f1fa" class="Note"><p><span class="note_label">NOTE 1:  </span>The properties <tt>spatial:bbox</tt>, <tt>spatial:shape</tt> and <tt>spatial:registration</tt> are optional. If they are present, the schema of the <tt>spatial</tt> convention checks their values. If <tt>spatial:registration</tt> is absent, the registration is <tt>pixel</tt>.</p></div><div id="_6d8d510c-cfda-02d2-ea7d-8250dee0affd" class="Note"><p><span class="note_label">NOTE 2:  </span>The <tt>spatial</tt> convention defines one transform type, <tt>affine</tt>, and permits other values of <tt>spatial:transform_type</tt>. For another value, this Standard does not specify how a reader gets the coordinates.</p></div><div id="_50d7ebcc-2d2e-589b-ab36-5ba54aaec0fa" class="Note"><p><span class="note_label">NOTE 3:  </span>The <tt>spatial</tt> convention describes the two horizontal axes only. An array can have other dimensions (for example time or band); this requirements class does not describe them.</p></div></div><div id="_c85775f3-abbe-8970-47cf-88044923dda7"><h1 id="_43df02ee-accc-e196-7c68-214a2aadcb34"><a class="anchor" href="#_c85775f3-abbe-8970-47cf-88044923dda7"></a><a class="header" href="#_c85775f3-abbe-8970-47cf-88044923dda7">5<span class="fmt-clause-delim">.</span>  Multiscales</a></h1><p id="_4062188d-14ae-6cc8-41b3-4512eb662b9c">The Multiscales requirements class defines a group that contains the same data at more than one resolution. The resolution levels and the relations between them are given with the Zarr convention <tt>multiscales</tt>.</p><div class="require" id="_947f1c92-e968-425c-84cd-ab7dea390b29"><table id="rc_multiscales" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#rc_multiscales"></a><a class="header" href="#rc_multiscales">Requirements class 4</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/req/multiscales</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr group</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Conformance class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Conformance class A.4: <tt><a href="#ats_multiscales">http://www.opengis.net/spec/geozarr/1.0/conf/multiscales</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Dependency</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">
+  <a href="http://www.opengis.net/spec/geozarr/1.0/req/core">http://www.opengis.net/spec/geozarr/1.0/req/core</a>
+<br />Zarr convention <tt>multiscales</tt>, tag <tt>v1.0</tt> (<a href="https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md">https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md</a>)</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Normative statements</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><a id="_7d87438c-461a-f677-26ba-2adc40bad35d"></a>Requirement 11: <tt><a href="#_req_multiscales_layout">/req/multiscales/layout</a></tt><br /><a id="_b12c1055-be73-793a-bd64-0354a8125a7e"></a>Requirement 12: <tt><a href="#_req_multiscales_assets">/req/multiscales/assets</a></tt><br /><a id="_a5e19dfe-4516-2268-5041-88268fc9040e"></a>Requirement 13: <tt><a href="#_req_multiscales_schema">/req/multiscales/schema</a></tt></td></tr></tbody></table></div><div class="require" id="_33b59512-4784-4cd5-bccb-aa0efa57924c"><table id="_req_multiscales_layout" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_multiscales_layout"></a><a class="header" href="#_req_multiscales_layout">Requirement 11</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/multiscales/layout</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 4: <tt><a href="#rc_multiscales">http://www.opengis.net/spec/geozarr/1.0/req/multiscales</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_314241ed-4653-58be-603e-2881e51723ae">The attributes of the group SHALL contain the property <tt>multiscales</tt> with a <tt>layout</tt>, as the clauses “layout” and “Layout Object” of the <tt>multiscales</tt> convention specify.</p></td></tr></tbody></table></div><div class="require" id="_a0f88aab-f217-46be-9e4c-54d77536b30d"><table id="_req_multiscales_assets" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_multiscales_assets"></a><a class="header" href="#_req_multiscales_assets">Requirement 12</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/multiscales/assets</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 4: <tt><a href="#rc_multiscales">http://www.opengis.net/spec/geozarr/1.0/req/multiscales</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_ce284061-90cf-89ca-9eb5-15e12ea5c157">Each <tt>asset</tt> value and each <tt>derived_from</tt> value of the <tt>layout</tt> SHALL be the path of a group or an array that exists in the hierarchy, relative to the group, as the clause “Asset Path Syntax” of the <tt>multiscales</tt> convention specifies.</p></td></tr></tbody></table></div><div class="require" id="_9f59eafb-038d-4628-9a89-2b4b77f1f1ec"><table id="_req_multiscales_schema" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_multiscales_schema"></a><a class="header" href="#_req_multiscales_schema">Requirement 13</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/multiscales/schema</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 4: <tt><a href="#rc_multiscales">http://www.opengis.net/spec/geozarr/1.0/req/multiscales</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_8a412846-366d-015d-47f3-c80d8d095eaf">The <tt>zarr.json</tt> document of the group SHALL be valid against the schema of the <tt>multiscales</tt> convention that <a href="#table-convention-identifiers">Table 1</a> gives.</p></td></tr></tbody></table></div><div id="_15d06418-ee76-f4c8-16f4-1f7f044fc211" class="Note"><p><span class="note_label">NOTE 1:  </span>The <tt>multiscales</tt> convention has no requirement on coordinates. If the group also declares the <tt>spatial</tt> convention, the requirement <tt>/req/spatial/multiscales</tt> applies to it.</p></div><div id="_7e4a45d2-4909-4bda-22a9-998aa07c5757" class="Note"><p><span class="note_label">NOTE 2:  </span>This requirements class does not require that each array of a resolution level conforms to the requirements classes “Proj” and “Spatial”.</p></div></div><div id="_d409b006-54e3-f694-f10f-06ef191c3450"><h1 id="_340336fc-fabf-ca54-0d20-2ae9784e3079"><a class="anchor" href="#_d409b006-54e3-f694-f10f-06ef191c3450"></a><a class="header" href="#_d409b006-54e3-f694-f10f-06ef191c3450">6<span class="fmt-clause-delim">.</span>  GeoZarr dataset</a></h1><p id="_76308577-6711-db83-a228-ef5b4744ea85">The GeoZarr dataset requirements class defines the minimum for a GeoZarr dataset: a hierarchy that conforms to the Core requirements class and that has at least one array with a coordinate reference system.</p><div class="require" id="_34541918-fe25-4cd9-be40-60327cef0a28"><table id="rc_dataset" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#rc_dataset"></a><a class="header" href="#rc_dataset">Requirements class 5</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/req/dataset</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Conformance class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Conformance class A.5: <tt><a href="#ats_dataset">http://www.opengis.net/spec/geozarr/1.0/conf/dataset</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Dependency</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">
+  <a href="http://www.opengis.net/spec/geozarr/1.0/req/core">http://www.opengis.net/spec/geozarr/1.0/req/core</a>
+<br />
+  <a href="http://www.opengis.net/spec/geozarr/1.0/req/proj">http://www.opengis.net/spec/geozarr/1.0/req/proj</a>
+<br />
+  <a href="http://www.opengis.net/spec/geozarr/1.0/req/spatial">http://www.opengis.net/spec/geozarr/1.0/req/spatial</a>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Normative statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;">Requirement 14: <tt><a href="#_req_dataset_minimum">/req/dataset/minimum</a></tt></td></tr></tbody></table></div><div class="require" id="_7644178b-d58b-4d4d-bfe8-81ef3fde4668"><table id="_req_dataset_minimum" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#_req_dataset_minimum"></a><a class="header" href="#_req_dataset_minimum">Requirement 14</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/req/dataset/minimum</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Included in</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 5: <tt><a href="#rc_dataset">http://www.opengis.net/spec/geozarr/1.0/req/dataset</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Statement</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><p id="_ef829408-a56d-145c-bd75-26272e71efe3">The hierarchy SHALL contain at least one array that conforms to the requirements class “Proj”. If that array has two or more dimensions, it SHALL also conform to the requirements class “Spatial”.</p></td></tr></tbody></table></div><div id="_0e0f4fb0-8a88-306e-2902-3fc7bb900c4b" class="Note"><p><span class="note_label">NOTE:  </span>A hierarchy that uses <tt>spatial</tt> without <tt>proj</tt> (data with no coordinate reference system), or only <tt>multiscales</tt>, can conform to those conventions, but it is not a GeoZarr dataset. “Two or more dimensions” counts all dimensions of the array.</p></div></div><br /><div id="_a44e031c-eb77-c61c-f9f5-a2e080599654" class="Section3"><h1 class="Annex" id="_66e2d72c-6c51-3bf2-5a63-6f83ecfa8f8b"><a class="anchor" href="#_a44e031c-eb77-c61c-f9f5-a2e080599654"></a><a class="header" href="#_a44e031c-eb77-c61c-f9f5-a2e080599654"><b>Annex A</b><br />(normative)<br /><b>Abstract Test Suite</b></a></h1><p style="display:none;" class="variant-title-toc">Annex A  Abstract Test Suite</p><div class="require" id="_dd7beacb-c9be-42eb-a127-ddad333b0c55"><table id="ats_core" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#ats_core"></a><a class="header" href="#ats_core">Conformance class A.1</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/conf/core</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 1: <tt><a href="#rc_core">http://www.opengis.net/spec/geozarr/1.0/req/core</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target Type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr hierarchy</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Conformance tests</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><a id="_9847902e-c8c5-e66a-890c-51b6ecc6bc04"></a>Abstract test A.1: <tt><a href="#ats_core_zarr">/conf/core/zarr</a></tt><br /><a id="_f39d64b0-8d92-aaaa-28ce-ce79db905081"></a>Abstract test A.2: <tt><a href="#ats_core_declaration">/conf/core/declaration</a></tt></td></tr></tbody></table></div><div id="_bdc4c20f-2b26-5449-6ea8-b3e5c73a9aa7"><h2 id="_b052370a-333f-1714-7fda-8c3b0cdce1ba"><a class="anchor" href="#_bdc4c20f-2b26-5449-6ea8-b3e5c73a9aa7"></a><a class="header" href="#_bdc4c20f-2b26-5449-6ea8-b3e5c73a9aa7">A.1<span class="fmt-clause-delim">.</span>  Conformance Class “Core”</a></h2>
+
+<div class="require" id="_f423d30b-fa7e-4ca7-9911-7581d7878224"><table id="ats_core_zarr" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTestTitle"><a class="anchor" href="#ats_core_zarr"></a><a class="header" href="#ats_core_zarr">Abstract test A.1</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/conf/core/zarr</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirement</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirement 1: <tt><a href="#_req_core_zarr">/req/core/zarr</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Test purpose</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;"><p id="_f4a3da74-055c-5719-0515-7088df855410">Verify that the hierarchy is a Zarr version 3 hierarchy.</p>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Test method</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><div class="ol_wrap"><ol type="a" class="steps"><li><p>Open the root of the hierarchy with a Zarr version 3 implementation. Verify that each <tt>zarr.json</tt> document is valid, with <tt>zarr_format</tt> equal to 3.</p>
+</li></ol></div></td></tr></tbody></table></div>
+
+<div class="require" id="_e6ad73ea-0e32-4d91-bb19-429dc3111eaf"><table id="ats_core_declaration" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTestTitle"><a class="anchor" href="#ats_core_declaration"></a><a class="header" href="#ats_core_declaration">Abstract test A.2</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/conf/core/declaration</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirement 2: <tt><a href="#_req_core_declaration">/req/core/declaration</a></tt><br />Requirement 3: <tt><a href="#_req_core_version">/req/core/version</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Test purpose</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;"><p id="_d388e9f6-d1d6-95dd-c449-1f0948a8fc9f">Verify that each node declares the GeoZarr conventions that it uses, with the identifiers of the tag <tt>v1.0</tt>.</p>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Test method</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><div class="ol_wrap"><ol type="a" class="steps"><li><p>For each group and array, read the <tt>attributes</tt>. Find the nodes that use a GeoZarr convention: an attribute name starts with <tt>proj:</tt> or <tt>spatial:</tt>, or the attribute with the name <tt>multiscales</tt> is present.</p>
+</li><li><p>For each of these nodes, verify that the attribute <tt>zarr_conventions</tt> is present and that its value is an array of Convention Metadata Objects.</p>
+</li><li><p>Verify that the array has an object for each GeoZarr convention that the node uses.</p>
+</li><li><p>For each such object, verify that <tt>uuid</tt>, <tt>schema_url</tt> and <tt>spec_url</tt>, where present, are equal to the values of <a href="#table-convention-identifiers">Table 1</a>. Validation of the <tt>zarr.json</tt> document against the schema of the convention at tag <tt>v1.0</tt> does this check.</p>
+</li></ol></div>
+
+
+</td></tr></tbody></table></div>
+
+<div class="require" id="_b5266c92-39ba-4c35-9143-73b0b563e322"><table id="ats_proj" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#ats_proj"></a><a class="header" href="#ats_proj">Conformance class A.2</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/conf/proj</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 2: <tt><a href="#rc_proj">http://www.opengis.net/spec/geozarr/1.0/req/proj</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target Type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr array</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Conformance test</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;">Abstract test A.3: <tt><a href="#ats_proj_crs">/conf/proj/crs</a></tt></td></tr></tbody></table></div>
+</div><div id="_220171b5-aa09-2af5-7553-05ff8a95abc0"><h2 id="_8e91591c-5191-9125-ab3a-b30c9a1683b7"><a class="anchor" href="#_220171b5-aa09-2af5-7553-05ff8a95abc0"></a><a class="header" href="#_220171b5-aa09-2af5-7553-05ff8a95abc0">A.2<span class="fmt-clause-delim">.</span>  Conformance Class “Proj”</a></h2>
+
+<div class="require" id="_e0f0deab-b03d-4a6b-9bc7-cda5e877504e"><table id="ats_proj_crs" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTestTitle"><a class="anchor" href="#ats_proj_crs"></a><a class="header" href="#ats_proj_crs">Abstract test A.3</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/conf/proj/crs</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirement 4: <tt><a href="#_req_proj_crs">/req/proj/crs</a></tt><br />Requirement 5: <tt><a href="#_req_proj_values">/req/proj/values</a></tt><br />Requirement 6: <tt><a href="#_req_proj_schema">/req/proj/schema</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Test purpose</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;"><p id="_017848f7-ebac-9b02-fc48-987041b32fb0">Verify that the array identifies a coordinate reference system with the <tt>proj</tt> convention.</p>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Test method</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><div class="ol_wrap"><ol type="a" class="steps"><li><p>Read the <tt>attributes</tt> of the array. If they contain none of <tt>proj:code</tt>, <tt>proj:wkt2</tt> and <tt>proj:projjson</tt>, read the <tt>attributes</tt> of the parent group. Verify that one or more of the three properties is present.</p>
+</li><li><p>Validate the <tt>zarr.json</tt> document that contains the properties against the schema of the <tt>proj</tt> convention at tag <tt>v1.0</tt>.</p>
+</li><li><p>Verify that an external tool can identify a CRS from each property that is present.</p>
+</li></ol></div>
+
+</td></tr></tbody></table></div>
+
+<div class="require" id="_e5678c83-ca0d-4725-a339-94971b838dea"><table id="ats_spatial" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#ats_spatial"></a><a class="header" href="#ats_spatial">Conformance class A.3</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/conf/spatial</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 3: <tt><a href="#rc_spatial">http://www.opengis.net/spec/geozarr/1.0/req/spatial</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target Type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr array</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Conformance tests</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><a id="_1ebc0723-1e01-f949-0ef7-a6e8e1ef0f29"></a>Abstract test A.4: <tt><a href="#ats_spatial_dimensions">/conf/spatial/dimensions</a></tt><br /><a id="_cdfadb8f-a4d6-bbde-5e83-4dcab4a852f0"></a>Abstract test A.5: <tt><a href="#ats_spatial_transform">/conf/spatial/transform</a></tt></td></tr></tbody></table></div>
+</div><div id="_9b8ad072-c838-c90b-ad97-a147d1598809"><h2 id="_0cb1d3fc-53ff-4fcd-49e1-b486d448db89"><a class="anchor" href="#_9b8ad072-c838-c90b-ad97-a147d1598809"></a><a class="header" href="#_9b8ad072-c838-c90b-ad97-a147d1598809">A.3<span class="fmt-clause-delim">.</span>  Conformance Class “Spatial”</a></h2>
+
+<div class="require" id="_6569a6ed-a977-435e-bf6e-efa629874490"><table id="ats_spatial_dimensions" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTestTitle"><a class="anchor" href="#ats_spatial_dimensions"></a><a class="header" href="#ats_spatial_dimensions">Abstract test A.4</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/conf/spatial/dimensions</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirement 7: <tt><a href="#_req_spatial_dimensions">/req/spatial/dimensions</a></tt><br />Requirement 10: <tt><a href="#_req_spatial_schema">/req/spatial/schema</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Test purpose</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;"><p id="_e8d23cc6-bae5-e89c-d002-72d5bc6cdda8">Verify that the two horizontal dimensions of the array are identified.</p>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Test method</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><div class="ol_wrap"><ol type="a" class="steps"><li><p>Read <tt>spatial:dimensions</tt> from the <tt>attributes</tt> of the array. If it is absent, read it from the <tt>attributes</tt> of the parent group. Verify that it is present.</p>
+</li><li><p>Verify that the metadata of the array has <tt>dimension_names</tt> and that each entry of <tt>spatial:dimensions</tt> is equal to one entry of <tt>dimension_names</tt>.</p>
+</li><li><p>Validate each <tt>zarr.json</tt> document that was read against the schema of the <tt>spatial</tt> convention at tag <tt>v1.0</tt>.</p>
+</li></ol></div>
+
+</td></tr></tbody></table></div>
+
+<div class="require" id="_e17a8a9f-dde4-430f-afe2-84593657c026"><table id="ats_spatial_transform" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTestTitle"><a class="anchor" href="#ats_spatial_transform"></a><a class="header" href="#ats_spatial_transform">Abstract test A.5</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/conf/spatial/transform</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirement 8: <tt><a href="#_req_spatial_transform">/req/spatial/transform</a></tt><br />Requirement 9: <tt><a href="#_req_spatial_multiscales">/req/spatial/multiscales</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Test purpose</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;"><p id="_e64acac0-a996-c845-6fb4-e11dccd68870">Verify that the array has a transform from array indices to coordinates.</p>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Test method</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><div class="ol_wrap"><ol type="a" class="steps"><li><p>If the parent group declares the <tt>spatial</tt> convention and has the attribute <tt>multiscales</tt> with a <tt>layout</tt>: verify that the <tt>attributes</tt> of the group contain no <tt>spatial:transform</tt> and no <tt>spatial:shape</tt>.</p>
+</li><li><p>If <tt>spatial:transform_type</tt> is present with a value that is not <tt>affine</tt>, the test passes with no more steps.</p>
+</li><li><p>If the parent group declares the <tt>spatial</tt> convention and has the attribute <tt>multiscales</tt> with a <tt>layout</tt>: verify that each item of the <tt>layout</tt> contains <tt>spatial:transform</tt>.</p>
+</li><li><p>If not: verify that <tt>spatial:transform</tt> is in the <tt>attributes</tt> of the array or of the parent group.</p>
+</li></ol></div>
+
+
+</td></tr></tbody></table></div>
+
+<div class="require" id="_98d73c56-3cb7-41ee-8e9f-1225af4cb251"><table id="ats_multiscales" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#ats_multiscales"></a><a class="header" href="#ats_multiscales">Conformance class A.4</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/conf/multiscales</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 4: <tt><a href="#rc_multiscales">http://www.opengis.net/spec/geozarr/1.0/req/multiscales</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target Type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr group</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Conformance tests</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><a id="_f90035c9-456e-cbfe-6c7f-ce3704e2169a"></a>Abstract test A.6: <tt><a href="#ats_multiscales_layout">/conf/multiscales/layout</a></tt><br /><a id="_eebb64c5-cf90-0f10-07ef-3596b7d090d7"></a>Abstract test A.7: <tt><a href="#ats_multiscales_assets">/conf/multiscales/assets</a></tt></td></tr></tbody></table></div>
+</div><div id="_c96d0671-aeea-b4c5-bbbd-db204a47db02"><h2 id="_b57b4340-4173-442f-d650-f69edcb588b9"><a class="anchor" href="#_c96d0671-aeea-b4c5-bbbd-db204a47db02"></a><a class="header" href="#_c96d0671-aeea-b4c5-bbbd-db204a47db02">A.4<span class="fmt-clause-delim">.</span>  Conformance Class “Multiscales”</a></h2>
+
+<div class="require" id="_5cede0de-3d7f-4e6d-a5cf-f6f3fdc9533c"><table id="ats_multiscales_layout" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTestTitle"><a class="anchor" href="#ats_multiscales_layout"></a><a class="header" href="#ats_multiscales_layout">Abstract test A.6</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/conf/multiscales/layout</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirement 11: <tt><a href="#_req_multiscales_layout">/req/multiscales/layout</a></tt><br />Requirement 13: <tt><a href="#_req_multiscales_schema">/req/multiscales/schema</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Test purpose</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;"><p id="_3726f2f9-92bd-b4ce-b8e8-7bb982788349">Verify that the group has a layout of resolution levels.</p>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Test method</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><div class="ol_wrap"><ol type="a" class="steps"><li><p>Read the <tt>attributes</tt> of the group. Verify that <tt>multiscales</tt> is present and has a <tt>layout</tt> with one or more items.</p>
+</li><li><p>Validate the <tt>zarr.json</tt> document of the group against the schema of the <tt>multiscales</tt> convention at tag <tt>v1.0</tt>.</p>
+</li></ol></div>
+</td></tr></tbody></table></div>
+
+<div class="require" id="_fc1536fe-2ab4-4d7e-80e8-ba9c7b1b465a"><table id="ats_multiscales_assets" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTestTitle"><a class="anchor" href="#ats_multiscales_assets"></a><a class="header" href="#ats_multiscales_assets">Abstract test A.7</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/conf/multiscales/assets</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirement</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirement 12: <tt><a href="#_req_multiscales_assets">/req/multiscales/assets</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Test purpose</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;"><p id="_6bbbf3c2-cd20-b972-086f-756b324a0537">Verify that each resolution level of the layout exists.</p>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Test method</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><div class="ol_wrap"><ol type="a" class="steps"><li><p>For each item of the <tt>layout</tt>, open the node at the path <tt>asset</tt>, relative to the group. Verify that it is a group or an array. Do the same for <tt>derived_from</tt>, if it is present.</p>
+</li></ol></div></td></tr></tbody></table></div>
+
+<div class="require" id="_a275c13a-6cef-4af6-8486-f7c213df05ab"><table id="ats_dataset" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTitle"><a class="anchor" href="#ats_dataset"></a><a class="header" href="#ats_dataset">Conformance class A.5</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>http://www.opengis.net/spec/geozarr/1.0/conf/dataset</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirements class</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirements class 5: <tt><a href="#rc_dataset">http://www.opengis.net/spec/geozarr/1.0/req/dataset</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Target Type</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Zarr hierarchy</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Conformance test</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;">Abstract test A.8: <tt><a href="#ats_dataset_minimum">/conf/dataset/minimum</a></tt></td></tr></tbody></table></div>
+</div><div id="_9c443e41-4abd-2122-24f7-525805d17793"><h2 id="_e479413b-b0ff-8025-b944-08566d7215cf"><a class="anchor" href="#_9c443e41-4abd-2122-24f7-525805d17793"></a><a class="header" href="#_9c443e41-4abd-2122-24f7-525805d17793">A.5<span class="fmt-clause-delim">.</span>  Conformance Class “GeoZarr dataset”</a></h2>
+
+<div class="require" id="_99ed39e7-ddcb-4c21-9a51-e04af6e268c5"><table id="ats_dataset_minimum" class="modspec" style="border-width:1px;border-spacing:0;"><thead><tr><th colspan="2" style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="colgroup"><p class="RecommendationTestTitle"><a class="anchor" href="#ats_dataset_minimum"></a><a class="header" href="#ats_dataset_minimum">Abstract test A.8</a></p></th></tr></thead><tbody><tr><th style="font-weight:bold;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;" scope="row">Identifier</th><td style="border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><tt>/conf/dataset/minimum</tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Requirement</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;">Requirement 14: <tt><a href="#_req_dataset_minimum">/req/dataset/minimum</a></tt></td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.0pt;" scope="row">Test purpose</th><td style="border-top:none;border-bottom:solid windowtext 1.0pt;"><p id="_22d9c64b-4b31-c8f3-fcf2-d394203df7c5">Verify that the hierarchy has at least one array that identifies a coordinate reference system and, if it has two or more dimensions, that conforms to the requirements class “Spatial”.</p>
+</td></tr><tr><th style="font-weight:bold;border-top:none;border-bottom:solid windowtext 1.5pt;" scope="row">Test method</th><td style="border-top:none;border-bottom:solid windowtext 1.5pt;"><div class="ol_wrap"><ol type="a" class="steps"><li><p>Find the arrays that pass the abstract tests of the conformance class “Proj”. Verify that there is at least one.</p>
+</li><li><p>Verify that at least one of these arrays has fewer than two dimensions, or passes the abstract tests of the conformance class “Spatial”.</p>
+</li></ol></div>
+</td></tr></tbody></table></div>
+</div></div><br /><div id="_fe6473c8-b2bf-d5fb-44d8-4a26e950c184" class="Section3"><h1 class="Annex" id="_48155c43-8cf4-bf81-0742-1c23e9c77494"><a class="anchor" href="#_fe6473c8-b2bf-d5fb-44d8-4a26e950c184"></a><a class="header" href="#_fe6473c8-b2bf-d5fb-44d8-4a26e950c184"><b>Annex B</b><br />(informative)<br /><b>Examples</b></a></h1><p style="display:none;" class="variant-title-toc">Annex B  Examples</p><p id="_8d6eed42-81d5-f830-9f28-849ee349e0b4">The examples in this annex are <tt>zarr.json</tt> documents. They come from the examples of the <tt>spatial</tt> convention, with the identifiers of the tag <tt>v1.0</tt>.</p><div id="_d19f60b9-ad3c-ae54-413f-d1fce4de8b95"><h2 id="_e742cf2a-9ec3-41aa-83d8-4cfd2f3c00c7"><a class="anchor" href="#_d19f60b9-ad3c-ae54-413f-d1fce4de8b95"></a><a class="header" href="#_d19f60b9-ad3c-ae54-413f-d1fce4de8b95">B.1<span class="fmt-clause-delim">.</span>  Array with a coordinate reference system and a transform</a></h2>
+
+<p id="_0fc8a725-b56f-e6cf-3d95-25286ad83ae6">This array conforms to the requirements classes “Proj” and “Spatial”. A hierarchy that contains it and that conforms to the requirements class “Core” is a GeoZarr dataset.</p>
+
+<details open="open"><summary>Listing B.1</summary><figure id="_13e54e7d-cb59-aa9b-49ab-466055261efb" class="sourcecode" spellcheck="false" translation="no"><pre><span class="p">{</span><span class="w"><br />  </span><span class="nl">"zarr_format"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"><br />  </span><span class="nl">"node_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"array"</span><span class="p">,</span><span class="w"><br />  </span><span class="nl">"dimension_names"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />    </span><span class="s2">"Y"</span><span class="p">,</span><span class="w"><br />    </span><span class="s2">"X"</span><span class="w"><br />  </span><span class="p">],</span><span class="w"><br />  </span><span class="nl">"attributes"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"><br />    </span><span class="nl">"zarr_conventions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />      </span><span class="p">{</span><span class="w"><br />        </span><span class="nl">"schema_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"spec_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://github.com/zarr-conventions/proj/blob/v1.0/README.md"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"uuid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f17cb550-5864-4468-aeb7-f3180cfb622f"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"proj"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Coordinate reference system information for geospatial data"</span><span class="w"><br />      </span><span class="p">},</span><span class="w"><br />      </span><span class="p">{</span><span class="w"><br />        </span><span class="nl">"schema_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"spec_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://github.com/zarr-conventions/spatial/blob/v1.0/README.md"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"uuid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"689b58e2-cf7b-45e0-9fff-9cfc0883d6b4"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"spatial"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Spatial coordinate information"</span><span class="w"><br />      </span><span class="p">}</span><span class="w"><br />    </span><span class="p">],</span><span class="w"><br />    </span><span class="nl">"proj:code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"EPSG:3857"</span><span class="p">,</span><span class="w"><br />    </span><span class="nl">"spatial:dimensions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />      </span><span class="s2">"Y"</span><span class="p">,</span><span class="w"><br />      </span><span class="s2">"X"</span><span class="w"><br />    </span><span class="p">],</span><span class="w"><br />    </span><span class="nl">"spatial:bbox"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />      </span><span class="mf">-20037508.342789244</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">-20037508.342789244</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">20037508.342789244</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">20037508.342789244</span><span class="w"><br />    </span><span class="p">],</span><span class="w"><br />    </span><span class="nl">"spatial:transform"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />      </span><span class="mf">156543.03392804097</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">-20037508.342789244</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">-156543.03392804097</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">20037508.342789244</span><span class="w"><br />    </span><span class="p">]</span><span class="w"><br />  </span><span class="p">}</span><span class="w"><br /></span><span class="p">}</span></pre></figure></details>
+
+</div><div id="_772c4ca5-8ee4-5983-b166-520845a36663"><h2 id="_06a68be3-2faf-48ee-7376-4803b1952dea"><a class="anchor" href="#_772c4ca5-8ee4-5983-b166-520845a36663"></a><a class="header" href="#_772c4ca5-8ee4-5983-b166-520845a36663">B.2<span class="fmt-clause-delim">.</span>  Group with resolution levels</a></h2>
+
+<p id="_fd98489a-1eb3-4121-42df-673f96be45f5">This group conforms to the requirements class “Multiscales”. It also declares the <tt>proj</tt> and <tt>spatial</tt> conventions: the coordinate reference system is on the group, and each item of the <tt>layout</tt> has its <tt>spatial:transform</tt>.</p>
+
+<details open="open"><summary>Listing B.2</summary><figure id="_41b2f4a8-fe1d-c742-0d9f-372eeaab70fb" class="sourcecode" spellcheck="false" translation="no"><pre><span class="p">{</span><span class="w"><br />  </span><span class="nl">"zarr_format"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"><br />  </span><span class="nl">"node_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"group"</span><span class="p">,</span><span class="w"><br />  </span><span class="nl">"attributes"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"><br />    </span><span class="nl">"zarr_conventions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />      </span><span class="p">{</span><span class="w"><br />        </span><span class="nl">"schema_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"spec_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"uuid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"d35379db-88df-4056-af3a-620245f8e347"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"multiscales"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Multiscale layout of zarr datasets"</span><span class="w"><br />      </span><span class="p">},</span><span class="w"><br />      </span><span class="p">{</span><span class="w"><br />        </span><span class="nl">"schema_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"spec_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://github.com/zarr-conventions/proj/blob/v1.0/README.md"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"uuid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f17cb550-5864-4468-aeb7-f3180cfb622f"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"proj"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Coordinate reference system information for geospatial data"</span><span class="w"><br />      </span><span class="p">},</span><span class="w"><br />      </span><span class="p">{</span><span class="w"><br />        </span><span class="nl">"schema_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"spec_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://github.com/zarr-conventions/spatial/blob/v1.0/README.md"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"uuid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"689b58e2-cf7b-45e0-9fff-9cfc0883d6b4"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"spatial"</span><span class="p">,</span><span class="w"><br />        </span><span class="nl">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Spatial coordinate information"</span><span class="w"><br />      </span><span class="p">}</span><span class="w"><br />    </span><span class="p">],</span><span class="w"><br />    </span><span class="nl">"multiscales"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"><br />      </span><span class="nl">"layout"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />        </span><span class="p">{</span><span class="w"><br />          </span><span class="nl">"asset"</span><span class="p">:</span><span class="w"> </span><span class="s2">"r10m"</span><span class="p">,</span><span class="w"><br />          </span><span class="nl">"transform"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"><br />            </span><span class="nl">"scale"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />              </span><span class="mf">1.0</span><span class="p">,</span><span class="w"><br />              </span><span class="mf">1.0</span><span class="w"><br />            </span><span class="p">],</span><span class="w"><br />            </span><span class="nl">"translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />              </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />              </span><span class="mf">0.0</span><span class="w"><br />            </span><span class="p">]</span><span class="w"><br />          </span><span class="p">},</span><span class="w"><br />          </span><span class="nl">"spatial:shape"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />            </span><span class="mi">1200</span><span class="p">,</span><span class="w"><br />            </span><span class="mi">1200</span><span class="w"><br />          </span><span class="p">],</span><span class="w"><br />          </span><span class="nl">"spatial:transform"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />            </span><span class="mf">10.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">500000.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">-10.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">5000000.0</span><span class="w"><br />          </span><span class="p">]</span><span class="w"><br />        </span><span class="p">},</span><span class="w"><br />        </span><span class="p">{</span><span class="w"><br />          </span><span class="nl">"asset"</span><span class="p">:</span><span class="w"> </span><span class="s2">"r20m"</span><span class="p">,</span><span class="w"><br />          </span><span class="nl">"derived_from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"r10m"</span><span class="p">,</span><span class="w"><br />          </span><span class="nl">"transform"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"><br />            </span><span class="nl">"scale"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />              </span><span class="mf">2.0</span><span class="p">,</span><span class="w"><br />              </span><span class="mf">2.0</span><span class="w"><br />            </span><span class="p">],</span><span class="w"><br />            </span><span class="nl">"translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />              </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />              </span><span class="mf">0.0</span><span class="w"><br />            </span><span class="p">]</span><span class="w"><br />          </span><span class="p">},</span><span class="w"><br />          </span><span class="nl">"spatial:shape"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />            </span><span class="mi">600</span><span class="p">,</span><span class="w"><br />            </span><span class="mi">600</span><span class="w"><br />          </span><span class="p">],</span><span class="w"><br />          </span><span class="nl">"spatial:transform"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />            </span><span class="mf">20.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">500000.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">-20.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">5000000.0</span><span class="w"><br />          </span><span class="p">]</span><span class="w"><br />        </span><span class="p">},</span><span class="w"><br />        </span><span class="p">{</span><span class="w"><br />          </span><span class="nl">"asset"</span><span class="p">:</span><span class="w"> </span><span class="s2">"r60m"</span><span class="p">,</span><span class="w"><br />          </span><span class="nl">"derived_from"</span><span class="p">:</span><span class="w"> </span><span class="s2">"r10m"</span><span class="p">,</span><span class="w"><br />          </span><span class="nl">"transform"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"><br />            </span><span class="nl">"scale"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />              </span><span class="mf">6.0</span><span class="p">,</span><span class="w"><br />              </span><span class="mf">6.0</span><span class="w"><br />            </span><span class="p">],</span><span class="w"><br />            </span><span class="nl">"translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />              </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />              </span><span class="mf">0.0</span><span class="w"><br />            </span><span class="p">]</span><span class="w"><br />          </span><span class="p">},</span><span class="w"><br />          </span><span class="nl">"spatial:shape"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />            </span><span class="mi">200</span><span class="p">,</span><span class="w"><br />            </span><span class="mi">200</span><span class="w"><br />          </span><span class="p">],</span><span class="w"><br />          </span><span class="nl">"spatial:transform"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />            </span><span class="mf">60.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">500000.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">0.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">-60.0</span><span class="p">,</span><span class="w"><br />            </span><span class="mf">5000000.0</span><span class="w"><br />          </span><span class="p">]</span><span class="w"><br />        </span><span class="p">}</span><span class="w"><br />      </span><span class="p">]</span><span class="w"><br />    </span><span class="p">},</span><span class="w"><br />    </span><span class="nl">"proj:code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"EPSG:32633"</span><span class="p">,</span><span class="w"><br />    </span><span class="nl">"spatial:dimensions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />      </span><span class="s2">"Y"</span><span class="p">,</span><span class="w"><br />      </span><span class="s2">"X"</span><span class="w"><br />    </span><span class="p">],</span><span class="w"><br />    </span><span class="nl">"spatial:bbox"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w"><br />      </span><span class="mf">500000.0</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">4988000.0</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">512000.0</span><span class="p">,</span><span class="w"><br />      </span><span class="mf">5000000.0</span><span class="w"><br />    </span><span class="p">]</span><span class="w"><br />  </span><span class="p">}</span><span class="w"><br /></span><span class="p">}</span></pre></figure></details>
+
+</div></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+    //TOC toggle animation
+    (function() {
+      const jqNav = $('nav');
+      const jqBody = $('body');
+      const jqToggle = $('#toggle');
+      const animationSpeed = 'slow';
+
+      if(!jqNav.length || !jqToggle.length) {
+        return;
+      }
+
+      const navWidthExpanded = jqNav.outerWidth();
+      const bodyPaddingLeftExpanded =
+        parseFloat(jqBody.css('paddingLeft')) > 0 ?
+          jqBody.css('paddingLeft') : navWidthExpanded + 'px';
+      const expandedToggleLeft = navWidthExpanded + 'px';
+      let bandWidth = 0;
+
+      $('.document-stage-band:visible, .document-type-band:visible')
+        .each(function() {
+          const bounds = this.getBoundingClientRect();
+          bandWidth = Math.max(bandWidth, bounds.right);
+        });
+
+      const toggleWidth = jqToggle.outerWidth();
+      const collapsedToggleLeft = bandWidth + 'px';
+      const collapsedBodyPaddingLeft = bandWidth + toggleWidth + 'px';
+      jqToggle.css({
+        'left': jqNav.is(':visible') ? expandedToggleLeft : collapsedToggleLeft,
+        'top': '0px'
+      });
+
+      jqToggle.on('click', function() {
+        const isNavVisible = jqNav.is(':visible');
+        const navLeft = isNavVisible ? '-' + navWidthExpanded + 'px' : '0px';
+        const bodyPaddingLeft =
+          isNavVisible ? collapsedBodyPaddingLeft : bodyPaddingLeftExpanded;
+        const toggleLeft =
+          isNavVisible ? collapsedToggleLeft : expandedToggleLeft;
+
+        jqNav.stop(true, true);
+        jqBody.stop(true, true);
+        jqToggle.stop(true, true);
+
+        if(!isNavVisible) {
+          jqNav.show();
+        }
+        jqNav.animate({'left': navLeft}, animationSpeed, function() {
+          if(isNavVisible) {jqNav.hide()}
+        });
+        jqBody.animate({'paddingLeft': bodyPaddingLeft}, animationSpeed);
+        jqToggle.animate({'left': toggleLeft}, animationSpeed);
+      });
+    })();
+  </script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+	  $('[id^=toc]').each(function ()
+	  {
+	     var currentToc = $(this);
+       var url = window.location.href;
+            currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "'></a>");
+	  });
+});
+*/
+</script>
+
+  <script>
+    document.querySelectorAll('*|svg a').forEach(function(item) {
+      var loc = item.getAttribute('href');
+      if (loc !== null && loc.startsWith('#')) {
+  item.setAttribute('href', location.pathname + loc);
+      }
+});
+  </script>
+
+
+<script>
+
+// jQuery Inline Footnotes v1.0.3
+// Copyright (c) 2011 Vesa Vänskä, released under the MIT License.
+
+// Generated by CoffeeScript 1.6.1
+(function() {
+
+  (function($) {
+    $.inlineFootnote = function(el, options) {
+      var _this = this;
+      this.el = $(el);
+      this.el.data("inlineFootnote", this);
+      this.initialize = function() {
+        this.options = $.extend({}, $.inlineFootnote.defaultOptions, options);
+        this.footnoteId = this.el.attr("href").match(/#(.*)/)[1];
+        if (this.footnoteId) {
+          this.el.mouseenter(this.openBox);
+          return $("body").mousemove(this.closeBox);
+        }
+      };
+      this.openBox = function(event) {
+        var footnoteContent, linkOffset;
+        if (!_this.box) {
+          footnoteContent = $("[id='" + _this.footnoteId + "']").children().filter(":not('" + _this.options.hideFromContent + "')");
+          linkOffset = _this.el.offset();
+          _this.box = $("<div ></div>", {
+            id: _this.options.boxId,
+            html: footnoteContent.clone().find(_this.options.hideFromContent).remove().end(),
+            css: {
+              position: "absolute",
+              top: linkOffset.top,
+              left: linkOffset.left + _this.el.outerWidth()
+            }
+          }).appendTo("body");
+          return _this.positionBox();
+        }
+      };
+      this.closeBox = function(event) {
+        if (_this.box) {
+          if (_this.isHoveringFootnote(event)) {
+            clearTimeout(_this.closeTimeout);
+            return _this.closeTimeout = null;
+          } else {
+            if (!_this.closeTimeout) {
+              return _this.closeTimeout = setTimeout((function() {
+                _this.box.remove();
+                return _this.box = null;
+              }), _this.options.hideDelay);
+            }
+          }
+        }
+      };
+      this.isHoveringFootnote = function(event) {
+        return this.box.is(event.target) || $(event.target).closest(this.box).length > 0 || event.target === this.el[0];
+      };
+      this.positionBox = function() {
+        var boxHorizontalPadding, boxLeft, boxWidth, linkLeftOffset, windowWidth;
+        boxHorizontalPadding = parseInt(this.box.css("padding-left")) + parseInt(this.box.css("padding-right"));
+        linkLeftOffset = this.el.offset().left;
+        windowWidth = $(window).width();
+        if ((windowWidth / 2) > linkLeftOffset) {
+          boxLeft = linkLeftOffset + 20;
+          boxWidth = windowWidth - boxLeft - boxHorizontalPadding - this.options.boxMargin * 2;
+          if (boxWidth > this.options.maximumBoxWidth) {
+            boxWidth = this.options.maximumBoxWidth;
+          }
+        } else {
+          boxWidth = linkLeftOffset - boxHorizontalPadding - this.options.boxMargin * 2;
+          if (boxWidth > this.options.maximumBoxWidth) {
+            boxWidth = this.options.maximumBoxWidth;
+          }
+          boxLeft = linkLeftOffset - boxWidth - this.options.boxMargin * 2;
+        }
+        return this.box.css({
+          width: boxWidth,
+          left: boxLeft
+        });
+      };
+      return this.initialize();
+    };
+    $.inlineFootnote.defaultOptions = {
+      boxMargin: 20,
+      hideDelay: 200,
+      hideFromContent: "[rel=footnote]",
+      maximumBoxWidth: 500,
+      boxId: "footnote_box"
+    };
+    return $.fn.inlineFootnote = function(options) {
+      return this.each(function() {
+        return new $.inlineFootnote(this, options);
+      });
+    };
+  })(jQuery);
+
+}).call(this);
+</script>
+
+<script>
+      $(function() {
+        $("[rel=footnote]").inlineFootnote();
+        });
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+    <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+
+<script>
+// use .collapsible element to toggle visibility of element following it
+var coll = document.getElementsByClassName("collapsible");
+var i;
+
+for (i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    if (content.style.maxHeight){
+      content.style.maxHeight = null;
+    } else {
+      content.style.maxHeight = content.scrollHeight + "px";
+    }
+  });
+}
+</script>
+<script>
+const activeBtns = document.querySelectorAll('.collapsible.active')
+
+// check if there are any active buttons, and open the content for each of them as default
+if (activeBtns.length) {
+    activeBtns.forEach(btn => {
+        const content = btn.nextElementSibling
+        content.style.maxHeight = content.scrollHeight + 'px'
+    })
+}
+</script>
+
+</html>

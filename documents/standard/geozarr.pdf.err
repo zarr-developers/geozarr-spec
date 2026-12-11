@@ -1,0 +1,8 @@
+Page #3: Font "Fira Code,normal,700" not found. Substituting with "Fira Code,normal,400".
+WARNING: Font file '/github/home/.metanorma/fonts/Lato-Regular.ttf' (font family 'Lato', style 'normal', weight 'normal/400') doesn't exist. Replaced by 'NotoSans-Regular' (/github/home/.metanorma/fonts/NotoSans-Regular.ttf).
+WARNING: Font file '/github/home/.metanorma/fonts/Lato-Bold.ttf' (font family 'Lato', style 'normal', weight 'bold/700') doesn't exist. Replaced by 'NotoSans-Bold' (/github/home/.metanorma/fonts/NotoSans-Bold.ttf).
+WARNING: Font file '/github/home/.metanorma/fonts/Lato-Italic.ttf' (font family 'Lato', style 'italic', weight 'normal/400') doesn't exist. Replaced by 'NotoSans-Italic' (/github/home/.metanorma/fonts/NotoSans-Italic.ttf).
+WARNING: Font file '/github/home/.metanorma/fonts/Lato-BoldItalic.ttf' (font family 'Lato', style 'italic', weight 'bold/700') doesn't exist. Replaced by 'NotoSans-BoldItalic' (/github/home/.metanorma/fonts/NotoSans-BoldItalic.ttf).
+WARNING: Font file '/github/home/.metanorma/fonts/Lato-Light.ttf' (font family 'Lato', style 'normal', weight '300/300') doesn't exist. Replaced by 'NotoSans-Regular' (/github/home/.metanorma/fonts/NotoSans-Regular.ttf).
+WARNING: Font file '/github/home/.metanorma/fonts/Lato-LightItalic.ttf' (font family 'Lato', style 'italic', weight '300/300') doesn't exist. Replaced by 'NotoSans-Italic' (/github/home/.metanorma/fonts/NotoSans-Italic.ttf).
+

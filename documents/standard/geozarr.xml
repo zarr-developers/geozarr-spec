@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="2.10.6" schema-version="v2.3.0" flavor="ogc">
+<bibdata type="standard">
+<title language="en" type="main">OGC GeoZarr Standard</title>
+<contributor><role type="author"><description>committee</description></role><organization>
+<name>Open Geospatial Consortium</name>
+<subdivision type="Committee">
+<name>technical</name>
+</subdivision><abbreviation>OGC</abbreviation></organization></contributor><contributor><role type="publisher"/><organization>
+<name>Open Geospatial Consortium</name>
+<abbreviation>OGC</abbreviation></organization></contributor><version>1.0</version><language>en</language><script>Latn</script><status><stage>draft</stage></status><copyright><from>2026</from><owner><organization>
+<name>Open Geospatial Consortium</name>
+<abbreviation>OGC</abbreviation></organization></owner></copyright><ext><doctype>standard</doctype><subdoctype>implementation</subdoctype><flavor>ogc</flavor><stage>draft</stage></ext></bibdata><metanorma-extension><semantic-metadata><stage-published>false</stage-published></semantic-metadata>
+<presentation-metadata><document-scheme>2026</document-scheme><output-extensions>xml,html,pdf</output-extensions><color-admonition-caution>rgb(79, 129, 189)</color-admonition-caution><color-admonition-editor>rgb(79, 129, 189)</color-admonition-editor><color-admonition-important>rgb(79, 129, 189)</color-admonition-important><color-admonition-note>rgb(79, 129, 189)</color-admonition-note><color-admonition-safety-precaution>rgb(79, 129, 189)</color-admonition-safety-precaution><color-admonition-tip>rgb(79, 129, 189)</color-admonition-tip><color-admonition-todo>rgb(79, 129, 189)</color-admonition-todo><color-admonition-warning>rgb(79, 129, 189)</color-admonition-warning><color-background-definition-description>rgb(242, 251, 255)</color-background-definition-description><color-background-definition-term>rgb(215, 243, 255)</color-background-definition-term><color-background-page>rgb(33, 55, 92)</color-background-page><color-background-table-header>rgb(33, 55, 92)</color-background-table-header><color-background-table-row-even>rgb(252, 246, 222)</color-background-table-row-even><color-background-table-row-odd>rgb(254, 252, 245)</color-background-table-row-odd><color-background-term-admitted-label>rgb(223, 236, 249)</color-background-term-admitted-label><color-background-term-deprecated-label>rgb(237, 237, 238)</color-background-term-deprecated-label><color-background-term-preferred-label>rgb(249, 235, 187)</color-background-term-preferred-label><color-background-text-label-legacy>rgb(33, 60, 107)</color-background-text-label-legacy><color-secondary-shade-1>rgb(0, 177, 255)</color-secondary-shade-1><color-secondary-shade-2>rgb(0, 177, 255)</color-secondary-shade-2><color-text>rgb(88, 89, 91)</color-text><color-text-title>rgb(33, 55, 92)</color-text-title><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>2</doc-toc-heading-levels><pdf-toc-heading-levels>2</pdf-toc-heading-levels></presentation-metadata><table anchor="_misccontainer_anchor_aliases" id="_18da456b-955b-f706-3860-1454ce325648"><tbody><tr><th>rc_core</th><td>http://www.opengis.net/spec/geozarr/1.0/req/core</td><td>http___www.opengis.net_spec_geozarr_1.0_req_core</td></tr><tr><th>/req/core/zarr</th><td>/req/core/zarr</td><td>_req_core_zarr</td></tr><tr><th>/req/core/declaration</th><td>/req/core/declaration</td><td>_req_core_declaration</td></tr><tr><th>/req/core/version</th><td>/req/core/version</td><td>_req_core_version</td></tr><tr><th>rc_proj</th><td>http://www.opengis.net/spec/geozarr/1.0/req/proj</td><td>http___www.opengis.net_spec_geozarr_1.0_req_proj</td></tr><tr><th>/req/proj/crs</th><td>/req/proj/crs</td><td>_req_proj_crs</td></tr><tr><th>/req/proj/values</th><td>/req/proj/values</td><td>_req_proj_values</td></tr><tr><th>/req/proj/schema</th><td>/req/proj/schema</td><td>_req_proj_schema</td></tr><tr><th>rc_spatial</th><td>http://www.opengis.net/spec/geozarr/1.0/req/spatial</td><td>http___www.opengis.net_spec_geozarr_1.0_req_spatial</td></tr><tr><th>/req/spatial/dimensions</th><td>/req/spatial/dimensions</td><td>_req_spatial_dimensions</td></tr><tr><th>/req/spatial/transform</th><td>/req/spatial/transform</td><td>_req_spatial_transform</td></tr><tr><th>/req/spatial/multiscales</th><td>/req/spatial/multiscales</td><td>_req_spatial_multiscales</td></tr><tr><th>/req/spatial/schema</th><td>/req/spatial/schema</td><td>_req_spatial_schema</td></tr><tr><th>rc_multiscales</th><td>http://www.opengis.net/spec/geozarr/1.0/req/multiscales</td><td>http___www.opengis.net_spec_geozarr_1.0_req_multiscales</td></tr><tr><th>/req/multiscales/layout</th><td>/req/multiscales/layout</td><td>_req_multiscales_layout</td></tr><tr><th>/req/multiscales/assets</th><td>/req/multiscales/assets</td><td>_req_multiscales_assets</td></tr><tr><th>/req/multiscales/schema</th><td>/req/multiscales/schema</td><td>_req_multiscales_schema</td></tr><tr><th>rc_dataset</th><td>http://www.opengis.net/spec/geozarr/1.0/req/dataset</td><td>http___www.opengis.net_spec_geozarr_1.0_req_dataset</td></tr><tr><th>/req/dataset/minimum</th><td>/req/dataset/minimum</td><td>_req_dataset_minimum</td></tr><tr><th>ats_core</th><td>http://www.opengis.net/spec/geozarr/1.0/conf/core</td><td>http___www.opengis.net_spec_geozarr_1.0_conf_core</td></tr><tr><th>ats_core_zarr</th><td>/conf/core/zarr</td><td>_conf_core_zarr</td></tr><tr><th>ats_core_declaration</th><td>/conf/core/declaration</td><td>_conf_core_declaration</td></tr><tr><th>ats_proj</th><td>http://www.opengis.net/spec/geozarr/1.0/conf/proj</td><td>http___www.opengis.net_spec_geozarr_1.0_conf_proj</td></tr><tr><th>ats_proj_crs</th><td>/conf/proj/crs</td><td>_conf_proj_crs</td></tr><tr><th>ats_spatial</th><td>http://www.opengis.net/spec/geozarr/1.0/conf/spatial</td><td>http___www.opengis.net_spec_geozarr_1.0_conf_spatial</td></tr><tr><th>ats_spatial_dimensions</th><td>/conf/spatial/dimensions</td><td>_conf_spatial_dimensions</td></tr><tr><th>ats_spatial_transform</th><td>/conf/spatial/transform</td><td>_conf_spatial_transform</td></tr><tr><th>ats_multiscales</th><td>http://www.opengis.net/spec/geozarr/1.0/conf/multiscales</td><td>http___www.opengis.net_spec_geozarr_1.0_conf_multiscales</td></tr><tr><th>ats_multiscales_layout</th><td>/conf/multiscales/layout</td><td>_conf_multiscales_layout</td></tr><tr><th>ats_multiscales_assets</th><td>/conf/multiscales/assets</td><td>_conf_multiscales_assets</td></tr><tr><th>ats_dataset</th><td>http://www.opengis.net/spec/geozarr/1.0/conf/dataset</td><td>http___www.opengis.net_spec_geozarr_1.0_conf_dataset</td></tr><tr><th>ats_dataset_minimum</th><td>/conf/dataset/minimum</td><td>_conf_dataset_minimum</td></tr></tbody></table></metanorma-extension>
+<boilerplate><copyright-statement>
+
+<clause id="_2cd773fc-8495-2dfa-91a1-d57da3fc5833" obligation="normative">
+<title id="_19604a82-a482-3c87-1356-705ef7b11f09">Copyright notice</title>
+<p id="_f3c4258f-6b29-424c-cd01-337c0e916a04" align="center">Copyright © 2026 Open Geospatial Consortium<br/> To obtain additional rights of use, visit <link target="https://www.ogc.org/legal"/></p>
+</clause>
+
+<clause id="_6908548e-204b-56e7-9062-6924cccf2315" obligation="normative">
+<title id="_db83e2f6-5841-eaeb-0d35-1277ee9d3f6a">Note</title>
+<p id="_e1d5d5c4-54c3-2761-be2c-22547f01c057" align="left">Attention is drawn to the possibility that some of the elements of this document may be the subject of patent rights. The Open Geospatial Consortium shall not be held responsible for identifying any or all such patent rights.</p>
+
+<p id="_02892e94-7b43-630a-129c-d2e0f75ff92b" align="left">Recipients of this document are requested to submit, with their comments, notification of any relevant patent claims or other intellectual property rights of which they may be aware that might be infringed by any implementation of the standard set forth in this document, and to provide supporting documentation.</p>
+</clause>
+</copyright-statement>
+
+<license-statement>
+
+<clause id="_45f6bdf5-80f3-f775-9740-2adafc90b1f7" obligation="normative">
+<title id="_3788828e-41fb-3895-6acc-52071643abed">License Agreement</title>
+<p id="_772872dd-928c-666f-92c5-676f7f5d3071">Use of this document is subject to the license agreement at <link target="https://www.ogc.org/license"/></p>
+</clause>
+</license-statement>
+
+<legal-statement>
+
+<clause id="_d969cbc1-a2ce-fc29-9ca8-2b6bf8626cdf" obligation="normative">
+<title id="_58a63032-6943-6f37-087e-470a8982dad8">Notice for Drafts</title>
+<p id="_da556f2c-cb53-8902-19fe-a5f8a6222f48">This document is not an OGC Standard. This document is distributed for review and comment. This document is subject to change without notice and may not be referred to as an OGC Standard.</p>
+
+<p id="_e8629e34-594d-6076-a18a-23d7b5df19ba">Recipients of this document are invited to submit, with their comments, notification of any relevant patent rights of which they are aware and to provide supporting documentation.</p>
+</clause>
+</legal-statement>
+
+<feedback-statement>
+
+<clause id="_4b48acd6-973f-402f-97b5-d1794d313105" anchor="boilerplate-standard-feedback" obligation="normative"><p id="_cb0581b2-acf2-995c-21c5-080c40d2dfd0">Suggested additions, changes and comments on this document are welcome and encouraged. Such suggestions may be submitted using the online change request form on OGC web site: <link target="http://ogc.standardstracker.org/"/></p>
+</clause>
+</feedback-statement>
+</boilerplate><preface><clause type="security" id="_11f014e9-c98a-c81d-eeb6-de3baa47ebea" obligation="informative">
+  <title id="_4d477b3a-b165-d2d5-db7e-e8925fda06e7">Security considerations</title>
+  <p id="_87632f48-a936-3f14-4cc0-36d21a86a8b8">No security considerations have been made for this document.</p></clause>
+</preface><sections><clause id="_e5b9ec99-c83a-14eb-e513-142fef55e3d2" obligation="normative">
+<title id="_50844dbf-2ed1-a783-3378-c62a521e5691">Conventions</title>
+<clause id="_448318c4-01e5-4f11-02bb-e62c98ec7c6e" obligation="normative">
+<title id="_381c255a-a69a-e32c-4b08-28660d1791df">Zarr conventions that this Standard refers to</title>
+<p id="_d5191241-1950-05d5-6f04-a60f18efa1fe">This Standard refers to the Zarr conventions <tt>proj</tt>, <tt>spatial</tt> and <tt>multiscales</tt> at the tag <tt>v1.0</tt>. <xref target="table-convention-identifiers"/> gives their identifiers.</p>
+
+<p id="_f0037e8f-53c3-3f16-1fdd-bc0dc1376b4c">The normative statements of each convention stay in the convention text. This Standard does not repeat them. Each requirement in this Standard points to a clause of a convention.</p>
+
+<table id="_6b118cd5-3c7a-f6e3-caa0-b98b57b53ae8" anchor="table-convention-identifiers"><colgroup><col width="11.1111%"/><col width="22.2222%"/><col width="33.3333%"/><col width="33.3334%"/></colgroup>
+<name id="_072f4b3c-ea94-f49d-d601-6d2fc81d9f48">Identifiers of the GeoZarr conventions at tag <tt>v1.0</tt></name>
+<thead><tr id="_918d671a-dfcf-a752-3ca0-33f512caf37c"><th id="_6c7433d2-2d89-9dd0-7bb6-3ffe3426985d" valign="middle" align="left">Convention</th>
+<th id="_c34691ff-5d7d-6d4c-19b3-96f95b907c56" valign="middle" align="left"><tt>uuid</tt></th>
+<th id="_723be9a8-5292-af17-455e-384764e04236" valign="middle" align="left"><tt>schema_url</tt></th>
+<th id="_3b822cf0-e6fe-6012-c3f9-96f7a06b784b" valign="middle" align="left"><tt>spec_url</tt></th>
+</tr></thead>
+<tbody><tr id="_27620179-c8fe-907d-104c-e2332b5a33cb"><td id="_cffaffbb-4b7e-d6fd-0d16-143edbee1356" valign="middle" align="left">proj</td>
+<td id="_1a1dd127-c95f-19f4-6cc3-191e3aaec870" valign="middle" align="left"><tt>f17cb550-5864-4468-aeb7-f3180cfb622f</tt></td>
+<td id="_454a005d-b609-d40d-460e-79d683786173" valign="middle" align="left"><tt><link target="https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json"/></tt></td>
+<td id="_f44023d2-d27c-1aca-6002-ec5b8aa20538" valign="middle" align="left"><tt><link target="https://github.com/zarr-conventions/proj/blob/v1.0/README.md"/></tt></td>
+</tr><tr id="_f5082851-0533-2ede-25c7-ee3132658818"><td id="_7b600bba-8e56-ce3c-5e0f-0e89eba8818d" valign="middle" align="left">spatial</td>
+<td id="_da071922-2303-1c72-3c5b-98ad27e4aacb" valign="middle" align="left"><tt>689b58e2-cf7b-45e0-9fff-9cfc0883d6b4</tt></td>
+<td id="_6768651c-cfd5-8ecf-7173-c6f3c8e8f737" valign="middle" align="left"><tt><link target="https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json"/></tt></td>
+<td id="_42ea3480-c4c8-ef13-466b-340fdc2b514a" valign="middle" align="left"><tt><link target="https://github.com/zarr-conventions/spatial/blob/v1.0/README.md"/></tt></td>
+</tr><tr id="_2aacf016-5c3f-b0ee-4c5d-0bd87f95ef9e"><td id="_c943ed2a-3b6b-de58-87f3-8d690079e697" valign="middle" align="left">multiscales</td>
+<td id="_2a041336-b7d3-fa76-2928-d50fbb3a4eb8" valign="middle" align="left"><tt>d35379db-88df-4056-af3a-620245f8e347</tt></td>
+<td id="_0f8434eb-1c7a-9a86-517b-ce152b2cc805" valign="middle" align="left"><tt><link target="https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json"/></tt></td>
+<td id="_2cd42ba3-2612-894c-df51-eedee7d67231" valign="middle" align="left"><tt><link target="https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md"/></tt></td>
+</tr></tbody>
+<note id="_8e417472-2ea1-4f4b-da26-690574e9be0b"><p id="_08d45b06-60ab-1aac-f312-94e6de0bd5dc">The tags are planned for December 2026, after the SWG meeting of 10 December. The URLs of <xref target="table-convention-identifiers"/> resolve from that date.</p>
+</note></table>
+
+
+</clause>
+
+<clause id="_6922d21c-9333-135d-d8d9-c2cabea8617f" obligation="normative">
+<title id="_b0f3f589-6aee-5e8a-1ef4-7cf543d70599">Requirement keywords</title>
+<p id="_634912f2-4be2-20a9-e5a1-e1cac53a0f54">This Standard uses the keywords SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY as described in OGC Policy Directive 49.</p>
+
+<p id="_04e8d6aa-304d-dbb2-68f4-b383c2faf335">The convention texts use the keywords MUST, MUST NOT, SHOULD, SHOULD NOT and MAY as described in RFC 2119. In this Standard, MUST in a convention text has the same meaning as SHALL, and MUST NOT has the same meaning as SHALL NOT.</p>
+</clause>
+</clause>
+
+<clause id="_1171af49-5520-09e2-aec0-cc361b8c66f0" obligation="normative">
+<title id="_ea7990e8-9d83-8b43-8db8-efd59377b29b">Core</title>
+<p id="_feb1059a-b639-4533-178f-4d680418b6fd">The Core requirements class defines the base for the other requirements classes: a Zarr version 3 hierarchy that declares the GeoZarr conventions that it uses.</p>
+
+<requirement id="_f9aa5606-6eeb-c5e5-98ee-3aef696daa94" anchor="rc_core" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/core</identifier><subject>Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)</subject><classification><tag>dependency</tag><value>Zarr core specification, version 3 (<link target="https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html"/>)</value></classification><classification><tag>dependency</tag><value>Zarr Conventions Specification, version 1 (<link target="https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md"/>)</value></classification> <requirement id="_f6fe7c00-452f-7537-e79d-2de5322254b0" model="ogc" type="general"> <identifier>/req/core/zarr</identifier></requirement><requirement id="_e5dbcaaa-0e62-e149-3c84-56a49d2a99f3" model="ogc" type="general"> <identifier>/req/core/declaration</identifier></requirement><requirement id="_419b25c5-ebc5-250f-f5f6-9a921c8686fa" model="ogc" type="general"> <identifier>/req/core/version</identifier></requirement>
+</requirement>
+
+<requirement id="_3250fb6f-9647-8766-4172-ee5efdd76e73" model="ogc" anchor="/req/core/zarr">  <identifier>/req/core/zarr</identifier>
+
+<description><p id="_826aae70-cc3e-70f0-a621-a466670332d8">The hierarchy SHALL be a valid Zarr version 3 hierarchy.</p></description>
+</requirement>
+
+<requirement id="_26e36e5f-af99-94b3-4859-482b838ee6e2" model="ogc" anchor="/req/core/declaration">  <identifier>/req/core/declaration</identifier>
+
+<description><p id="_36c95f13-cfd5-7eeb-be5a-191223a28804">Each group or array that uses a property of a GeoZarr convention SHALL declare that convention in its <tt>zarr_conventions</tt> attribute, as the Zarr Conventions Specification requires.</p></description>
+</requirement>
+
+<requirement id="_a55b20b2-cbd5-4638-0244-965a2df5737b" model="ogc" anchor="/req/core/version">  <identifier>/req/core/version</identifier>
+
+<description><p id="_f9478179-b6fd-787d-685b-67390b37af80">A Convention Metadata Object that declares a GeoZarr convention SHALL identify the convention with the <tt>uuid</tt>, the <tt>schema_url</tt> or the <tt>spec_url</tt> that <xref target="table-convention-identifiers"/> gives. If the object has more than one of these fields, each of them SHALL have the value of <xref target="table-convention-identifiers"/>.</p></description>
+</requirement>
+
+<note id="_f17faca5-c8ec-c836-6072-f155e1660d29"><p id="_7e44f6a5-b93f-b015-a830-91f34723cb14">This Standard covers Zarr version 3. The schemas of the three conventions describe <tt>zarr.json</tt> documents (<tt>zarr_format</tt>, <tt>node_type</tt>, <tt>attributes</tt>), which Zarr version 2 does not have.</p>
+</note>
+
+<note id="_cc663958-1252-d5f8-d2b7-7d353ae10b13"><p id="_369748a3-8796-f3dd-a2b9-54285ee0af96">A Convention Metadata Object with only the <tt>uuid</tt> conforms. It does not identify the version of the convention, because the UUID is the same for all versions. The Zarr Conventions Specification recommends to give the <tt>schema_url</tt> or the <tt>spec_url</tt> together with the <tt>uuid</tt>.</p>
+</note>
+</clause>
+
+<clause id="_d45fb171-849c-796f-6909-de196382ced5" obligation="normative">
+<title id="_c9ae7653-9dc8-8d83-eb2a-4fb124e065b9">Proj</title>
+<p id="_d246ccd2-636c-2892-7888-2e740227e818">The Proj requirements class defines an array that identifies a coordinate reference system (CRS). The CRS is given with the Zarr convention <tt>proj</tt>, on the array or on its parent group.</p>
+
+<requirement id="_eaf7de63-554b-1460-ede3-4f65d1cf1281" anchor="rc_proj" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/proj</identifier><subject>Zarr array</subject><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/core"/></value></classification><classification><tag>dependency</tag><value>Zarr convention <tt>proj</tt>, tag <tt>v1.0</tt> (<link target="https://github.com/zarr-conventions/proj/blob/v1.0/README.md"/>)</value></classification> <requirement id="_791ec0ed-1b46-dfc5-b932-ab4e0beac351" model="ogc" type="general"> <identifier>/req/proj/crs</identifier></requirement><requirement id="_6d033058-4b0a-fcb1-198f-59493c144d40" model="ogc" type="general"> <identifier>/req/proj/values</identifier></requirement><requirement id="_9b22c33a-503f-381f-fdab-55ca1e717b54" model="ogc" type="general"> <identifier>/req/proj/schema</identifier></requirement>
+</requirement>
+
+<requirement id="_9a9b4700-f954-4733-6a03-3e9a0e8a328c" model="ogc" anchor="/req/proj/crs">  <identifier>/req/proj/crs</identifier>
+
+<description><p id="_fc8c3298-69b1-74a3-860a-afab0c8fdbd5">The attributes of the array, or the attributes of its parent group, SHALL contain one or more of the properties <tt>proj:code</tt>, <tt>proj:wkt2</tt> and <tt>proj:projjson</tt>, as the clauses “Properties” and “Inheritance Model” of the <tt>proj</tt> convention specify.</p></description>
+</requirement>
+
+<requirement id="_6b55b3d2-9e23-e062-6af0-fe28767623bf" model="ogc" anchor="/req/proj/values">  <identifier>/req/proj/values</identifier>
+
+<description><p id="_5d27bf4d-f800-0853-cfcb-cc5fec2dff31">Each of the properties <tt>proj:code</tt>, <tt>proj:wkt2</tt> and <tt>proj:projjson</tt> that is present SHALL have a value as the clause of the <tt>proj</tt> convention with the name of the property specifies.</p></description>
+</requirement>
+
+<requirement id="_3a4e727d-8b4c-bea0-3384-e36c0583b6e1" model="ogc" anchor="/req/proj/schema">  <identifier>/req/proj/schema</identifier>
+
+<description><p id="_8a82ce47-b88e-0def-1e88-99956d2942c9">The <tt>zarr.json</tt> document that contains these properties SHALL be valid against the schema of the <tt>proj</tt> convention that <xref target="table-convention-identifiers"/> gives.</p></description>
+</requirement>
+
+<note id="_8667c66c-681f-6fdf-a203-b23941ab0cad"><p id="_2087f6cd-ce32-97f2-8afc-b1c8a278714d">The CRS that a group identifies applies to the arrays that are direct children of that group, and not to arrays deeper in the hierarchy.</p>
+</note>
+
+<note id="_3792c541-9fd5-5a9b-87cd-9dd6edff8c39"><p id="_b9d762f4-16bc-8bfe-5624-2683fc43ebd2">If more than one of the three properties is present, the writer makes sure that they describe the same CRS. The <tt>proj</tt> convention does not require that a reader compares them.</p>
+</note>
+</clause>
+
+<clause id="_fb46fe7a-69c1-9226-077a-bfef778c504f" obligation="normative">
+<title id="_20894f64-d307-0bee-84ed-40a0ac109aef">Spatial</title>
+<p id="_adaf3919-e65a-6cd4-19d8-aa80b78095dc">The Spatial requirements class defines an array for which the relation between the array indices and the coordinates of the two horizontal axes is known. The relation is given with the Zarr convention <tt>spatial</tt>.</p>
+
+<requirement id="_27e0ba08-2620-7155-c2f4-6ca40e8d3609" anchor="rc_spatial" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/spatial</identifier><subject>Zarr array</subject><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/core"/></value></classification><classification><tag>dependency</tag><value>Zarr convention <tt>spatial</tt>, tag <tt>v1.0</tt> (<link target="https://github.com/zarr-conventions/spatial/blob/v1.0/README.md"/>)</value></classification> <requirement id="_f28f9325-0a76-48cd-91ec-1cbace91f5ab" model="ogc" type="general"> <identifier>/req/spatial/dimensions</identifier></requirement><requirement id="_81227c85-20bc-4c35-b2aa-b2095a80cda9" model="ogc" type="general"> <identifier>/req/spatial/transform</identifier></requirement><requirement id="_b0f71757-4356-425e-6199-aa12b332aed6" model="ogc" type="general"> <identifier>/req/spatial/multiscales</identifier></requirement><requirement id="_47598459-51eb-16d4-bdc3-807987eb47a1" model="ogc" type="general"> <identifier>/req/spatial/schema</identifier></requirement>
+</requirement>
+
+<requirement id="_1434cb88-a6ba-2cc9-cd4d-736891a40691" model="ogc" anchor="/req/spatial/dimensions">  <identifier>/req/spatial/dimensions</identifier>
+
+<description><p id="_2056a4a2-dc7e-83d7-2823-90b4bc1206b9">The attributes of the array, or the attributes of its parent group, SHALL contain the property <tt>spatial:dimensions</tt>, as the clauses “spatial:dimensions” and “Inheritance Model” of the <tt>spatial</tt> convention specify. The metadata of the array SHALL have the field <tt>dimension_names</tt>, and each entry of <tt>spatial:dimensions</tt> SHALL be equal to one entry of <tt>dimension_names</tt>.</p></description>
+</requirement>
+
+<requirement id="_746a197a-9d84-2602-7fb4-ecb78b8a52ce" model="ogc" anchor="/req/spatial/transform">  <identifier>/req/spatial/transform</identifier>
+
+<description><p id="_6ba41a61-67cb-ef28-ecea-acaa45c11e17">If the property <tt>spatial:transform_type</tt> is absent or has the value <tt>affine</tt>, the array SHALL have a <tt>spatial:transform</tt> property, as the clause “spatial:transform” of the <tt>spatial</tt> convention specifies.</p></description>
+</requirement>
+
+<requirement id="_914c468f-b3a4-759b-f37b-0a459396fb1e" model="ogc" anchor="/req/spatial/multiscales">  <identifier>/req/spatial/multiscales</identifier>
+
+<description><p id="_2164d1ba-84b1-a142-465a-034e5b01f118">If the parent group of the array declares the <tt>spatial</tt> convention and has the attribute <tt>multiscales</tt> with a <tt>layout</tt>, the attributes of the group SHALL NOT contain <tt>spatial:transform</tt> or <tt>spatial:shape</tt>. If, in addition, the property <tt>spatial:transform_type</tt> is absent or has the value <tt>affine</tt>, each item of the <tt>layout</tt> SHALL contain <tt>spatial:transform</tt>. The clause “Usage with multiscales convention” of the <tt>spatial</tt> convention specifies these rules.</p></description>
+</requirement>
+
+<requirement id="_489974d0-07b0-3fbc-c34b-6d5c585c1eaa" model="ogc" anchor="/req/spatial/schema">  <identifier>/req/spatial/schema</identifier>
+
+<description><p id="_75e292ce-7379-5d52-6df1-dcf603fa3efb">Each <tt>zarr.json</tt> document that contains a property of the <tt>spatial</tt> convention for the array SHALL be valid against the schema of the <tt>spatial</tt> convention that <xref target="table-convention-identifiers"/> gives.</p></description>
+</requirement>
+
+<note id="_d745849b-6c2e-58ae-63eb-0ae59084f1fa"><p id="_3982fdbb-e530-453a-2d27-a1df75b27552">The properties <tt>spatial:bbox</tt>, <tt>spatial:shape</tt> and <tt>spatial:registration</tt> are optional. If they are present, the schema of the <tt>spatial</tt> convention checks their values. If <tt>spatial:registration</tt> is absent, the registration is <tt>pixel</tt>.</p>
+</note>
+
+<note id="_6d8d510c-cfda-02d2-ea7d-8250dee0affd"><p id="_fb6d7d5d-fd11-bb46-8f61-2d3bc40d84ed">The <tt>spatial</tt> convention defines one transform type, <tt>affine</tt>, and permits other values of <tt>spatial:transform_type</tt>. For another value, this Standard does not specify how a reader gets the coordinates.</p>
+</note>
+
+<note id="_50d7ebcc-2d2e-589b-ab36-5ba54aaec0fa"><p id="_455bccca-ed35-2e0a-3aea-1f0a4809eba0">The <tt>spatial</tt> convention describes the two horizontal axes only. An array can have other dimensions (for example time or band); this requirements class does not describe them.</p>
+</note>
+</clause>
+
+<clause id="_c85775f3-abbe-8970-47cf-88044923dda7" obligation="normative">
+<title id="_4c0d0008-0540-82b5-0e05-3402f151a870">Multiscales</title>
+<p id="_4062188d-14ae-6cc8-41b3-4512eb662b9c">The Multiscales requirements class defines a group that contains the same data at more than one resolution. The resolution levels and the relations between them are given with the Zarr convention <tt>multiscales</tt>.</p>
+
+<requirement id="_78d6160c-ec4b-8d96-eabc-c7492d9b0c6e" anchor="rc_multiscales" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/multiscales</identifier><subject>Zarr group</subject><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/core"/></value></classification><classification><tag>dependency</tag><value>Zarr convention <tt>multiscales</tt>, tag <tt>v1.0</tt> (<link target="https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md"/>)</value></classification> <requirement id="_7d87438c-461a-f677-26ba-2adc40bad35d" model="ogc" type="general"> <identifier>/req/multiscales/layout</identifier></requirement><requirement id="_b12c1055-be73-793a-bd64-0354a8125a7e" model="ogc" type="general"> <identifier>/req/multiscales/assets</identifier></requirement><requirement id="_a5e19dfe-4516-2268-5041-88268fc9040e" model="ogc" type="general"> <identifier>/req/multiscales/schema</identifier></requirement>
+</requirement>
+
+<requirement id="_0cb28913-5842-774c-4c31-9ae0385fed71" model="ogc" anchor="/req/multiscales/layout">  <identifier>/req/multiscales/layout</identifier>
+
+<description><p id="_314241ed-4653-58be-603e-2881e51723ae">The attributes of the group SHALL contain the property <tt>multiscales</tt> with a <tt>layout</tt>, as the clauses “layout” and “Layout Object” of the <tt>multiscales</tt> convention specify.</p></description>
+</requirement>
+
+<requirement id="_9a141595-f1bc-f449-e79f-53fda889663b" model="ogc" anchor="/req/multiscales/assets">  <identifier>/req/multiscales/assets</identifier>
+
+<description><p id="_ce284061-90cf-89ca-9eb5-15e12ea5c157">Each <tt>asset</tt> value and each <tt>derived_from</tt> value of the <tt>layout</tt> SHALL be the path of a group or an array that exists in the hierarchy, relative to the group, as the clause “Asset Path Syntax” of the <tt>multiscales</tt> convention specifies.</p></description>
+</requirement>
+
+<requirement id="_ab9686ee-e836-9b5e-ff7d-c6b6cfd792b0" model="ogc" anchor="/req/multiscales/schema">  <identifier>/req/multiscales/schema</identifier>
+
+<description><p id="_8a412846-366d-015d-47f3-c80d8d095eaf">The <tt>zarr.json</tt> document of the group SHALL be valid against the schema of the <tt>multiscales</tt> convention that <xref target="table-convention-identifiers"/> gives.</p></description>
+</requirement>
+
+<note id="_15d06418-ee76-f4c8-16f4-1f7f044fc211"><p id="_f6f19a4b-bfad-0257-f391-cba98ce54619">The <tt>multiscales</tt> convention has no requirement on coordinates. If the group also declares the <tt>spatial</tt> convention, the requirement <tt>/req/spatial/multiscales</tt> applies to it.</p>
+</note>
+
+<note id="_7e4a45d2-4909-4bda-22a9-998aa07c5757"><p id="_98cdb824-17d2-96d5-87a1-29e19f956c05">This requirements class does not require that each array of a resolution level conforms to the requirements classes “Proj” and “Spatial”.</p>
+</note>
+</clause>
+
+<clause id="_d409b006-54e3-f694-f10f-06ef191c3450" obligation="normative">
+<title id="_4a47d87f-4f69-deed-e81b-89591b1b66d3">GeoZarr dataset</title>
+<p id="_76308577-6711-db83-a228-ef5b4744ea85">The GeoZarr dataset requirements class defines the minimum for a GeoZarr dataset: a hierarchy that conforms to the Core requirements class and that has at least one array with a coordinate reference system.</p>
+
+<requirement id="_7d1869f5-c123-d868-04e8-deffed46e880" anchor="rc_dataset" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/dataset</identifier><subject>Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)</subject><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/core"/></value></classification><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/proj"/></value></classification><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/spatial"/></value></classification> <requirement id="_9b444032-031d-3339-c9cb-22f02f1ce839" model="ogc" type="general"> <identifier>/req/dataset/minimum</identifier></requirement>
+</requirement>
+
+<requirement id="_e2d99c0b-966e-11a9-5f10-b832bfb4292a" model="ogc" anchor="/req/dataset/minimum">  <identifier>/req/dataset/minimum</identifier>
+
+<description><p id="_ef829408-a56d-145c-bd75-26272e71efe3">The hierarchy SHALL contain at least one array that conforms to the requirements class “Proj”. If that array has two or more dimensions, it SHALL also conform to the requirements class “Spatial”.</p></description>
+</requirement>
+
+<note id="_0e0f4fb0-8a88-306e-2902-3fc7bb900c4b"><p id="_8ee16afc-2e93-c7d0-eac7-9c9e0068f9e7">A hierarchy that uses <tt>spatial</tt> without <tt>proj</tt> (data with no coordinate reference system), or only <tt>multiscales</tt>, can conform to those conventions, but it is not a GeoZarr dataset. “Two or more dimensions” counts all dimensions of the array.</p>
+</note>
+</clause>
+
+
+
+
+</sections><annex id="_a44e031c-eb77-c61c-f9f5-a2e080599654" obligation="normative">
+<title id="_470614e0-369e-cd47-ac8c-e0c157b1a785">Abstract Test Suite</title>
+<requirement id="_a81a6077-2e98-1977-2c29-1082321ccdc6" anchor="ats_core" model="ogc" type="conformanceclass"><identifier>http://www.opengis.net/spec/geozarr/1.0/conf/core</identifier><classification><tag>Target Type</tag><value>Zarr hierarchy</value></classification><classification><tag>target</tag><value>http://www.opengis.net/spec/geozarr/1.0/req/core</value></classification> <requirement id="_9847902e-c8c5-e66a-890c-51b6ecc6bc04" model="ogc" type="verification"> <identifier>/conf/core/zarr</identifier></requirement><requirement id="_f39d64b0-8d92-aaaa-28ce-ce79db905081" model="ogc" type="verification"> <identifier>/conf/core/declaration</identifier></requirement>
+</requirement>
+
+<clause id="_bdc4c20f-2b26-5449-6ea8-b3e5c73a9aa7" obligation="normative">
+<title id="_bf76d456-7724-5898-5ccd-206f33e71d7c">Conformance Class “Core”</title>
+<requirement id="_cc0df47d-7008-caf3-53e1-766f1dec7e2b" anchor="ats_core_zarr" model="ogc" type="abstracttest"><identifier>/conf/core/zarr</identifier><classification><tag>target</tag><value>/req/core/zarr</value></classification> <component id="_600dee2f-8acf-21cf-45ce-0ea3f0d0aa69" class="test-purpose"><p id="_f4a3da74-055c-5719-0515-7088df855410">Verify that the hierarchy is a Zarr version 3 hierarchy.</p>
+</component>
+
+<component exclude="false" class="test method"><component exclude="false" class="step"><p id="_3bdbf1a5-b013-93d1-015c-15493cd76bc2">Open the root of the hierarchy with a Zarr version 3 implementation. Verify that each <tt>zarr.json</tt> document is valid, with <tt>zarr_format</tt> equal to 3.</p>
+</component></component></requirement>
+
+<requirement id="_11eef150-37a4-12a5-7a9b-acadcabe7c82" anchor="ats_core_declaration" model="ogc" type="abstracttest"><identifier>/conf/core/declaration</identifier><classification><tag>target</tag><value>/req/core/declaration</value></classification><classification><tag>target</tag><value>/req/core/version</value></classification> <component id="_ffc8d5cf-35f3-20cd-ef9c-3248160cd122" class="test-purpose"><p id="_d388e9f6-d1d6-95dd-c449-1f0948a8fc9f">Verify that each node declares the GeoZarr conventions that it uses, with the identifiers of the tag <tt>v1.0</tt>.</p>
+</component>
+
+<component exclude="false" class="test method"><component exclude="false" class="step"><p id="_e9c09d09-1f7c-99a9-dc4c-8f0e99a2a8c4">For each group and array, read the <tt>attributes</tt>. Find the nodes that use a GeoZarr convention: an attribute name starts with <tt>proj:</tt> or <tt>spatial:</tt>, or the attribute with the name <tt>multiscales</tt> is present.</p>
+</component>
+<component exclude="false" class="step"><p id="_a180cba6-a35f-d4a7-ff2e-f762556501ee">For each of these nodes, verify that the attribute <tt>zarr_conventions</tt> is present and that its value is an array of Convention Metadata Objects.</p>
+</component>
+<component exclude="false" class="step"><p id="_fb63c6db-44a1-fa96-874c-c2861fec84de">Verify that the array has an object for each GeoZarr convention that the node uses.</p>
+</component>
+<component exclude="false" class="step"><p id="_cd3b4390-8ffd-d2ca-d78c-660dee93b47f">For each such object, verify that <tt>uuid</tt>, <tt>schema_url</tt> and <tt>spec_url</tt>, where present, are equal to the values of <xref target="table-convention-identifiers"/>. Validation of the <tt>zarr.json</tt> document against the schema of the convention at tag <tt>v1.0</tt> does this check.</p>
+</component></component></requirement>
+
+<requirement id="_48e015fa-150e-dc9f-30c3-373e3a17328c" anchor="ats_proj" model="ogc" type="conformanceclass"><identifier>http://www.opengis.net/spec/geozarr/1.0/conf/proj</identifier><classification><tag>Target Type</tag><value>Zarr array</value></classification><classification><tag>target</tag><value>http://www.opengis.net/spec/geozarr/1.0/req/proj</value></classification> <requirement id="_759ccea5-5d6a-305d-3c45-1d5c956a90e9" model="ogc" type="verification"> <identifier>/conf/proj/crs</identifier></requirement>
+</requirement>
+</clause>
+
+<clause id="_220171b5-aa09-2af5-7553-05ff8a95abc0" obligation="normative">
+<title id="_b05c9f74-593b-0252-1a28-ce3e15f9a2e1">Conformance Class “Proj”</title>
+<requirement id="_93796336-083a-5f40-d60d-2246948ac20a" anchor="ats_proj_crs" model="ogc" type="abstracttest"><identifier>/conf/proj/crs</identifier><classification><tag>target</tag><value>/req/proj/crs</value></classification><classification><tag>target</tag><value>/req/proj/values</value></classification><classification><tag>target</tag><value>/req/proj/schema</value></classification> <component id="_235d4f2f-a1b1-1442-a18d-c1de25bd652a" class="test-purpose"><p id="_017848f7-ebac-9b02-fc48-987041b32fb0">Verify that the array identifies a coordinate reference system with the <tt>proj</tt> convention.</p>
+</component>
+
+<component exclude="false" class="test method"><component exclude="false" class="step"><p id="_af4210d4-73f4-45b0-cd64-52f1443ff26b">Read the <tt>attributes</tt> of the array. If they contain none of <tt>proj:code</tt>, <tt>proj:wkt2</tt> and <tt>proj:projjson</tt>, read the <tt>attributes</tt> of the parent group. Verify that one or more of the three properties is present.</p>
+</component>
+<component exclude="false" class="step"><p id="_8bc10bdf-4b03-47be-3ae1-c15247086643">Validate the <tt>zarr.json</tt> document that contains the properties against the schema of the <tt>proj</tt> convention at tag <tt>v1.0</tt>.</p>
+</component>
+<component exclude="false" class="step"><p id="_a8cb9479-e8a8-5766-6f7e-47e6b765a97b">Verify that an external tool can identify a CRS from each property that is present.</p>
+</component></component></requirement>
+
+<requirement id="_10a46ebc-9be7-458d-3b67-f25a1e822fd3" anchor="ats_spatial" model="ogc" type="conformanceclass"><identifier>http://www.opengis.net/spec/geozarr/1.0/conf/spatial</identifier><classification><tag>Target Type</tag><value>Zarr array</value></classification><classification><tag>target</tag><value>http://www.opengis.net/spec/geozarr/1.0/req/spatial</value></classification> <requirement id="_1ebc0723-1e01-f949-0ef7-a6e8e1ef0f29" model="ogc" type="verification"> <identifier>/conf/spatial/dimensions</identifier></requirement><requirement id="_cdfadb8f-a4d6-bbde-5e83-4dcab4a852f0" model="ogc" type="verification"> <identifier>/conf/spatial/transform</identifier></requirement>
+</requirement>
+</clause>
+
+<clause id="_9b8ad072-c838-c90b-ad97-a147d1598809" obligation="normative">
+<title id="_f0a5ba5c-9541-d18c-8a7b-a1b96a55266b">Conformance Class “Spatial”</title>
+<requirement id="_89b8d12e-7d84-7c88-9ce7-158734985c4c" anchor="ats_spatial_dimensions" model="ogc" type="abstracttest"><identifier>/conf/spatial/dimensions</identifier><classification><tag>target</tag><value>/req/spatial/dimensions</value></classification><classification><tag>target</tag><value>/req/spatial/schema</value></classification> <component id="_2206b1b2-7bad-6fc4-5bdf-5d60d8c3ee36" class="test-purpose"><p id="_e8d23cc6-bae5-e89c-d002-72d5bc6cdda8">Verify that the two horizontal dimensions of the array are identified.</p>
+</component>
+
+<component exclude="false" class="test method"><component exclude="false" class="step"><p id="_e40064b2-7d32-7f44-699c-9574e87e5ddc">Read <tt>spatial:dimensions</tt> from the <tt>attributes</tt> of the array. If it is absent, read it from the <tt>attributes</tt> of the parent group. Verify that it is present.</p>
+</component>
+<component exclude="false" class="step"><p id="_45dfd673-33c0-f5bd-2d6d-1bb69c70cf54">Verify that the metadata of the array has <tt>dimension_names</tt> and that each entry of <tt>spatial:dimensions</tt> is equal to one entry of <tt>dimension_names</tt>.</p>
+</component>
+<component exclude="false" class="step"><p id="_28a21560-c0ca-76d3-4420-434e5abfd1ac">Validate each <tt>zarr.json</tt> document that was read against the schema of the <tt>spatial</tt> convention at tag <tt>v1.0</tt>.</p>
+</component></component></requirement>
+
+<requirement id="_4fa491e6-f35b-ca1c-fab4-c03071de2248" anchor="ats_spatial_transform" model="ogc" type="abstracttest"><identifier>/conf/spatial/transform</identifier><classification><tag>target</tag><value>/req/spatial/transform</value></classification><classification><tag>target</tag><value>/req/spatial/multiscales</value></classification> <component id="_29cc77d5-e18d-d62a-4de0-b78964db83a2" class="test-purpose"><p id="_e64acac0-a996-c845-6fb4-e11dccd68870">Verify that the array has a transform from array indices to coordinates.</p>
+</component>
+
+<component exclude="false" class="test method"><component exclude="false" class="step"><p id="_4eeb6b4f-700d-0e5b-252f-ae05b808be78">If the parent group declares the <tt>spatial</tt> convention and has the attribute <tt>multiscales</tt> with a <tt>layout</tt>: verify that the <tt>attributes</tt> of the group contain no <tt>spatial:transform</tt> and no <tt>spatial:shape</tt>.</p>
+</component>
+<component exclude="false" class="step"><p id="_87b6b2cb-6142-0b13-8a26-225142d640da">If <tt>spatial:transform_type</tt> is present with a value that is not <tt>affine</tt>, the test passes with no more steps.</p>
+</component>
+<component exclude="false" class="step"><p id="_47a53388-c269-db11-3575-12d4ad4cd5f2">If the parent group declares the <tt>spatial</tt> convention and has the attribute <tt>multiscales</tt> with a <tt>layout</tt>: verify that each item of the <tt>layout</tt> contains <tt>spatial:transform</tt>.</p>
+</component>
+<component exclude="false" class="step"><p id="_a4448e13-5ae3-a337-4a17-7c7818d0f5f0">If not: verify that <tt>spatial:transform</tt> is in the <tt>attributes</tt> of the array or of the parent group.</p>
+</component></component></requirement>
+
+<requirement id="_c69e486b-946d-aa3a-2f19-1bc074a31242" anchor="ats_multiscales" model="ogc" type="conformanceclass"><identifier>http://www.opengis.net/spec/geozarr/1.0/conf/multiscales</identifier><classification><tag>Target Type</tag><value>Zarr group</value></classification><classification><tag>target</tag><value>http://www.opengis.net/spec/geozarr/1.0/req/multiscales</value></classification> <requirement id="_f90035c9-456e-cbfe-6c7f-ce3704e2169a" model="ogc" type="verification"> <identifier>/conf/multiscales/layout</identifier></requirement><requirement id="_eebb64c5-cf90-0f10-07ef-3596b7d090d7" model="ogc" type="verification"> <identifier>/conf/multiscales/assets</identifier></requirement>
+</requirement>
+</clause>
+
+<clause id="_c96d0671-aeea-b4c5-bbbd-db204a47db02" obligation="normative">
+<title id="_1165ad89-996a-da29-cd77-770f33efaaab">Conformance Class “Multiscales”</title>
+<requirement id="_58c4a640-3734-5def-49a2-cc233c5fd22c" anchor="ats_multiscales_layout" model="ogc" type="abstracttest"><identifier>/conf/multiscales/layout</identifier><classification><tag>target</tag><value>/req/multiscales/layout</value></classification><classification><tag>target</tag><value>/req/multiscales/schema</value></classification> <component id="_52aca350-1157-7c63-7577-f995c287a8ca" class="test-purpose"><p id="_3726f2f9-92bd-b4ce-b8e8-7bb982788349">Verify that the group has a layout of resolution levels.</p>
+</component>
+
+<component exclude="false" class="test method"><component exclude="false" class="step"><p id="_b11f4663-4f2d-f337-65b0-732a21b50ab8">Read the <tt>attributes</tt> of the group. Verify that <tt>multiscales</tt> is present and has a <tt>layout</tt> with one or more items.</p>
+</component>
+<component exclude="false" class="step"><p id="_6ba0c4a9-0925-6bdb-92b7-9efbcc4e6ddc">Validate the <tt>zarr.json</tt> document of the group against the schema of the <tt>multiscales</tt> convention at tag <tt>v1.0</tt>.</p>
+</component></component></requirement>
+
+<requirement id="_ac3b34fe-8c2c-5216-e09a-bcbf855be6e9" anchor="ats_multiscales_assets" model="ogc" type="abstracttest"><identifier>/conf/multiscales/assets</identifier><classification><tag>target</tag><value>/req/multiscales/assets</value></classification> <component id="_624f3df6-c076-c2a3-4fa0-3392da7b34e3" class="test-purpose"><p id="_6bbbf3c2-cd20-b972-086f-756b324a0537">Verify that each resolution level of the layout exists.</p>
+</component>
+
+<component exclude="false" class="test method"><component exclude="false" class="step"><p id="_8ca0d5d4-8da0-9801-458b-81f9872ae3e4">For each item of the <tt>layout</tt>, open the node at the path <tt>asset</tt>, relative to the group. Verify that it is a group or an array. Do the same for <tt>derived_from</tt>, if it is present.</p>
+</component></component></requirement>
+
+<requirement id="_a03b64e1-fcf3-5acd-1d49-15a525960039" anchor="ats_dataset" model="ogc" type="conformanceclass"><identifier>http://www.opengis.net/spec/geozarr/1.0/conf/dataset</identifier><classification><tag>Target Type</tag><value>Zarr hierarchy</value></classification><classification><tag>target</tag><value>http://www.opengis.net/spec/geozarr/1.0/req/dataset</value></classification> <requirement id="_266370c3-bf20-e5b8-b54e-b38e9624326b" model="ogc" type="verification"> <identifier>/conf/dataset/minimum</identifier></requirement>
+</requirement>
+</clause>
+
+<clause id="_9c443e41-4abd-2122-24f7-525805d17793" obligation="normative">
+<title id="_6086e3f3-d7a2-f478-29a9-8f951fef1d27">Conformance Class “GeoZarr dataset”</title>
+<requirement id="_41177a57-e91c-641c-eb2c-37fec008a55b" anchor="ats_dataset_minimum" model="ogc" type="abstracttest"><identifier>/conf/dataset/minimum</identifier><classification><tag>target</tag><value>/req/dataset/minimum</value></classification> <component id="_769954a3-ac04-c9f3-1505-43a36c02bdfe" class="test-purpose"><p id="_22d9c64b-4b31-c8f3-fcf2-d394203df7c5">Verify that the hierarchy has at least one array that identifies a coordinate reference system and, if it has two or more dimensions, that conforms to the requirements class “Spatial”.</p>
+</component>
+
+<component exclude="false" class="test method"><component exclude="false" class="step"><p id="_b7c29c56-2923-33c9-f657-fba8fae2ddac">Find the arrays that pass the abstract tests of the conformance class “Proj”. Verify that there is at least one.</p>
+</component>
+<component exclude="false" class="step"><p id="_b9510c5e-6b38-e4f2-a914-aebd182e5145">Verify that at least one of these arrays has fewer than two dimensions, or passes the abstract tests of the conformance class “Spatial”.</p>
+</component></component></requirement>
+</clause>
+</annex><annex id="_fe6473c8-b2bf-d5fb-44d8-4a26e950c184" obligation="informative">
+<title id="_5facef73-0a7c-aa43-ce47-3e5719c52a06">Examples</title>
+<p id="_8d6eed42-81d5-f830-9f28-849ee349e0b4">The examples in this annex are <tt>zarr.json</tt> documents. They come from the examples of the <tt>spatial</tt> convention, with the identifiers of the tag <tt>v1.0</tt>.</p>
+
+<clause id="_d19f60b9-ad3c-ae54-413f-d1fce4de8b95" obligation="informative">
+<title id="_c30584f1-bb4c-5ad4-baaf-b5c2e135add4">Array with a coordinate reference system and a transform</title>
+<p id="_0fc8a725-b56f-e6cf-3d95-25286ad83ae6">This array conforms to the requirements classes “Proj” and “Spatial”. A hierarchy that contains it and that conforms to the requirements class “Core” is a GeoZarr dataset.</p>
+
+<sourcecode id="_13e54e7d-cb59-aa9b-49ab-466055261efb" lang="json"><body>{
+  "zarr_format": 3,
+  "node_type": "array",
+  "dimension_names": [
+    "Y",
+    "X"
+  ],
+  "attributes": {
+    "zarr_conventions": [
+      {
+        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json",
+        "spec_url": "https://github.com/zarr-conventions/proj/blob/v1.0/README.md",
+        "uuid": "f17cb550-5864-4468-aeb7-f3180cfb622f",
+        "name": "proj",
+        "description": "Coordinate reference system information for geospatial data"
+      },
+      {
+        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json",
+        "spec_url": "https://github.com/zarr-conventions/spatial/blob/v1.0/README.md",
+        "uuid": "689b58e2-cf7b-45e0-9fff-9cfc0883d6b4",
+        "name": "spatial",
+        "description": "Spatial coordinate information"
+      }
+    ],
+    "proj:code": "EPSG:3857",
+    "spatial:dimensions": [
+      "Y",
+      "X"
+    ],
+    "spatial:bbox": [
+      -20037508.342789244,
+      -20037508.342789244,
+      20037508.342789244,
+      20037508.342789244
+    ],
+    "spatial:transform": [
+      156543.03392804097,
+      0.0,
+      -20037508.342789244,
+      0.0,
+      -156543.03392804097,
+      20037508.342789244
+    ]
+  }
+}</body></sourcecode>
+
+</clause>
+
+<clause id="_772c4ca5-8ee4-5983-b166-520845a36663" obligation="informative">
+<title id="_09748d95-af81-1b78-4b6a-2816fc934fdc">Group with resolution levels</title>
+<p id="_fd98489a-1eb3-4121-42df-673f96be45f5">This group conforms to the requirements class “Multiscales”. It also declares the <tt>proj</tt> and <tt>spatial</tt> conventions: the coordinate reference system is on the group, and each item of the <tt>layout</tt> has its <tt>spatial:transform</tt>.</p>
+
+<sourcecode id="_41b2f4a8-fe1d-c742-0d9f-372eeaab70fb" lang="json"><body>{
+  "zarr_format": 3,
+  "node_type": "group",
+  "attributes": {
+    "zarr_conventions": [
+      {
+        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json",
+        "spec_url": "https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md",
+        "uuid": "d35379db-88df-4056-af3a-620245f8e347",
+        "name": "multiscales",
+        "description": "Multiscale layout of zarr datasets"
+      },
+      {
+        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json",
+        "spec_url": "https://github.com/zarr-conventions/proj/blob/v1.0/README.md",
+        "uuid": "f17cb550-5864-4468-aeb7-f3180cfb622f",
+        "name": "proj",
+        "description": "Coordinate reference system information for geospatial data"
+      },
+      {
+        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json",
+        "spec_url": "https://github.com/zarr-conventions/spatial/blob/v1.0/README.md",
+        "uuid": "689b58e2-cf7b-45e0-9fff-9cfc0883d6b4",
+        "name": "spatial",
+        "description": "Spatial coordinate information"
+      }
+    ],
+    "multiscales": {
+      "layout": [
+        {
+          "asset": "r10m",
+          "transform": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ]
+          },
+          "spatial:shape": [
+            1200,
+            1200
+          ],
+          "spatial:transform": [
+            10.0,
+            0.0,
+            500000.0,
+            0.0,
+            -10.0,
+            5000000.0
+          ]
+        },
+        {
+          "asset": "r20m",
+          "derived_from": "r10m",
+          "transform": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ]
+          },
+          "spatial:shape": [
+            600,
+            600
+          ],
+          "spatial:transform": [
+            20.0,
+            0.0,
+            500000.0,
+            0.0,
+            -20.0,
+            5000000.0
+          ]
+        },
+        {
+          "asset": "r60m",
+          "derived_from": "r10m",
+          "transform": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ]
+          },
+          "spatial:shape": [
+            200,
+            200
+          ],
+          "spatial:transform": [
+            60.0,
+            0.0,
+            500000.0,
+            0.0,
+            -60.0,
+            5000000.0
+          ]
+        }
+      ]
+    },
+    "proj:code": "EPSG:32633",
+    "spatial:dimensions": [
+      "Y",
+      "X"
+    ],
+    "spatial:bbox": [
+      500000.0,
+      4988000.0,
+      512000.0,
+      5000000.0
+    ]
+  }
+}</body></sourcecode>
+
+</clause>
+</annex>
+</metanorma>
