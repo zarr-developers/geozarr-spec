@@ -12,6 +12,8 @@ source-highlighter: pygments
 
 **Open Geospatial Consortium**
 
+Status: Approved by the GeoZarr SWG by unanimous consent on 24 November 2026. Awaiting OGC Technical Committee approval, expected Q1 2027. Until then the 2023 charter (OGC 23-046) remains in force.
+
 Submission Date: &lt;2026-07-dd&gt;
 
 Approval Date: &lt;2026-07-dd&gt;
