@@ -51,7 +51,6 @@ This SWG will operate under the OGC IPR Policy. The eligibility requirements for
 - You must notify the SWG chair of your intent to participate to the first meeting. Members may do so by logging onto the OGC Portal and navigating to the Observer page and clicking on the link for the SWG they wish to join and;
 - You must attend meetings of the SWG. The first meeting of this SWG is at the time and date fixed below. Attendance may be by teleconference.
 
-<!-- TODO(ask Scott): the eligibility bullets above reference the retired OGC Portal / Observer page; confirm the current boilerplate for the Agora-era joining process before submission. -->
 
 Of course, participants also may join the SWG at any time. The OGC and the SWG welcomes all interested parties.
 
@@ -60,11 +59,6 @@ The eligibility requirements above apply to SWG voting members. The GeoZarr SWG 
 Please feel free to forward this announcement to any other appropriate lists. The OGC is an open standards organization and we encourage your feedback.
 
 ## 1. Purpose of the Standards Working Group
-
-<!--
-Proposers will describe the purpose of the Standards Working Group and its overall mission in relation to OGC processes, the OGC Standards baseline, and OGC's business plan.
--->
-
 The GeoZarr Standards Working Group (SWG) is chartered to develop a standard and conformance classes for geospatial data stored in the Zarr data format. Zarr specifies a data format for storing arrays and groups in a hierarchical model. The Zarr Conventions Framework enables communities to define and share metadata standards for Zarr data. The Zarr Conventions Framework is lightweight, decentralized, and composable, with its design informed by the successful approach of STAC extensions. The GeoZarr SWG serves several purposes related to the Zarr data format, Zarr conventions, and geospatial data:
 
 - recommend a minimal set of Zarr conventions required to describe geospatial data (i.e., a minimal GeoZarr)
@@ -78,10 +72,6 @@ The GeoZarr SWG will evaluate the technical merits of proposed Zarr conventions 
 The GeoZarr SWG may recommend improvements to upstream communities where appropriate, including the Zarr Conventions Framework, specific Zarr conventions, STAC extensions, and the CF (Climate and Forecast) Metadata Conventions. The SWG may propose changes through those communities' own governance processes.
 
 ## 2. Business value proposition
-
-<!--
-This section provides a statement describing the value of this standards activity in relation to the OGC Membership, the geospatial community, and the wider IT community. This statement can be in terms of the interoperability problem being solved, processing Change requests to meet market (and Member requirements), a policy requirement and/or some other business value proposition. The proposition described in this section does not have to be in economic terms.
--->
 
 Zarr is a generic data format for n-dimensional arrays that enables efficient storage and access to data in compressed chunks. Zarr's high performance and portability across local, high-performance computing, and cloud systems has made it increasingly popular across domains, including for geospatial purposes. In June 2022, the OGC endorsed the Zarr storage specification version 2.0 as an OGC community standard (OGC 21-050r1). In January 2024, the OGC announced the formation of the OGC GeoZarr Standards Working Group, with the goal of developing a Zarr encoding for geospatial array-oriented data in the form of Zarr conventions. The original charter defined Zarr conventions in the context of a draft Zarr Enhancement Proposal. This re-charter aligns the GeoZarr SWG with the stable direction of the broader Zarr community via the Zarr Conventions Framework.
 
@@ -171,25 +161,13 @@ The SWG starts from work already published or in progress in the Zarr and GeoZar
 
 ### 3.6. When can the SWG be inactivated
 
-<!--
-If this is not a persistent SWG, please define the criteria for determining when the SWG can be inactivated and the project archived. Please note that completion and archiving ensures that all files, wikis, emails, and so forth are archived and available for future viewing and use.
--->
 
 The SWG is persistent. It can be inactivated once the SWG identifies no new tasks and there are no open Change Requests against the adopted GeoZarr Standard.
 
 ## 4. Description of deliverables
 
-<!--
-This section describes what the deliverables will be for this SWG activity. Deliverables could be a revision to an existing Standard, including revisions to schemas. A deliverable could also be a best practices document.
-
-This section also includes a preliminary schedule of activities. For example, an RFC focused SWG schedule would provide a plan and schedule that includes the start date, target date for release of the candidate Standard for public review, date for consolidation of comments, date for edits to document based on comments, and a final target date for making a recommendation to the Membership. This information will be made public and will also be used as input to a RoadMap for the document. Therefore, the more detail the better.
--->
-
 ### 4.1. Initial deliverables
 
-<!--
-Describe the initial Standard(s) to be developed by the SWG.
--->
 
 The initial deliverable (primary delivery) is **GeoZarr Version 1**. Of the capabilities in scope (Section 3.1), Version 1 targets:
 
@@ -255,19 +233,9 @@ The SWG intends to seek and, where possible, maintain liaison with each of the o
 
 ### 8.3. Details of first meeting
 
-<!--
-Example:
-The first meeting of the SWG will be held by telephone conference call at 10AM EDT on 1 October 2007. Call-in information will be provided to the SWG's e-mail list and on the portal calendar in advance of the meeting.
--->
-
 The first meeting under the revised charter will be held by web conference within four weeks of charter approval, announced in the SWG's Agora space and on the public meeting calendar.
 
 ### 8.4. Projected on-going meeting schedule
-
-<!--
-Example:
-The work of the SWG will be carried out primarily by email and conference calls, possibly every two weeks, with face-to-face meetings perhaps at each of the OGC TC meetings.
--->
 
 The work of this SWG is carried out primarily on GitHub and via email, web conferences, and sessions at OGC Member Meetings as agreed by the SWG members. Web conferences are scheduled regularly and announced in advance; meetings are open to public participation per the SWG's public-engagement decision. Voting on GeoZarr content is limited to SWG voting members.
 
