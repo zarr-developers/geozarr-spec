@@ -71,7 +71,7 @@ In the geospatial world, new cloud-native data formats are emerging. Zarr is a g
 
 == Scope of Work
 
-The goal of the GeoZarr specification is to establish flexible and inclusive conventions for the Zarr cloud-native format, specifically designed to meet the diverse requirements within the geospatial domain. These conventions aim to provide a clear and standardized framework for organizing and describing data, ensuring unambiguous representation. 
+The goal of the GeoZarr specification is to establish flexible and inclusive conventions for the Zarr cloud-native format, specifically designed to meet the diverse requirements within the geospatial domain. These conventions aim to provide a clear and standardized framework for organizing and describing data, ensuring unambiguous representation.
 
 In addition to the encoding geospatial data and metadata using Zarr, the specification will aim to to provide a multidimensional alternative to the two-dimensional Cloud-Optimized GeoTiff format which has gained popularity due to its serverless capabilities. These capabilities allow for inherent support of traditionally server-based functions, including visualization (similar to OGC API Maps), data subset access (analogous to OGC API Coverages), and symbology (equivalent to OGC API Styles). These aspects are planned to be incorporated as optional profiles (e.g. conformance classes).
 
@@ -92,7 +92,7 @@ Specifically, the convention should provide guidance to standardize the approach
 * Supporting typical Earth observation (EO) products (for example, how to encode multispectral bands)
 * Accessing the symbology of the corresponding data
 
-Part of the effort of this working group is to determine what should be kept as a part of the GeoZarr core requirements, and what aspects of geospatial data should be kept as separate conformance classes, which may or may not be applicable to specific sub-domains of the geospatial community. 
+Part of the effort of this working group is to determine what should be kept as a part of the GeoZarr core requirements, and what aspects of geospatial data should be kept as separate conformance classes, which may or may not be applicable to specific sub-domains of the geospatial community.
 
 === Statement of relationship of planned work to the current OGC standards baseline
 As the existing draft GeoZarr metadata utilizes Climate and Forecast (CF) attributes, there is an expected relationship with the OGC CF-netCDF Data Model Extension Standard and the OGC netCDF SWG. If necessary, any adjustments or enhancements required for the GeoZarr specification will be considered as a proposal to improve CF conventions as well.
@@ -101,10 +101,10 @@ There are strong connections to other OGC raster / array container standards, sp
 As a chunked storage format, there is potentially a strong connection to the `OGC API - Tiles` standard. Map tiles could essentially be mapped 1:1 to an appropriately defined multiscale Zarr array.
 
 === What is Out of Scope?
-In early conversations around creating a draft GeoZarr specification, concerns arose multiple times around the CF encoding of CRS which may pose issues, see https://github.com/zarr-developers/geozarr-spec/issues/20. While these concerns will be discussed and suggestions created for potentially updating CF conventions, if resolutions cannot be made with the GeoZarr specification, we consider out of scope waiting on any subsequent updates to CF conventions to reflect these suggestions. 
+In early conversations around creating a draft GeoZarr specification, concerns arose multiple times around the CF encoding of CRS which may pose issues, see https://github.com/zarr-developers/geozarr-spec/issues/20. While these concerns will be discussed and suggestions created for potentially updating CF conventions, if resolutions cannot be made with the GeoZarr specification, we consider out of scope waiting on any subsequent updates to CF conventions to reflect these suggestions.
 
 === Specific Existing Work Used as Starting Point
-* GeoZarr draft specification: https://github.com/zarr-developers/geozarr-spec/ 
+* GeoZarr draft specification: https://github.com/zarr-developers/geozarr-spec/
 
 === Is This a Persistent SWG
 
@@ -129,7 +129,7 @@ The following deliverables will be the initial results of work of the SWG.
 
 * GeoZarr developer resources
 
-The targeted start date for this SWG immediately upon approval of the SWG charter. 
+The targeted start date for this SWG immediately upon approval of the SWG charter.
 
 === Additional SWG Tasks
 
@@ -163,7 +163,7 @@ The OGC GeoZarr SWG will collaborate on Standard development using a public GitH
 
 * This SWG is closely related to the newly announced [Geodatacube SWG](https://www.ogc.org/press-release/ogc-forms-new-geodatacube-standards-working-group/). Essentially, Geodatacube will specify a server API while GeoZarr can define a standard Cloud-native format for a serverless datacube. Therefore, close coordination between these SWGs seems needed.
 
-* The XCube project has potential synergies with the GeoZarr specification as it already relies and complies with CF conventions: 
+* The XCube project has potential synergies with the GeoZarr specification as it already relies and complies with CF conventions:
 
   * xcube Dataset Convention: https://github.com/dcs4cop/xcube/blob/master/docs/source/cubespec.md
 
@@ -200,4 +200,3 @@ xxx
 
 - [[[gj,1]]] IETF: IETF RFC 7946, The GeoJSON Format, 2016
 [[[gj,2]]] Zarr Enhancement Proposal 4 preparation, https://github.com/zarr-developers/zeps/pull/28
-
