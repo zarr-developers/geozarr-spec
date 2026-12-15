@@ -39,12 +39,12 @@ An implementation in this annex is software that reads or writes the metadata of
 |read, write
 |https://geozarr.org/implementations[geozarr.org]
 
-|https://github.com/corteva/rioxarray[rioxarray], version 0.22
+|https://github.com/vylor/rioxarray[rioxarray], version 0.25.2
 |Python
-|read
-|read
+|read, write
+|read, write
 |no
-|geozarr.org; write support is planned
+|Tested by the editor
 |===
 
 === Implementations that read the conventions
@@ -54,21 +54,29 @@ An implementation in this annex is software that reads or writes the metadata of
 |===
 |Implementation |Language |Source of the information
 
-|https://openlayers.org/en/latest/examples/geozarr.html[OpenLayers] (`ol/source/GeoZarr`), version 10.8.0
+|https://openlayers.org/en/latest/examples/geozarr.html[OpenLayers] (`ol/source/GeoZarr`), version 10.11.0
 |JavaScript
-|geozarr.org
+|geozarr.org; source code of this version checked by the editor
 
 |https://github.com/EOPF-Explorer/titiler-eopf[TiTiler for EOPF]
 |Python
 |geozarr.org
 
-|https://github.com/carbonplan/zarr-layer[zarr-layer], version 0.4.3
+|https://github.com/carbonplan/zarr-layer[zarr-layer], version 0.13.0
 |TypeScript
-|geozarr.org
+|geozarr.org; source code of this version checked by the editor
 
 |https://github.com/developmentseed/deck.gl-raster[deck.gl-raster] (`@developmentseed/geozarr`)
 |TypeScript
 |geozarr.org
+
+|https://loaders.gl/docs/modules/scientific/zarr/api-reference/geo-zarr-loader[loaders.gl] (`GeoZarrRasterSource` in `@loaders.gl/scientific`), version 5.0.10
+|TypeScript
+|Maintainer reply in https://github.com/zarr-developers/geozarr-spec/pull/149[geozarr-spec pull request 149]
+
+|https://purejsimage.com/geo/#geozarr-cube-lab[PureJsImage] (`purejsimage/geo/conventions/geozarr`), version 0.23.0
+|TypeScript
+|Maintainer reply in https://github.com/zarr-developers/geozarr-spec/pull/149[geozarr-spec pull request 149]
 |===
 
 Other software uses these implementations. Examples are STAC Browser (through OpenLayers) and the QGIS GeoZarr plugin (through GDAL).
@@ -76,6 +84,7 @@ Other software uses these implementations. Examples are STAC Browser (through Op
 === Results of the tests by the editor
 
 * GDAL 3.13.3: the properties of the three conventions are valid against the schemas at `v0.1`. The convention declarations of that version have URLs that do not exist. GDAL corrected them for `proj` and `spatial` (https://github.com/OSGeo/gdal/pull/15599[OSGeo/gdal pull request 15599]).
+* rioxarray 0.25.2: the `proj` and `spatial` properties that it writes are valid against the schemas at `v0.1`, and it reads them back. The convention declarations have names and URLs that are not those of `v0.1` (https://github.com/vylor/rioxarray/pull/981[vylor/rioxarray pull request 981]).
 * EOPF Sentinel-2 L2A product of 1 December 2026: valid against the three schemas at `v0.1`. For `v1.0`, one change is necessary in the writer (https://github.com/EOPF-Explorer/data-model/issues/384[EOPF-Explorer/data-model issue 384]).
 
 === Public data
