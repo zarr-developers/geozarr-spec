@@ -30,3 +30,6 @@ include::sections/annex-a.adoc[]
 
 [appendix,obligation="informative"]
 include::sections/annex-b.adoc[]
+
+[appendix,obligation="informative"]
+include::sections/annex-c.adoc[]
