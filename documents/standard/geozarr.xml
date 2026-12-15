@@ -238,6 +238,8 @@
 
 
 
+
+
 </sections><annex id="_a44e031c-eb77-c61c-f9f5-a2e080599654" obligation="normative">
 <title id="_470614e0-369e-cd47-ac8c-e0c157b1a785">Abstract Test Suite</title>
 <requirement id="_a81a6077-2e98-1977-2c29-1082321ccdc6" anchor="ats_core" model="ogc" type="conformanceclass"><identifier>http://www.opengis.net/spec/geozarr/1.0/conf/core</identifier><classification><tag>Target Type</tag><value>Zarr hierarchy</value></classification><classification><tag>target</tag><value>http://www.opengis.net/spec/geozarr/1.0/req/core</value></classification> <requirement id="_9847902e-c8c5-e66a-890c-51b6ecc6bc04" model="ogc" type="verification"> <identifier>/conf/core/zarr</identifier></requirement><requirement id="_f39d64b0-8d92-aaaa-28ce-ce79db905081" model="ogc" type="verification"> <identifier>/conf/core/declaration</identifier></requirement>
@@ -523,6 +525,96 @@
   }
 }</body></sourcecode>
 
+</clause>
+</annex><annex id="_e9bb500b-d77c-3a79-2c44-bc5dfe048ecb" obligation="informative">
+<title id="_c25c8b1f-bfb6-c454-30cf-f5b037c4980d">Evidence of implementation</title>
+<p id="_ae890211-15eb-c6ea-0b71-4e533bb94735">This annex lists the implementations of the Zarr conventions <tt>proj</tt>, <tt>spatial</tt> and <tt>multiscales</tt> that are known to the SWG in December 2026. All of them implement the conventions at the tag <tt>v0.1</tt>. The tag <tt>v1.0</tt> has corrections and clarifications, and one change that makes some <tt>v0.1</tt> data invalid: with a <tt>multiscales</tt> layout, <tt>spatial:transform</tt> is on each layout item and not on the group.</p>
+
+<p id="_501d098b-071a-ca8b-4fc6-41afdfc57476">An implementation in this annex is software that reads or writes the metadata of the conventions with its own code. Software that gets this function from one of these implementations is not in the tables.</p>
+
+<clause id="_8406192f-dcaa-23fb-9568-1fcaa7672149" obligation="informative">
+<title id="_603091c4-9bb7-7527-e793-eafffa69b372">Implementations that write the conventions</title>
+<table id="_05641ceb-606b-bb8b-4773-5035e7a34bc8"><colgroup><col width="30%"/><col width="10%"/><col width="10%"/><col width="10%"/><col width="10%"/><col width="30%"/></colgroup>
+<name id="_934ac963-dd07-28ec-08da-dce6efdae8c9">Implementations that write the conventions</name>
+<thead><tr id="_2f4c5075-e2ec-862c-7eaf-4553288430f4"><th id="_5572624c-9171-ed70-09d5-fe577ada87a3" valign="middle" align="left">Implementation</th>
+<th id="_b1e64121-dbf6-5a67-5647-fd371ca26eb3" valign="middle" align="left">Language</th>
+<th id="_cc879678-73f8-865b-430f-83839cb15fb4" valign="middle" align="left">proj</th>
+<th id="_40ab10ce-caca-724c-0c87-532f2e663110" valign="middle" align="left">spatial</th>
+<th id="_20f6334e-ef58-342e-03f2-c8bb23624772" valign="middle" align="left">multiscales</th>
+<th id="_e91922b9-d5ba-f91d-478e-092520b441ab" valign="middle" align="left">Source of the information</th>
+</tr></thead>
+<tbody><tr id="_65781152-26ab-44ec-9676-9fc69a47c85e"><td id="_ba9262eb-d7b9-7947-7b2a-7e5b56ee734b" valign="middle" align="left"><link target="https://gdal.org/en/latest/drivers/raster/zarr.html">GDAL</link>, Zarr driver, version 3.13</td>
+<td id="_2e19ad08-b982-4207-a06a-02a834fd7aa6" valign="middle" align="left">C++</td>
+<td id="_29418741-cd90-2feb-d9e8-c5ea6a1702f5" valign="middle" align="left">read, write</td>
+<td id="_c3dcf5ce-d2db-e0bc-bec3-ccbf7079ad02" valign="middle" align="left">read, write</td>
+<td id="_ec1e6a0d-ddab-fb7c-6952-c2a91138411f" valign="middle" align="left">read, write</td>
+<td id="_b22a58f7-4008-af1b-150a-31ab6e29e13a" valign="middle" align="left">Tested by the editor with version 3.13.3; maintainer reply in <link target="https://github.com/zarr-developers/geozarr-spec/issues/114">geozarr-spec issue 114</link></td>
+</tr><tr id="_9693a8d2-6449-618c-1423-148b1d308b0a"><td id="_7e787e23-96ef-d041-42bf-853af49d685f" valign="middle" align="left"><link target="https://github.com/EOPF-Explorer/data-model">EOPF data-model</link></td>
+<td id="_44c84ba1-7104-9a65-a792-db493afa3793" valign="middle" align="left">Python</td>
+<td id="_a3f9e6b0-b376-8949-e8c5-fefcd7d13ccd" valign="middle" align="left">write</td>
+<td id="_ee99b190-802b-4426-d2d3-a3a126801e08" valign="middle" align="left">write</td>
+<td id="_d3cdc9ae-1e68-2eb9-9338-6cdb74292302" valign="middle" align="left">write</td>
+<td id="_480f354a-faaf-78fd-8134-c4177d9420b4" valign="middle" align="left">Tested by the editor on a Sentinel-2 L2A product of the EOPF Explorer catalogue</td>
+</tr><tr id="_37724ee0-aad4-54c1-6a7f-6c7aab9ff091"><td id="_2bae1cb5-8956-d6e5-ef1d-19ef95edc5a4" valign="middle" align="left"><link target="https://github.com/R-CF/geozarr">R package <tt>geozarr</tt></link>, version 0.4.0</td>
+<td id="_956303d8-ffbe-2594-43f5-9ab255324645" valign="middle" align="left">R</td>
+<td id="_e0d21d2e-8034-fab0-5e81-af67f15fb62c" valign="middle" align="left">read, write</td>
+<td id="_4aea5219-a622-6242-3765-e5bdbabe33f1" valign="middle" align="left">read, write</td>
+<td id="_a90cd55b-129c-95a2-ac55-1c538743c6c4" valign="middle" align="left">read, write</td>
+<td id="_e6ecbc01-7f48-9b10-ba1b-3a3f4a487bdd" valign="middle" align="left">Maintainer reply in geozarr-spec issue 114</td>
+</tr><tr id="_6fe1a794-6cf9-4160-75d9-b6ca045b7aea"><td id="_dc990513-996e-0622-4716-3d0add14d3bf" valign="middle" align="left"><link target="https://github.com/zarr-conventions/zarr-cm">zarr-cm</link></td>
+<td id="_5aeb460b-d6ec-50ff-a5c1-58d52826a905" valign="middle" align="left">Python</td>
+<td id="_1784085b-b8dc-941d-53b8-f9243a9cc344" valign="middle" align="left">read, write</td>
+<td id="_2e847b71-830e-5d26-b092-2e1b2b8e57f0" valign="middle" align="left">read, write</td>
+<td id="_5fcabc89-dfb0-fddc-6563-d399e92b3d35" valign="middle" align="left">read, write</td>
+<td id="_df168a6b-e469-552b-e420-98db2e19dd26" valign="middle" align="left"><link target="https://geozarr.org/implementations">geozarr.org</link></td>
+</tr><tr id="_bb87c9c5-38c8-b7e9-4a88-a168cb983456"><td id="_9dcdeb7a-615b-e12c-9248-c8fd67f557b9" valign="middle" align="left"><link target="https://github.com/corteva/rioxarray">rioxarray</link>, version 0.22</td>
+<td id="_91105a6c-f64b-7728-1694-47dd43d3610d" valign="middle" align="left">Python</td>
+<td id="_931d0295-bc6b-4621-ce83-b0d9a7c41033" valign="middle" align="left">read</td>
+<td id="_e874803d-28c1-dcca-80e6-1c9988e40ce4" valign="middle" align="left">read</td>
+<td id="_726e66ef-b17d-7f4e-275f-d3c63aa92043" valign="middle" align="left">no</td>
+<td id="_89098091-5e11-4646-5039-b79ad00a9220" valign="middle" align="left">geozarr.org; write support is planned</td>
+</tr></tbody>
+</table>
+</clause>
+
+<clause id="_14e6e32a-6c67-4798-eab0-15c1220edd6f" obligation="informative">
+<title id="_7e98e5ce-f319-34e7-85f9-2b7b2bf80ce4">Implementations that read the conventions</title>
+<table id="_141ec9eb-38be-2a17-fc9e-4251bdbf8762"><colgroup><col width="42.8571%"/><col width="14.2857%"/><col width="42.8572%"/></colgroup>
+<name id="_d0d0b619-ab9f-d70e-c4db-edd76ad5b476">Implementations that read the conventions</name>
+<thead><tr id="_baa92afd-bd0c-5d79-ec0a-f00a6b365a52"><th id="_8feb2550-bc1e-0f01-26e5-817680970695" valign="middle" align="left">Implementation</th>
+<th id="_bcc2ad19-3ddb-f61e-0fbf-24e599510f13" valign="middle" align="left">Language</th>
+<th id="_4ce8b447-fb68-100e-1681-dc79e8a2b8c6" valign="middle" align="left">Source of the information</th>
+</tr></thead>
+<tbody><tr id="_a17f246b-e1a1-d14b-a649-197852e081d2"><td id="_5142d4da-70f7-2aa4-7579-d58b89572aa9" valign="middle" align="left"><link target="https://openlayers.org/en/latest/examples/geozarr.html">OpenLayers</link> (<tt>ol/source/GeoZarr</tt>), version 10.8.0</td>
+<td id="_cea5a35c-27ce-c755-e773-d71bf65eb637" valign="middle" align="left">JavaScript</td>
+<td id="_04441c8c-0466-1d0b-400f-96babdc64fa3" valign="middle" align="left">geozarr.org</td>
+</tr><tr id="_a940ef62-6703-b314-bb7e-dd356ffe753e"><td id="_b63c6d4c-56da-7b04-6ace-74f8c73b9cca" valign="middle" align="left"><link target="https://github.com/EOPF-Explorer/titiler-eopf">TiTiler for EOPF</link></td>
+<td id="_5e5ecc73-41c1-7afb-2c47-5eed1ec233cd" valign="middle" align="left">Python</td>
+<td id="_e7d39569-8c25-7e7c-7d02-fb42fee5e4fc" valign="middle" align="left">geozarr.org</td>
+</tr><tr id="_7a8c037d-25cf-e9b8-e6f1-dcdada900ac4"><td id="_be893b3f-9318-67c1-df2b-e729d79d7869" valign="middle" align="left"><link target="https://github.com/carbonplan/zarr-layer">zarr-layer</link>, version 0.4.3</td>
+<td id="_90f28fef-5e28-96e3-d23c-95e058e11de1" valign="middle" align="left">TypeScript</td>
+<td id="_e95a887f-f0f0-c4e7-8e11-ef55c4f6b223" valign="middle" align="left">geozarr.org</td>
+</tr><tr id="_51c459cb-bb3d-b332-5307-e46f3adcd703"><td id="_316e0518-2ae2-0a6c-e1f9-efd6770f8127" valign="middle" align="left"><link target="https://github.com/developmentseed/deck.gl-raster">deck.gl-raster</link> (<tt>@developmentseed/geozarr</tt>)</td>
+<td id="_7938e0a9-ef26-56eb-1026-3a6fb5811600" valign="middle" align="left">TypeScript</td>
+<td id="_25ed5513-ccbc-5df9-bc61-2c0efdabc00f" valign="middle" align="left">geozarr.org</td>
+</tr></tbody>
+</table>
+
+<p id="_51217683-db5e-81b5-56ce-48a2a497055c">Other software uses these implementations. Examples are STAC Browser (through OpenLayers) and the QGIS GeoZarr plugin (through GDAL).</p>
+</clause>
+
+<clause id="_177b7139-8818-0add-2f97-9413868b3e42" obligation="informative">
+<title id="_02cbe7d6-b3e7-c3c5-d0ab-efac6fae5003">Results of the tests by the editor</title>
+<ul id="_53211f07-09e7-edb1-0db1-e9cdbd2b39d6"><li><p id="_9950a443-8111-be20-6eb7-b76edf0ab243">GDAL 3.13.3: the properties of the three conventions are valid against the schemas at <tt>v0.1</tt>. The convention declarations of that version have URLs that do not exist. GDAL corrected them for <tt>proj</tt> and <tt>spatial</tt> (<link target="https://github.com/OSGeo/gdal/pull/15599">OSGeo/gdal pull request 15599</link>).</p>
+</li>
+<li><p id="_7127e99a-b37d-e813-856b-7e477e5cc2c0">EOPF Sentinel-2 L2A product of 1 December 2026: valid against the three schemas at <tt>v0.1</tt>. For <tt>v1.0</tt>, one change is necessary in the writer (<link target="https://github.com/EOPF-Explorer/data-model/issues/384">EOPF-Explorer/data-model issue 384</link>).</p>
+</li>
+</ul>
+</clause>
+
+<clause id="_ad03cdc4-f3de-15a1-f78b-9c836320daf5" obligation="informative">
+<title id="_bf50c9f6-1130-14ec-0a83-c3a61eb6f44d">Public data</title>
+<p id="_7b3106b4-c3ce-f720-5561-799e3acb17ce">The EOPF Explorer catalogue (<link target="https://api.explorer.eopf.copernicus.eu/stac"/>) serves Sentinel-2 L2A products as Zarr version 3 with the three conventions.</p>
 </clause>
 </annex>
 </metanorma>
