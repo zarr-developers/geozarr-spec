@@ -92,33 +92,9 @@
 <p id="_9a0603d9-785a-96cd-a243-192d08bdebd4"><em>To be added.</em></p>
 </clause>
 
-<clause id="_3bfa2ebc-fde0-2077-69d0-d4fe9f3231d4" type="conformance" obligation="normative">
+<clause id="_c3ce74b7-e749-401b-3f3a-b10db1ca5ef3" type="conformance" obligation="normative">
 <title id="_e246d3c1-cf3f-232c-cb69-d9b3793ef60f">Conformance</title>
-<p id="_f5a6573e-9083-965b-a0fe-1bcd364f0254">This Standard defines requirements for three standardization target types, namely the Zarr hierarchy, the Zarr group and the Zarr array.</p>
-
-<p id="_973d2acb-35af-e756-b86b-47a5c04656bb">This Standard defines five conformance classes, one for each requirements class:</p>
-
-<ul id="_74002fb0-676f-3e4f-89ae-24b1edb15a87"><li><p id="_81515979-6d87-03d7-10e9-367be52397b2">Core (<xref target="ats_core"/>);</p>
-</li>
-<li><p id="_1ae7b6d7-3a78-0c82-2b5b-f7989945c047">Proj (<xref target="ats_proj"/>);</p>
-</li>
-<li><p id="_0764a203-206c-c450-25f1-4874ebf39e7c">Spatial (<xref target="ats_spatial"/>);</p>
-</li>
-<li><p id="_52b0f62a-162d-f0c4-9f35-b435e15bc608">Multiscales (<xref target="ats_multiscales"/>);</p>
-</li>
-<li><p id="_28180aeb-c19a-8f81-e70e-84a642b3fe7a">GeoZarr dataset (<xref target="ats_dataset"/>).</p>
-</li>
-</ul>
-
-<p id="_5611da45-4c83-0360-fef2-8e9a0b2aea0e">Conformance with this Standard shall be checked using all the relevant tests specified in Annex A (normative) of this document. The framework, concepts, and methodology for testing, and the criteria to be achieved to claim conformance are specified in the OGC Compliance Testing Policies and Procedures and the OGC Compliance Testing web site.</p>
-
-<p id="_83feecb0-763a-9ca2-f8dd-a3430cc20653">In order to conform to this OGC Standard, a Zarr hierarchy shall satisfy all requirements of the Core requirements class and all requirements of the GeoZarr dataset requirements class. A hierarchy that does so is a GeoZarr dataset.</p>
-
-<p id="_2dd8b4ff-6b11-811f-1a6e-31aa9c6a13ac">An array in the hierarchy may also satisfy the Proj and Spatial conformance classes. A group in the hierarchy may also satisfy the Multiscales conformance class. These classes are optional and are assessed only for the arrays and groups for which conformance is claimed.</p>
-
-<p id="_ba1396c7-a44f-17b8-025a-955500763785">This Standard defines conformance for data only. It does not define a conformance class for software.</p>
-
-<p id="_e18da7dc-19c3-2568-0018-335004bcdde5">All requirements classes and conformance classes described in this document are owned by this Standard.</p>
+<p id="_b8f6ce26-cec3-5aa2-5cdb-5b0e56eaa5b2"><em>To be added.</em></p>
 </clause>
 
 
