@@ -3,4 +3,4 @@
 == Bibliography
 
 * [[[ISO19111_2019,ISO 19111:2019]]]
-* [[[zarr-extensions,Zarr extensions]]], Zarr core development team: Zarr extensions registry. https://github.com/zarr-developers/zarr-extensions
+* [[[zarr-extensions,Zarr extensions]]], Zarr Format Working Group: Zarr extensions registry. https://github.com/zarr-developers/zarr-extensions
