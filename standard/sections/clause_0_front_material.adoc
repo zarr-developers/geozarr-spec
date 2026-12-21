@@ -1,8 +1,3 @@
-////
-Skeleton. The text of each part is added in its own pull request.
-Order and headings follow the OGC Standard template (opengeospatial/templates, standard/template).
-////
-
 [abstract]
 == Abstract
 
@@ -12,7 +7,7 @@ This Standard defines the requirements that a Zarr hierarchy has to meet to conf
 Core, which applies to every GeoZarr hierarchy and requires it to declare the Zarr Conventions it uses;
 Proj, which specifies how to record a Coordinate Reference System (CRS) associated with one or more arrays;
 Spatial, which specifies how to record the relationship between array indices and spatial coordinates using an affine transformation;
-Multiscales, which specifies how to record the relationship between multiple arrays representing the same data at different spatial resolutions (often called overviews or pyramids);
+Multiscales, which specifies how to record the relationship between multiple groups or arrays representing the same data at different spatial resolutions (often called overviews or pyramids);
 and GeoZarr dataset, which sets the minimum requirements for a GeoZarr dataset as at least one array with a CRS and,
 if that array has an X and a Y spatial dimension, a relationship between its indices and spatial coordinates.
 
@@ -22,9 +17,9 @@ This document is the OGC Standard for version 1.0 of GeoZarr.
 GeoZarr is developed in the open by the GeoZarr community and the OGC GeoZarr Standards Working Group at https://github.com/zarr-developers/geozarr-spec.
 GeoZarr builds on version 3 of the Zarr core specification, which is available at https://zarr-specs.readthedocs.io/.
 
-GeoZarr also builds on Zarr conventions.
-A Zarr convention is a documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose, as defined by the Zarr Conventions Specification.
-The three Zarr conventions that GeoZarr 1.0 refers to are versioned, and this Standard refers to each at version 1.0:
+GeoZarr also builds on Zarr Conventions.
+A Zarr Convention is a documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose, as defined by the Zarr Conventions Specification.
+The three Zarr Conventions that GeoZarr 1.0 refers to are versioned, and this Standard refers to each at version 1.0:
 
 * `proj`, which encodes Coordinate Reference System (CRS) information;
 * `spatial`, which describes the relationship between array indices and spatial coordinates;
