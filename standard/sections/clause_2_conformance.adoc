@@ -1,15 +1,20 @@
 == Conformance
 
-////
-Skeleton. Usual parts, from the template:
-* the standardization target types (in the requirements classes of this draft: Zarr hierarchy,
-  Zarr group, Zarr array);
-* the conformance classes, each with a link to its part of Annex A (<<ats_core>>, <<ats_proj>>, ...);
-* the template paragraph on Annex A and the OGC Compliance Testing Policies and Procedures;
-* what a hierarchy has to satisfy to claim conformance, and which classes are optional;
-* whether there is a conformance class for software (readers and writers);
-* the template sentence on who owns the requirements classes and conformance classes.
-This clause states conformance rules, so its text is written by the editors.
-////
+This Standard defines requirements for three standardization target types, namely the Zarr hierarchy, the Zarr group and the Zarr array.
 
-_To be added._
+This Standard defines five conformance classes, one for each requirements class: Core (<<ats_core>>), Proj (<<ats_proj>>), Spatial (<<ats_spatial>>), Multiscales (<<ats_multiscales>>) and GeoZarr dataset (<<ats_dataset>>).
+
+Conformance with this Standard shall be checked using all the relevant tests specified in Annex A (normative) of this document.
+The framework, concepts, and methodology for testing, and the criteria to be achieved to claim conformance are specified in the OGC Compliance Testing Policies and Procedures and the OGC Compliance Testing web site.
+
+In order to conform to this OGC Standard, a Zarr hierarchy shall satisfy all requirements of the Core requirements class and all requirements of the GeoZarr dataset requirements class.
+A hierarchy that does so is a GeoZarr dataset.
+
+An array in the hierarchy may also satisfy the Proj and Spatial conformance classes.
+A group in the hierarchy may also satisfy the Multiscales conformance class.
+These classes are optional and are assessed only for the arrays and groups for which conformance is claimed.
+
+This Standard defines conformance for data only.
+It does not define a conformance class for software.
+
+All requirements classes and conformance classes described in this document are owned by this Standard.
