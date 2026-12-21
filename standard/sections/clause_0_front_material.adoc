@@ -36,12 +36,6 @@ This Standard does not repeat the normative text of the conventions.
 Instead, readers use the conventions' specifications and schemas to apply this Standard.
 This Standard defines requirements classes that refer to the conventions, abstract tests for the requirements, and an annex with evidence of implementation.
 
-////
-Security considerations: Metanorma adds "No security considerations have been made for this
-document." when this part is absent. Add a "== Security considerations" clause here only if
-the SWG has considerations to state.
-////
-
 == Submitters
 
 All questions regarding this submission should be directed to the editor or the submitters:
