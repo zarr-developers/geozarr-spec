@@ -1,10 +1,19 @@
 == Scope
 
-////
-Skeleton. Template: the subject of the document and the aspects of that subject that it covers.
-Usual parts: what the Standard specifies; the list of requirements classes with one line each;
-what is out of scope (for example the Zarr format itself, the text of the conventions,
-requirements on software).
-////
+This Standard specifies how geospatial metadata is stored in the attributes of Zarr groups and arrays using Zarr Conventions.
 
-_To be added._
+This Standard defines five requirements classes:
+
+* Core, which every GeoZarr hierarchy satisfies, covering the use of Zarr version 3 and the declaration of each Zarr Convention that a group or array uses;
+* Proj, which covers how the Coordinate Reference System (CRS) of an array is recorded, on the array or on its parent group;
+* Spatial, which covers how the relationship between array indices and spatial coordinates is recorded, using an affine transformation;
+* Multiscales, which covers how groups or arrays representing the same data at different resolutions are related;
+* GeoZarr dataset, which sets the minimum for a hierarchy to be a GeoZarr dataset.
+
+The following are out of scope of this Standard:
+
+* the Zarr format itself, which is specified by the Zarr Core Specification and referenced normatively;
+* the Zarr Conventions themselves, which are defined in their specifications and JSON Schemas and referenced normatively;
+* Zarr version 2 hierarchies, which this version does not cover;
+* recommendations on chunk sizes or shapes, compression and distribution practices;
+* georeferencing by coordinate arrays, ground control points or discrete global grid systems, which this version does not cover.
