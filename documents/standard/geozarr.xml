@@ -700,8 +700,80 @@
 <td id="_6fd06490-232b-09d3-fa9e-127934ed64db" valign="middle" align="left">Initial version</td>
 </tr></tbody>
 </table>
-</annex><bibliography><references id="_08e4a7cd-1a73-9a2a-4dac-fc841681bf21" normative="true" obligation="informative">
-<title id="_270c5ee6-077e-f285-ff95-287984a30140">Normative references</title><p id="_1e0e85f2-a241-464a-90af-046b5883d60f">There are no normative references in this document.</p>
+</annex><bibliography><references id="_d112589c-efca-009d-b044-ea843e03fa0f" normative="true" obligation="informative">
+<title id="_270c5ee6-077e-f285-ff95-287984a30140">Normative references</title><p id="_49996d2b-65c1-916b-9bbf-42b933aa0025">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
+<bibitem anchor="zarr-core" id="_2c995114-8658-eb7a-7fed-23df37133eec"><formattedref format="application/x-isodoc+xml">Zarr core development team: Zarr core specification, version 3.1 (2025). <link target="https://zarr-specs.readthedocs.io/en/latest/v3/core/"/></formattedref><docidentifier>Zarr Core Specification 3</docidentifier><docnumber>3</docnumber><language>en</language><script>Latn</script></bibitem>
+<bibitem anchor="zarr-conventions-spec" id="_2c64d626-9524-8e10-5554-7afc86f7f058"><formattedref format="application/x-isodoc+xml">Zarr Conventions Core Developer Group: Zarr Conventions Specification, version 1 (2025). <link target="https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md"/></formattedref><docidentifier>Zarr Conventions Specification 1</docidentifier><docnumber>1</docnumber><language>en</language><script>Latn</script></bibitem>
+<bibitem anchor="zc-proj" id="_2c03e220-f01b-304e-859a-c64471bcde35"><formattedref format="application/x-isodoc+xml"><tt>proj</tt> contributors: Geospatial projection convention for Zarr (<tt>proj</tt>), version 1.0, specification and JSON Schema (2027). <link target="https://zarr-conventions.github.io/proj/v1.0/"/> and <link target="https://zarr-conventions.github.io/proj/v1.0/schema.json"/></formattedref><docidentifier>Zarr Convention proj 1.0</docidentifier><docnumber>1.0</docnumber><language>en</language><script>Latn</script></bibitem>
+<bibitem anchor="zc-spatial" id="_3a572c74-e0cf-e43f-7cd6-bc604ad8d28d"><formattedref format="application/x-isodoc+xml"><tt>spatial</tt> contributors: Spatial convention for Zarr (<tt>spatial</tt>), version 1.0, specification and JSON Schema (2027). <link target="https://zarr-conventions.github.io/spatial/v1.0/"/> and <link target="https://zarr-conventions.github.io/spatial/v1.0/schema.json"/></formattedref><docidentifier>Zarr Convention spatial 1.0</docidentifier><docnumber>1.0</docnumber><language>en</language><script>Latn</script></bibitem>
+<bibitem anchor="zc-multiscales" id="_368ef3de-b0ff-0b5e-7841-71035801cd9c"><formattedref format="application/x-isodoc+xml"><tt>multiscales</tt> contributors: Multiscales convention for Zarr (<tt>multiscales</tt>), version 1.0, specification and JSON Schema (2027). <link target="https://zarr-conventions.github.io/multiscales/v1.0/"/> and <link target="https://zarr-conventions.github.io/multiscales/v1.0/schema.json"/></formattedref><docidentifier>Zarr Convention multiscales 1.0</docidentifier><docnumber>1.0</docnumber><language>en</language><script>Latn</script></bibitem>
+<bibitem id="_18c66ca0-ea40-94ee-0190-45474129e7bb" type="standard" schema-version="v1.5.6" anchor="rfc2119">
+  <fetched>2026-12-21</fetched>
+  
+<title type="main">Key words for use in RFCs to Indicate Requirement Levels</title>
+
+  <uri type="src">https://www.rfc-editor.org/info/rfc2119</uri>
+  <docidentifier type="IETF" primary="true">RFC 2119</docidentifier>
+  <docidentifier type="DOI">10.17487/RFC2119</docidentifier>
+  <docnumber>RFC2119</docnumber>
+  <date type="published">
+    <on>1997-03</on>
+  </date>
+  <contributor>
+    <role type="author"/>
+    <person>
+      
+<name>                    <formatted-initials language="en" script="Latn">S.</formatted-initials>          <surname language="en" script="Latn">Bradner</surname>          <completename language="en" script="Latn">S. Bradner</completename>       </name>
+
+    </person>
+  </contributor>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name language="en">RFC Publisher</name>
+
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="authorizer"/>
+    <organization>
+      
+<name language="en">RFC Series</name>
+
+    </organization>
+  </contributor>
+  <language>en</language>
+  <script>Latn</script>
+  <abstract language="en" script="Latn">
+    <p id="_22ea7d70-4c56-ada1-7cc3-64a2ffa3127a">In many standards track documents several words are used to signify the requirements in the specification.  These words are often capitalized.  This document defines these words as they should be interpreted in IETF documents.  This document specifies an Internet Best Current Practices for the Internet Community, and requests discussion and suggestions for improvements.</p>
+
+  </abstract>
+  <status>
+    <stage>BEST CURRENT PRACTICE</stage>
+  </status>
+  <series>
+    
+<title>BCP</title>
+
+    <number>14</number>
+  </series>
+  <series>
+    
+<title>RFC</title>
+
+    <number>2119</number>
+  </series>
+  <keyword>
+    <vocab>Standards</vocab>
+  </keyword>
+  <keyword>
+    <vocab>Track</vocab>
+  </keyword>
+  <keyword>
+    <vocab>Documents</vocab>
+  </keyword>
+</bibitem>
 </references><references id="_c9a61214-1aba-536d-8901-2b704b278169" anchor="Bibliography" normative="false" obligation="informative">
 <title id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title>
 </references></bibliography>
