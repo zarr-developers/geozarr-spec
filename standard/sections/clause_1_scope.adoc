@@ -13,8 +13,8 @@ This Standard defines five requirements classes:
 The following are out of scope of this Standard:
 
 * the Zarr format itself, which is specified by the Zarr Core Specification and referenced normatively;
-* Extensions to the Zarr format, including codecs, chunk grids, and data types;
+* extensions to the Zarr format, including codecs, chunk grids and data types (<<zarr-extensions>>);
 * the Zarr Conventions themselves, which are defined in their specifications and JSON Schemas and referenced normatively;
 * Zarr version 2 hierarchies, which this version does not cover;
 * recommendations on chunk sizes or shapes, compression and distribution practices;
-* georeferencing by coordinate arrays, ground control points or discrete global grid systems, which this version does not cover.
+* georeferencing by explicit coordinates or discrete global grid systems, which this version does not cover.
