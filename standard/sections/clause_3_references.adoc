@@ -1,14 +1,9 @@
 [bibliography]
 == Normative references
 
-////
-Skeleton. Metanorma adds the introductory paragraph. One entry for each document that a
-requirement depends on, at a pinned version. Candidates, from the dependencies of the
-requirements classes and from clause 5:
-* Zarr core specification, version 3
-* Zarr Conventions Specification, version 1
-* Zarr conventions proj, spatial and multiscales, tag v1.0 (and their JSON Schemas)
-* IETF RFC 2119 (keywords of the convention texts)
-Entry form: * [[[anchor,Label]]], Author: Title, version. URL
-When the entries exist, the requirements classes and clause 5 can cite them as <<anchor>>.
-////
+* [[[zarr-core,Zarr Core Specification 3]]], Zarr developers: Zarr core specification, version 3. https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html
+* [[[zarr-conventions-spec,Zarr Conventions Specification 1]]], Zarr Conventions community: Zarr Conventions Specification, version 1. https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md
+* [[[zc-proj,Zarr Convention proj 1.0]]], Zarr Conventions community: Geospatial projection convention for Zarr (`proj`), version 1.0, specification and JSON Schema. https://zarr-conventions.github.io/proj/v1.0/ and https://zarr-conventions.github.io/proj/v1.0/schema.json
+* [[[zc-spatial,Zarr Convention spatial 1.0]]], Zarr Conventions community: Spatial convention for Zarr (`spatial`), version 1.0, specification and JSON Schema. https://zarr-conventions.github.io/spatial/v1.0/ and https://zarr-conventions.github.io/spatial/v1.0/schema.json
+* [[[zc-multiscales,Zarr Convention multiscales 1.0]]], Zarr Conventions community: Multiscales convention for Zarr (`multiscales`), version 1.0, specification and JSON Schema. https://zarr-conventions.github.io/multiscales/v1.0/ and https://zarr-conventions.github.io/multiscales/v1.0/schema.json
+* [[[rfc2119,IETF RFC 2119]]]
