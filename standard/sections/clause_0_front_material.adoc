@@ -18,12 +18,23 @@ if that array has an X and a Y spatial dimension, a relationship between its ind
 
 == Preface
 
-////
-Where the Standard comes from and how it relates to the Zarr conventions that it refers to.
-Metanorma adds the OGC patent declaration after the preface; do not repeat it here.
-////
+This document is the OGC Standard for version 1.0 of GeoZarr.
+GeoZarr is developed in the open by the GeoZarr community and the OGC GeoZarr Standards Working Group at https://github.com/zarr-developers/geozarr-spec.
+GeoZarr builds on version 3 of the Zarr core specification, which is available at https://zarr-specs.readthedocs.io/.
 
-_To be added._
+GeoZarr also builds on Zarr conventions.
+A Zarr convention is a documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose, as defined by the Zarr Conventions Specification.
+The three Zarr conventions that GeoZarr 1.0 refers to are versioned, and this Standard refers to each at version 1.0:
+
+* `proj`, which encodes Coordinate Reference System (CRS) information;
+* `spatial`, which describes the relationship between array indices and spatial coordinates;
+* `multiscales`, which describes the layout of groups or arrays that hold the same data at different resolutions.
+
+<<table-convention-identifiers>> gives the identifier, specification and JSON Schema of each convention.
+
+This Standard does not repeat the normative text of the conventions.
+Instead, readers use the conventions' specifications and schemas to apply this Standard.
+This Standard defines requirements classes that refer to the conventions, abstract tests for the requirements, and an annex with evidence of implementation.
 
 ////
 Security considerations: Metanorma adds "No security considerations have been made for this
