@@ -1,4 +1,4 @@
-== Multiscales
+== Requirements Class "Multiscales"
 
 The Multiscales requirements class defines a group that contains the same data at more than one resolution. The resolution levels and the relations between them are given with the Zarr convention `multiscales`.
 

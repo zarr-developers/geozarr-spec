@@ -1,0 +1,10 @@
+== Terms and definitions
+
+////
+Skeleton. Metanorma adds the OGC paragraph on terms and on the use of "shall".
+One "=== term" subclause for each term, in alphabetical order, with a one-phrase definition and,
+where the definition comes from another document, a [.source] line.
+Candidates, from the words that clauses 5 to 10 use: array, Convention Metadata Object,
+coordinate reference system, GeoZarr convention, GeoZarr dataset, group, hierarchy, store,
+Zarr convention.
+////

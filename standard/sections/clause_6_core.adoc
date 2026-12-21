@@ -1,4 +1,4 @@
-== Core
+== Requirements Class "Core"
 
 The Core requirements class defines the base for the other requirements classes: a Zarr version 3 hierarchy that declares the GeoZarr conventions that it uses.
 

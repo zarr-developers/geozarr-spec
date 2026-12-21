@@ -1,4 +1,4 @@
-== Spatial
+== Requirements Class "Spatial"
 
 The Spatial requirements class defines an array for which the relation between the array indices and the coordinates of the two horizontal axes is known. The relation is given with the Zarr convention `spatial`.
 

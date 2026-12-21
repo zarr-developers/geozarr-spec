@@ -1,0 +1,15 @@
+== Conformance
+
+////
+Skeleton. Usual parts, from the template:
+* the standardization target types (in the requirements classes of this draft: Zarr hierarchy,
+  Zarr group, Zarr array);
+* the conformance classes, each with a link to its part of Annex A (<<ats_core>>, <<ats_proj>>, ...);
+* the template paragraph on Annex A and the OGC Compliance Testing Policies and Procedures;
+* what a hierarchy has to satisfy to claim conformance, and which classes are optional;
+* whether there is a conformance class for software (readers and writers);
+* the template sentence on who owns the requirements classes and conformance classes.
+This clause states conformance rules, so its text is written by the editors.
+////
+
+_To be added._

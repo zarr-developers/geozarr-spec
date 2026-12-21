@@ -1,0 +1,14 @@
+[bibliography]
+== Normative references
+
+////
+Skeleton. Metanorma adds the introductory paragraph. One entry for each document that a
+requirement depends on, at a pinned version. Candidates, from the dependencies of the
+requirements classes and from clause 5:
+* Zarr core specification, version 3
+* Zarr Conventions Specification, version 1
+* Zarr conventions proj, spatial and multiscales, tag v1.0 (and their JSON Schemas)
+* IETF RFC 2119 (keywords of the convention texts)
+Entry form: * [[[anchor,Label]]], Author: Title, version. URL
+When the entries exist, the requirements classes and clause 5 can cite them as <<anchor>>.
+////

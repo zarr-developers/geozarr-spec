@@ -1,0 +1,10 @@
+== Scope
+
+////
+Skeleton. Template: the subject of the document and the aspects of that subject that it covers.
+Usual parts: what the Standard specifies; the list of requirements classes with one line each;
+what is out of scope (for example the Zarr format itself, the text of the conventions,
+requirements on software).
+////
+
+_To be added._

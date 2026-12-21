@@ -1,17 +1,37 @@
 = OGC GeoZarr Standard
 :doctype: standard
+:docsubtype: encoding
 :encoding: utf-8
 :lang: en
 :status: draft
 :committee: technical
 :draft: 1.0
+:edition: 1.0
+:external-id: http://www.opengis.net/doc/IS/geozarr/1.0
+:keywords: ogcdoc, OGC document, GeoZarr, Zarr, multidimensional arrays, cloud-native, geospatial, encoding
 :mn-document-class: ogc
 :mn-output-extensions: xml,html,pdf
 
 ////
-Working draft of the V1 requirements classes. The front material, scope, references
-and terms clauses are not in this branch yet.
+Document attributes that the editors have to add before submission (see the OGC template):
+:docnumber:                  the OGC document number
+:received-date: :issued-date: :published-date:
+:fullname: :fullname_2: ...  the editors
+:submitting-organizations:   separated by "; "
+
+Skeleton of the V1 document. Clause 0 to clause 4, clause 11, the revision history and the
+bibliography have headings only; the text of each is added in its own pull request.
 ////
+
+include::sections/clause_0_front_material.adoc[]
+
+include::sections/clause_1_scope.adoc[]
+
+include::sections/clause_2_conformance.adoc[]
+
+include::sections/clause_3_references.adoc[]
+
+include::sections/clause_4_terms_and_definitions.adoc[]
 
 include::sections/clause_5_conventions.adoc[]
 
@@ -25,6 +45,8 @@ include::sections/clause_9_multiscales.adoc[]
 
 include::sections/clause_10_dataset.adoc[]
 
+include::sections/clause_11_media_types.adoc[]
+
 [appendix,obligation="normative"]
 include::sections/annex-a.adoc[]
 
@@ -33,3 +55,11 @@ include::sections/annex-b.adoc[]
 
 [appendix,obligation="informative"]
 include::sections/annex-c.adoc[]
+
+////
+The revision history is the last annex before the bibliography. The bibliography is last.
+////
+[appendix,obligation="informative"]
+include::sections/annex-history.adoc[]
+
+include::sections/annex-bibliography.adoc[]

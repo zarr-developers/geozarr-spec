@@ -1,0 +1,52 @@
+////
+Skeleton. The text of each part is added in its own pull request.
+Order and headings follow the OGC Standard template (opengeospatial/templates, standard/template).
+////
+
+[abstract]
+== Abstract
+
+////
+One paragraph: what Zarr is, what GeoZarr specifies, and the requirements classes of this Standard.
+////
+
+_To be added._
+
+== Preface
+
+////
+Where the Standard comes from and how it relates to the Zarr conventions that it refers to.
+Metanorma adds the OGC patent declaration after the preface; do not repeat it here.
+////
+
+_To be added._
+
+////
+Security considerations: Metanorma adds "No security considerations have been made for this
+document." when this part is absent. Add a "== Security considerations" clause here only if
+the SWG has considerations to state.
+////
+
+== Submitters
+
+All questions regarding this submission should be directed to the editor or the submitters:
+
+.Submitters
+|===
+|*Name* |*Affiliation*
+| To be confirmed |
+|===
+
+== Contributors
+
+////
+Optional in the template. Names are added with the agreement of each person.
+////
+
+Additional contributors to this Standard include the following:
+
+.Contributors
+|===
+|*Name* |*Affiliation* |*OGC Member*
+| To be confirmed | |
+|===

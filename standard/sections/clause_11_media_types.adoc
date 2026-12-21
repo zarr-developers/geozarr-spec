@@ -1,0 +1,9 @@
+== Media types
+
+////
+Skeleton. The OGC template makes this clause mandatory for a Standard that involves a data
+encoding. Open question for the SWG: what this Standard says about media types, given that
+Zarr has no registered media type. Remove the clause if the SWG decides that it does not apply.
+////
+
+_To be added._
