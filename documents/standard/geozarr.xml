@@ -92,15 +92,207 @@
 <p id="_9a0603d9-785a-96cd-a243-192d08bdebd4"><em>To be added.</em></p>
 </clause>
 
-<clause id="_c3ce74b7-e749-401b-3f3a-b10db1ca5ef3" type="conformance" obligation="normative">
+<clause id="_3bfa2ebc-fde0-2077-69d0-d4fe9f3231d4" type="conformance" obligation="normative">
 <title id="_e246d3c1-cf3f-232c-cb69-d9b3793ef60f">Conformance</title>
-<p id="_b8f6ce26-cec3-5aa2-5cdb-5b0e56eaa5b2"><em>To be added.</em></p>
+<p id="_f5a6573e-9083-965b-a0fe-1bcd364f0254">This Standard defines requirements for three standardization target types, namely the Zarr hierarchy, the Zarr group and the Zarr array.</p>
+
+<p id="_973d2acb-35af-e756-b86b-47a5c04656bb">This Standard defines five conformance classes, one for each requirements class:</p>
+
+<ul id="_74002fb0-676f-3e4f-89ae-24b1edb15a87"><li><p id="_81515979-6d87-03d7-10e9-367be52397b2">Core (<xref target="ats_core"/>);</p>
+</li>
+<li><p id="_1ae7b6d7-3a78-0c82-2b5b-f7989945c047">Proj (<xref target="ats_proj"/>);</p>
+</li>
+<li><p id="_0764a203-206c-c450-25f1-4874ebf39e7c">Spatial (<xref target="ats_spatial"/>);</p>
+</li>
+<li><p id="_52b0f62a-162d-f0c4-9f35-b435e15bc608">Multiscales (<xref target="ats_multiscales"/>);</p>
+</li>
+<li><p id="_28180aeb-c19a-8f81-e70e-84a642b3fe7a">GeoZarr dataset (<xref target="ats_dataset"/>).</p>
+</li>
+</ul>
+
+<p id="_5611da45-4c83-0360-fef2-8e9a0b2aea0e">Conformance with this Standard shall be checked using all the relevant tests specified in Annex A (normative) of this document. The framework, concepts, and methodology for testing, and the criteria to be achieved to claim conformance are specified in the OGC Compliance Testing Policies and Procedures and the OGC Compliance Testing web site.</p>
+
+<p id="_83feecb0-763a-9ca2-f8dd-a3430cc20653">In order to conform to this OGC Standard, a Zarr hierarchy shall satisfy all requirements of the Core requirements class and all requirements of the GeoZarr dataset requirements class. A hierarchy that does so is a GeoZarr dataset.</p>
+
+<p id="_2dd8b4ff-6b11-811f-1a6e-31aa9c6a13ac">An array in the hierarchy may also satisfy the Proj and Spatial conformance classes. A group in the hierarchy may also satisfy the Multiscales conformance class. These classes are optional and are assessed only for the arrays and groups for which conformance is claimed.</p>
+
+<p id="_ba1396c7-a44f-17b8-025a-955500763785">This Standard defines conformance for data only. It does not define a conformance class for software.</p>
+
+<p id="_e18da7dc-19c3-2568-0018-335004bcdde5">All requirements classes and conformance classes described in this document are owned by this Standard.</p>
 </clause>
 
 
 
-<terms id="_02c8bc97-c159-6108-c2ed-e6a3b84613b5" obligation="normative">
-<title id="_dfb2eab2-f980-6365-3c47-81d0eb272962">Terms and definitions</title><p id="_e5876e78-fa42-efa9-f5ba-a93535689e8d">No terms and definitions are listed in this document.</p>
+<terms id="_659222b3-388d-2f35-250b-c6a3b38ee9c1" obligation="normative">
+<title id="_dfb2eab2-f980-6365-3c47-81d0eb272962">Terms and definitions</title><p id="_8c49041f-8363-1e0b-0484-6e1046987489">This document uses the terms defined in <link target="https://portal.ogc.org/public_ogc/directives/directives.php">OGC Policy Directive 49</link>, which is based on the ISO/IEC Directives, Part 2, Rules for the structure and drafting of International Standards. In particular, the word “shall” (not “must”) is the verb form used to indicate a requirement to be strictly followed to conform to this document and OGC documents do not use the equivalent phrases in the ISO/IEC Directives, Part 2.</p>
+
+<p id="_7bbae1f8-9cf5-3d71-b33b-b85f9ba4c251">This document also uses terms defined in the OGC Standard for Modular specifications (<link target="https://portal.opengeospatial.org/files/?artifact_id=34762">OGC 08-131r3</link>), also known as the ‘ModSpec’. The definitions of terms such as standard, specification, requirement, and conformance test are provided in the ModSpec.</p>
+
+<p id="_548e409e-2890-5c36-8c0d-528166f290d6">For the purposes of this document, the following additional terms and definitions apply.</p>
+<term id="_51dc87c4-e39c-d225-2e94-50e051a41244" anchor="term-array"><preferred><expression>
+<name>array</name>
+</expression>
+</preferred>
+<definition id="_d1752f75-ceb5-f18c-cbec-7a2e9ed9616e"><verbal-definition id="_552ae508-4f2c-1b11-302d-d9f3110be6fd"><p id="_0e36de4e-ff1b-df41-70cd-f24b808c5c29">data structure with zero or more dimensions, whose lengths define its shape, that contains zero or more data elements of the same data type</p></verbal-definition></definition>
+
+
+
+
+ <termnote id="_4f69687d-889d-11c6-e98f-708808acf78b"><p id="_98f483bf-a89b-6c3b-5c4a-cd50621329a5">An array is a node in a hierarchy.</p>
+</termnote><source status="modified" type="authoritative"><origin bibitemid="zarr-core" type="inline" citeas="Zarr Core Specification 3"/><modification><p id="_bf672005-12e6-f2f4-4a8f-1246b4f7b63d">modified</p>
+</modification>
+</source></term>
+
+<term id="_0c2dac00-fdc5-7c64-7f8d-d4e4901be3ee" anchor="term-attributes"><preferred><expression>
+<name>attributes</name>
+</expression>
+</preferred>
+<definition id="_88fd1982-2c9d-c207-c360-9a94a8f79aba"><verbal-definition id="_922f2b4e-72e9-26c7-1bcd-0b9b02754826"><p id="_eb3d7186-1ea6-4aaf-45e6-312d095b94cc">JSON object of key/value pairs that holds arbitrary user metadata for a node</p></verbal-definition></definition>
+
+
+
+
+ <termnote id="_a1da78cb-3a22-1e51-77ee-a655299f8a7e"><p id="_88d908b4-b8ea-db37-03c6-6c6af9743948">A group or an array can have attributes. The Zarr Conventions that this Standard refers to are stored in attributes.</p>
+</termnote><source status="modified" type="authoritative"><origin bibitemid="zarr-core" type="inline" citeas="Zarr Core Specification 3"/><modification><p id="_6800413f-53b2-b9c2-c2de-d9211fdc62d0">modified</p>
+</modification>
+</source></term>
+
+<term id="_0126eaa7-9ed2-3f34-7e94-2180dc9f6f2c" anchor="term-Convention-Metadata-Object"><preferred><expression>
+<name>Convention Metadata Object</name>
+</expression>
+</preferred><admitted><expression>
+<name>CMO</name>
+</expression>
+</admitted>
+
+
+
+<definition id="_4e497d21-db26-90e6-4114-46b300aec8c8"><verbal-definition id="_b9cca63e-1c14-5658-ce43-9fe5ebd80171"><p id="_38f20ce4-8b49-ddba-fccc-2942c8832026">JSON object that identifies one Zarr Convention used by a group or an array</p></verbal-definition></definition>
+
+
+
+
+
+
+ <termnote id="_810833d5-73de-e6a1-2567-ee2690144ee5"><p id="_3e2571a9-96a1-9364-5e41-7f2f13f8dd8b">The attribute <tt>zarr_conventions</tt> of a group or an array holds an array of Convention Metadata Objects, one for each Zarr Convention that the node declares.</p>
+</termnote><termnote id="_086f1d6b-35d7-1f65-f6b5-984d864f492e"><p id="_71fd3c6f-8d99-9f17-cd20-ef27dbbafe1f">The Zarr Conventions Specification defines the format of a Convention Metadata Object. This Standard adds requirements on it in the Core requirements class (<xref target="rc_core"/>).</p>
+</termnote><source status="modified" type="authoritative"><origin bibitemid="zarr-conventions-spec" type="inline" citeas="Zarr Conventions Specification 1"/><modification><p id="_5f9bb980-77d5-aca0-ff73-0d697845ffb6">modified</p>
+</modification>
+</source></term>
+
+<term id="_617ebec0-cdd8-818c-971f-cf13df248e62" anchor="term-coordinate-reference-system"><preferred><expression>
+<name>coordinate reference system</name>
+</expression>
+</preferred><admitted><expression>
+<name>CRS</name>
+</expression>
+</admitted>
+
+
+
+<definition id="_5dc34847-1059-d215-442f-46ea9cd4e8d0"><verbal-definition id="_005cd08a-9e01-1e50-9e76-1a3a34f83b61"><p id="_91a57ffb-274e-0b57-7b88-816deaa565b1">coordinate system that is related to an object by a datum</p></verbal-definition></definition>
+
+
+
+
+ <termnote id="_c35b2169-ce78-75e8-f2c7-03e381495361"><p id="_a3a382c1-7c03-1ced-c706-817eef0f2d57">For geodetic and vertical reference frames, the object will be the Earth.</p>
+</termnote><source status="identical" type="authoritative"><origin bibitemid="ISO19111_2019" type="inline" citeas="ISO 19111:2019"/></source></term>
+
+<term id="_c0078168-227e-2c9e-91d5-915c94240b2f" anchor="term-dimension"><preferred><expression>
+<name>dimension</name>
+</expression>
+</preferred>
+<definition id="_bf25023a-d375-730a-e6b5-2522a917a86f"><verbal-definition id="_44fdb58e-1d94-624d-aa23-1cdbf7dd4416"><p id="_1f2564e1-ea44-e834-3daa-211fabb2c126">axis of an array, with an integer length</p></verbal-definition></definition>
+
+
+
+
+ <termnote id="_b6ab6d52-cd22-b1cc-03ba-5346c1fe31ee"><p id="_95226098-510d-1696-5310-299f6642f1b1">An array can give each dimension a name in its <tt>dimension_names</tt> metadata field.</p>
+</termnote><source status="modified" type="authoritative"><origin bibitemid="zarr-core" type="inline" citeas="Zarr Core Specification 3"/><modification><p id="_ca328bd7-182e-c0c2-3880-9394456db8f7">modified</p>
+</modification>
+</source></term>
+
+<term id="_f3b6621b-7a6d-c45a-a1b2-5461fff0c776" anchor="term-GeoZarr-convention"><preferred><expression>
+<name>GeoZarr convention</name>
+</expression>
+</preferred>
+<definition id="_eed62840-2366-3861-7d7f-26f2b585494f"><verbal-definition id="_6b6e7aff-62f4-1301-d0cc-58152e8234ca"><p id="_383cec07-7e0d-f72d-7327-5e7a253e78c1">Zarr Convention that a requirements class of this Standard refers to</p></verbal-definition></definition>
+
+
+ <termnote id="_2fceb2bc-3d1f-cfb5-cdf8-e78eac4e5e70"><p id="_a1e8cb37-d0ea-9e0e-e66b-7fe93e47024a">In this version of the Standard, the GeoZarr conventions are <tt>proj</tt>, <tt>spatial</tt> and <tt>multiscales</tt>, each at version 1.0 (<xref target="table-convention-identifiers"/>).</p>
+</termnote></term>
+
+<term id="_90a54ed9-cb10-dd8e-26e3-f89eb2990d61" anchor="term-GeoZarr-dataset"><preferred><expression>
+<name>GeoZarr dataset</name>
+</expression>
+</preferred>
+<definition id="_0b093a62-29bb-2775-689f-a31896f206c7"><verbal-definition id="_ffebf00b-3ef9-9c96-e5a5-c22fbee88732"><p id="_31868735-6455-1fec-aee1-2a79bc11776e">Zarr hierarchy that satisfies the Core and GeoZarr dataset requirements classes of this Standard</p></verbal-definition></definition>
+
+
+ <termnote id="_00ca8393-9aaf-db2e-de94-9c3b0be2497b"><p id="_0973107e-d40a-de95-206d-59c951173f92">See <xref target="rc_core"/> and <xref target="rc_dataset"/>.</p>
+</termnote></term>
+
+<term id="_d5363ea1-3456-b709-19b2-a120c0a0189a" anchor="term-group"><preferred><expression>
+<name>group</name>
+</expression>
+</preferred>
+<definition id="_d4eabd66-a822-4cda-a391-cbd4d7682c48"><verbal-definition id="_7d70f5ea-4254-fc02-97c9-03e68bdb0829"><p id="_51562caa-a93b-a4b7-f846-7e90e163259f">node in a hierarchy that may have child nodes</p></verbal-definition></definition>
+
+
+ <source status="identical" type="authoritative"><origin bibitemid="zarr-core" type="inline" citeas="Zarr Core Specification 3"/></source></term>
+
+<term id="_88631377-1dd7-58e1-33de-6d021cd13a86" anchor="term-hierarchy"><preferred><expression>
+<name>hierarchy</name>
+</expression>
+</preferred><admitted><expression>
+<name>Zarr hierarchy</name>
+</expression>
+</admitted>
+
+
+
+<definition id="_d224e9cb-283d-8ba6-aceb-4c3e11fb1c0b"><verbal-definition id="_53a70fc6-5db1-85d4-c679-4561f4274904"><p id="_beb9e48b-7cc5-9b38-cb02-d826dd26f8d2">tree structure in which each node is either a group or an array</p></verbal-definition></definition>
+
+
+ <source status="modified" type="authoritative"><origin bibitemid="zarr-core" type="inline" citeas="Zarr Core Specification 3"/><modification><p id="_23577a7d-624a-127e-5798-602075ebfdfd">modified</p>
+</modification>
+</source></term>
+
+<term id="_254c7bb7-a4e3-eb5c-5d98-7ec5c2abd88e" anchor="term-node"><preferred><expression>
+<name>node</name>
+</expression>
+</preferred>
+<definition id="_f3432b36-fcee-4a32-aa7a-27158173be29"><verbal-definition id="_0233c2f1-3b09-968e-d50b-ed2445af1b28"><p id="_67a27434-7a6b-9a11-cc6c-06a6ecbbed9c">element of a hierarchy that is either a group or an array</p></verbal-definition></definition>
+
+
+ <source status="modified" type="authoritative"><origin bibitemid="zarr-core" type="inline" citeas="Zarr Core Specification 3"/><modification><p id="_28b4c262-86ca-0728-9792-c18ed4ebce24">modified</p>
+</modification>
+</source></term>
+
+<term id="_0e0c585f-6fee-75bf-dce2-e2121ae26f58" anchor="term-resolution-level"><preferred><expression>
+<name>resolution level</name>
+</expression>
+</preferred>
+<definition id="_80a1c631-5b7d-271f-1014-36c00eecaca0"><verbal-definition id="_6d034abc-8955-fce3-caf0-0deab96612be"><p id="_03cfe0c3-fbbb-0c0b-1790-890b82286e40">group or array that represents data at one resolution in a multiscale layout</p></verbal-definition></definition>
+
+
+ <source status="modified" type="authoritative"><origin bibitemid="zc-multiscales" type="inline" citeas="Zarr Convention multiscales 1.0"/><modification><p id="_f19fc170-806f-0d3a-ca5f-dad4efa32824">modified</p>
+</modification>
+</source></term>
+
+<term id="_395b995b-380e-c125-3f37-7b832570e04b" anchor="term-Zarr-Convention"><preferred><expression>
+<name>Zarr Convention</name>
+</expression>
+</preferred>
+<definition id="_ae42e789-89bc-374f-3140-00d4df2d11d8"><verbal-definition id="_ad519bf5-cb20-a499-4db9-c4fd6d8efa69"><p id="_b75b3cf6-e743-3569-3bab-5ce41e7e1f14">documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose</p></verbal-definition></definition>
+
+
+
+
+ <termnote id="_1f088c4d-bb6c-01ad-eb06-2b1b12973d2f"><p id="_a65310a8-1b95-07f5-bdd2-67694fa0978c">A group or an array declares each Zarr Convention that it uses with a Convention Metadata Object.</p>
+</termnote><source status="modified" type="authoritative"><origin bibitemid="zarr-conventions-spec" type="inline" citeas="Zarr Conventions Specification 1"/><modification><p id="_a2b046c4-3c4b-3fc2-caad-f5df66aa5936">modified</p>
+</modification>
+</source></term>
 </terms>
 
 <clause id="_7fb20627-ad6a-2d6b-29d4-4a70378c0803" obligation="normative">
@@ -154,11 +346,11 @@
 </clause>
 </clause>
 
-<clause id="_82bca1dd-07fa-d536-c702-dd8e0cf8ceaf" obligation="normative">
+<clause id="_49d6387b-703a-d606-4515-3a0c3f89cd38" obligation="normative">
 <title id="_50fc0d87-a951-8779-4295-45eaf976bb7c">Requirements Class “Core”</title>
 <p id="_d811f8a9-bb36-bb41-4012-655bf782e970">The Core requirements class defines the base for the other requirements classes: a Zarr version 3 hierarchy that declares the GeoZarr conventions that it uses.</p>
 
-<requirement id="_a635a88f-46b3-5dbe-4cef-f8936dc13d03" anchor="rc_core" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/core</identifier><subject>Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)</subject><classification><tag>dependency</tag><value>Zarr core specification, version 3 (<link target="https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html"/>)</value></classification><classification><tag>dependency</tag><value>Zarr Conventions Specification, version 1 (<link target="https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md"/>)</value></classification> <requirement id="_a5825490-737c-ceae-87d2-b1ba11e8d2ac" model="ogc" type="general"> <identifier>/req/core/zarr</identifier></requirement><requirement id="_328e56c9-b7ce-0eb7-2912-3a1729d0582c" model="ogc" type="general"> <identifier>/req/core/declaration</identifier></requirement><requirement id="_f117c27e-51c7-510e-fa9c-2f3a5583ccfb" model="ogc" type="general"> <identifier>/req/core/version</identifier></requirement>
+<requirement id="_644fc758-7113-2a15-2d16-2cff62726039" anchor="rc_core" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/core</identifier><subject>Zarr hierarchy</subject><classification><tag>dependency</tag><value>Zarr core specification, version 3 (<link target="https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html"/>)</value></classification><classification><tag>dependency</tag><value>Zarr Conventions Specification, version 1 (<link target="https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md"/>)</value></classification> <requirement id="_a5825490-737c-ceae-87d2-b1ba11e8d2ac" model="ogc" type="general"> <identifier>/req/core/zarr</identifier></requirement><requirement id="_328e56c9-b7ce-0eb7-2912-3a1729d0582c" model="ogc" type="general"> <identifier>/req/core/declaration</identifier></requirement><requirement id="_f117c27e-51c7-510e-fa9c-2f3a5583ccfb" model="ogc" type="general"> <identifier>/req/core/version</identifier></requirement>
 </requirement>
 
 <requirement id="_451845d8-b6d5-1a06-412f-b907bd32f8c2" model="ogc" anchor="/req/core/zarr">  <identifier>/req/core/zarr</identifier>
@@ -278,11 +470,11 @@
 </note>
 </clause>
 
-<clause id="_c9f1a85f-88e5-87cc-f8e5-8944ff2de132" obligation="normative">
+<clause id="_a0a5b364-226f-6dfb-bf41-c39bd252aa9e" obligation="normative">
 <title id="_35bfebf7-f2ea-2c2a-e075-09fa020bd2aa">Requirements Class “GeoZarr dataset”</title>
 <p id="_06db08a6-5ede-1fb7-3d07-ed294cdd42a9">The GeoZarr dataset requirements class defines the minimum for a GeoZarr dataset: a hierarchy that conforms to the Core requirements class and that has at least one array with a coordinate reference system.</p>
 
-<requirement id="_2d53cff7-68ab-1412-6712-b0537b21a16c" anchor="rc_dataset" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/dataset</identifier><subject>Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)</subject><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/core"/></value></classification><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/proj"/></value></classification><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/spatial"/></value></classification> <requirement id="_487e78ba-92d3-9c46-0701-24c3ece8ac02" model="ogc" type="general"> <identifier>/req/dataset/minimum</identifier></requirement>
+<requirement id="_abed82a1-6d14-b11c-d9ac-9b513c4a99dc" anchor="rc_dataset" model="ogc" type="class"><identifier>http://www.opengis.net/spec/geozarr/1.0/req/dataset</identifier><subject>Zarr hierarchy</subject><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/core"/></value></classification><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/proj"/></value></classification><classification><tag>dependency</tag><value><link target="http://www.opengis.net/spec/geozarr/1.0/req/spatial"/></value></classification> <requirement id="_487e78ba-92d3-9c46-0701-24c3ece8ac02" model="ogc" type="general"> <identifier>/req/dataset/minimum</identifier></requirement>
 </requirement>
 
 <requirement id="_f8e983f3-2a23-55bd-d189-e0fb30097f61" model="ogc" anchor="/req/dataset/minimum">  <identifier>/req/dataset/minimum</identifier>
