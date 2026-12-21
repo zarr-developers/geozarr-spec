@@ -2,7 +2,5 @@
 [[Bibliography]]
 == Bibliography
 
-////
-Skeleton. Informative references only (documents that no requirement depends on).
-Entry form: * [[[anchor,Label]]], Author: Title. URL
-////
+* [[[ISO19111_2019,ISO 19111:2019]]]
+* [[[zarr-extensions,Zarr extensions]]], Zarr core development team: Zarr extensions registry. https://github.com/zarr-developers/zarr-extensions
