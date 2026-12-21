@@ -1,7 +1,7 @@
 [bibliography]
 == Normative references
 
-* [[[zarr-core,Zarr Core Specification 3]]], Zarr core development team: Zarr core specification, version 3.1 (2025). https://zarr-specs.readthedocs.io/en/latest/v3/core/
+* [[[zarr-core,Zarr Core Specification 3]]], Zarr Format Working Group: Zarr core specification, version 3.1 (2025). https://zarr-specs.readthedocs.io/en/latest/v3/core/
 * [[[zarr-conventions-spec,Zarr Conventions Specification 1]]], Zarr Conventions Core Developer Group: Zarr Conventions Specification, version 1 (2025). https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md
 * [[[zc-proj,Zarr Convention proj 1.0]]], `proj` contributors: Geospatial projection convention for Zarr (`proj`), version 1.0, specification and JSON Schema (2027). https://zarr-conventions.github.io/proj/v1.0/ and https://zarr-conventions.github.io/proj/v1.0/schema.json
 * [[[zc-spatial,Zarr Convention spatial 1.0]]], `spatial` contributors: Spatial convention for Zarr (`spatial`), version 1.0, specification and JSON Schema (2027). https://zarr-conventions.github.io/spatial/v1.0/ and https://zarr-conventions.github.io/spatial/v1.0/schema.json
