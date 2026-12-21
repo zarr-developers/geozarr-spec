@@ -6,11 +6,15 @@ Order and headings follow the OGC Standard template (opengeospatial/templates, s
 [abstract]
 == Abstract
 
-////
-One paragraph: what Zarr is, what GeoZarr specifies, and the requirements classes of this Standard.
-////
-
-_To be added._
+Zarr is an open, community-developed data format for storing chunked, compressed, n-dimensional arrays.
+GeoZarr specifies how geospatial data is stored in Zarr.
+This Standard defines the requirements that a Zarr hierarchy has to meet to conform to GeoZarr 1.0, organized into five requirements classes:
+Core, which applies to every GeoZarr hierarchy and requires it to declare the Zarr Conventions it uses;
+Proj, which specifies how to record a Coordinate Reference System (CRS) associated with one or more arrays;
+Spatial, which specifies how to record the relationship between array indices and spatial coordinates using an affine transformation;
+Multiscales, which specifies how to record the relationship between multiple arrays representing the same data at different spatial resolutions (often called overviews or pyramids);
+and GeoZarr dataset, which sets the minimum requirements for a GeoZarr dataset as at least one array with a CRS and,
+if that array has an X and a Y spatial dimension, a relationship between its indices and spatial coordinates.
 
 == Preface
 
