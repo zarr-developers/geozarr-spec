@@ -23,7 +23,7 @@ The three Zarr Conventions that GeoZarr 1.0 refers to are versioned, and this St
 
 * `proj`, which encodes Coordinate Reference System (CRS) information;
 * `spatial`, which describes the relationship between array indices and spatial coordinates;
-* `multiscales`, which describes the layout of groups or arrays that hold the same data at different resolutions.
+* `multiscales`, which describes the layout of groups or arrays representing the same data at different resolutions.
 
 <<table-convention-identifiers>> gives the identifier, specification and JSON Schema of each convention.
 
