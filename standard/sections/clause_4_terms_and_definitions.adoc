@@ -1,10 +1,100 @@
 == Terms and definitions
 
-////
-Skeleton. Metanorma adds the OGC paragraph on terms and on the use of "shall".
-One "=== term" subclause for each term, in alphabetical order, with a one-phrase definition and,
-where the definition comes from another document, a [.source] line.
-Candidates, from the words that clauses 5 to 10 use: array, Convention Metadata Object,
-coordinate reference system, GeoZarr convention, GeoZarr dataset, group, hierarchy, store,
-Zarr convention.
-////
+=== array
+
+data structure with zero or more dimensions, whose lengths define its shape, that contains zero or more data elements of the same data type
+
+NOTE: An array is a node in a hierarchy.
+
+[.source]
+<<zarr-core>>, modified
+
+=== attributes
+
+JSON object of key/value pairs that holds arbitrary user metadata for a node
+
+NOTE: A group or an array can have attributes. The Zarr Conventions that this Standard refers to are stored in attributes.
+
+[.source]
+<<zarr-core>>, modified
+
+=== Convention Metadata Object
+alt:[CMO]
+
+JSON object that identifies one Zarr Convention used by a group or an array
+
+NOTE: The attribute `zarr_conventions` of a group or an array holds an array of Convention Metadata Objects, one for each Zarr Convention that the node declares.
+
+NOTE: The Zarr Conventions Specification defines the format of a Convention Metadata Object. This Standard adds requirements on it in the Core requirements class (<<rc_core>>).
+
+[.source]
+<<zarr-conventions-spec>>, modified
+
+=== coordinate reference system
+alt:[CRS]
+
+coordinate system that is related to an object by a datum
+
+NOTE: For geodetic and vertical reference frames, the object will be the Earth.
+
+[.source]
+<<ISO19111_2019>>
+
+=== dimension
+
+axis of an array, with an integer length
+
+NOTE: An array can give each dimension a name in its `dimension_names` metadata field.
+
+[.source]
+<<zarr-core>>, modified
+
+=== GeoZarr convention
+
+Zarr Convention that a requirements class of this Standard refers to
+
+NOTE: In this version of the Standard, the GeoZarr conventions are `proj`, `spatial` and `multiscales`, each at version 1.0 (<<table-convention-identifiers>>).
+
+=== GeoZarr dataset
+
+Zarr hierarchy that satisfies the Core and GeoZarr dataset requirements classes of this Standard
+
+NOTE: See <<rc_core>> and <<rc_dataset>>.
+
+=== group
+
+node in a hierarchy that may have child nodes
+
+[.source]
+<<zarr-core>>
+
+=== hierarchy
+alt:[Zarr hierarchy]
+
+tree structure in which each node is either a group or an array
+
+[.source]
+<<zarr-core>>, modified
+
+=== node
+
+element of a hierarchy that is either a group or an array
+
+[.source]
+<<zarr-core>>, modified
+
+=== resolution level
+
+group or array that represents data at one resolution in a multiscale layout
+
+[.source]
+<<zc-multiscales>>, modified
+
+=== Zarr Convention
+
+documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose
+
+NOTE: A group or an array declares each Zarr Convention that it uses with a Convention Metadata Object.
+
+[.source]
+<<zarr-conventions-spec>>, modified
