@@ -13,6 +13,7 @@
       <uri type="pdf">./documents/standard/geozarr.pdf</uri>
       <uri type="html">./documents/standard/geozarr.html</uri>
       <uri type="rxl">./documents/standard/geozarr.rxl</uri>
+      <docidentifier type="ogc-external">http://www.opengis.net/doc/IS/geozarr/1.0</docidentifier>
       <contributor>
         <role type="author">
           <description>committee</description>
@@ -32,9 +33,15 @@
           <abbreviation>OGC</abbreviation>
         </organization>
       </contributor>
+      <edition>1.0</edition>
       <version>1.0</version>
       <language>en</language>
       <script>Latn</script>
+      <abstract>
+        <p>
+          <em>To be added.</em>
+        </p>
+      </abstract>
       <status>
         <stage>draft</stage>
       </status>
@@ -47,9 +54,33 @@
           </organization>
         </owner>
       </copyright>
+      <keyword>
+        <vocab>ogcdoc</vocab>
+      </keyword>
+      <keyword>
+        <vocab>OGC document</vocab>
+      </keyword>
+      <keyword>
+        <vocab>GeoZarr</vocab>
+      </keyword>
+      <keyword>
+        <vocab>Zarr</vocab>
+      </keyword>
+      <keyword>
+        <vocab>multidimensional arrays</vocab>
+      </keyword>
+      <keyword>
+        <vocab>cloud-native</vocab>
+      </keyword>
+      <keyword>
+        <vocab>geospatial</vocab>
+      </keyword>
+      <keyword>
+        <vocab>encoding</vocab>
+      </keyword>
       <ext>
         <doctype>standard</doctype>
-        <subdoctype>implementation</subdoctype>
+        <subdoctype>encoding</subdoctype>
         <flavor>ogc</flavor>
       </ext>
     </bibdata>
