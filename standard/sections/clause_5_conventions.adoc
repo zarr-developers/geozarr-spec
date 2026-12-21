@@ -15,7 +15,7 @@ This Standard refers to the Zarr Conventions `proj` (<<zc-proj>>), `spatial` (<<
 
 The normative statements of each Zarr Convention stay in the text of that Zarr Convention.
 This Standard does not repeat them.
-Each requirement in this Standard points to a clause of a Zarr Convention.
+Each requirement of the Proj, Spatial and Multiscales requirements classes points to a clause or to the JSON Schema of a Zarr Convention.
 
 [[table-convention-identifiers]]
 .Identifiers of the GeoZarr conventions at version 1.0
