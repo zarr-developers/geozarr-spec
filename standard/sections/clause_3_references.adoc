@@ -1,9 +1,9 @@
 [bibliography]
 == Normative references
 
-* [[[zarr-core,Zarr Core Specification 3]]], Zarr developers: Zarr core specification, version 3. https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html
-* [[[zarr-conventions-spec,Zarr Conventions Specification 1]]], Zarr Conventions community: Zarr Conventions Specification, version 1. https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md
-* [[[zc-proj,Zarr Convention proj 1.0]]], Zarr Conventions community: Geospatial projection convention for Zarr (`proj`), version 1.0, specification and JSON Schema. https://zarr-conventions.github.io/proj/v1.0/ and https://zarr-conventions.github.io/proj/v1.0/schema.json
-* [[[zc-spatial,Zarr Convention spatial 1.0]]], Zarr Conventions community: Spatial convention for Zarr (`spatial`), version 1.0, specification and JSON Schema. https://zarr-conventions.github.io/spatial/v1.0/ and https://zarr-conventions.github.io/spatial/v1.0/schema.json
-* [[[zc-multiscales,Zarr Convention multiscales 1.0]]], Zarr Conventions community: Multiscales convention for Zarr (`multiscales`), version 1.0, specification and JSON Schema. https://zarr-conventions.github.io/multiscales/v1.0/ and https://zarr-conventions.github.io/multiscales/v1.0/schema.json
+* [[[zarr-core,Zarr Core Specification 3]]], Zarr core development team: Zarr core specification, version 3.1 (2025). https://zarr-specs.readthedocs.io/en/latest/v3/core/
+* [[[zarr-conventions-spec,Zarr Conventions Specification 1]]], Zarr Conventions Core Developer Group: Zarr Conventions Specification, version 1 (2025). https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md
+* [[[zc-proj,Zarr Convention proj 1.0]]], `proj` contributors: Geospatial projection convention for Zarr (`proj`), version 1.0, specification and JSON Schema (2027). https://zarr-conventions.github.io/proj/v1.0/ and https://zarr-conventions.github.io/proj/v1.0/schema.json
+* [[[zc-spatial,Zarr Convention spatial 1.0]]], `spatial` contributors: Spatial convention for Zarr (`spatial`), version 1.0, specification and JSON Schema (2027). https://zarr-conventions.github.io/spatial/v1.0/ and https://zarr-conventions.github.io/spatial/v1.0/schema.json
+* [[[zc-multiscales,Zarr Convention multiscales 1.0]]], `multiscales` contributors: Multiscales convention for Zarr (`multiscales`), version 1.0, specification and JSON Schema (2027). https://zarr-conventions.github.io/multiscales/v1.0/ and https://zarr-conventions.github.io/multiscales/v1.0/schema.json
 * [[[rfc2119,IETF RFC 2119]]]
