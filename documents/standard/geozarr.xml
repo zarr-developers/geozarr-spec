@@ -774,7 +774,141 @@
     <vocab>Documents</vocab>
   </keyword>
 </bibitem>
-</references><references id="_c9a61214-1aba-536d-8901-2b704b278169" anchor="Bibliography" normative="false" obligation="informative">
-<title id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title>
+</references><references id="_3b77f8da-07ee-1fba-5984-1d8a82feec9b" anchor="Bibliography" normative="false" obligation="informative">
+<title id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title><bibitem id="_5ac9feb1-0731-6c76-0ba9-50994967de03" type="standard" schema-version="v1.5.6" anchor="ISO19111_2019">
+  <fetched>2026-12-21</fetched>
+  
+<title language="en" script="Latn" type="title-intro">Geographic information</title>
+
+  
+<title language="en" script="Latn" type="title-main">Referencing by coordinates</title>
+
+  
+<title language="en" script="Latn" type="main">Geographic information — Referencing by coordinates</title>
+
+  
+<title language="fr" script="Latn" type="title-intro">Information géographique</title>
+
+  
+<title language="fr" script="Latn" type="title-main">Référencement par coordonnées</title>
+
+  
+<title language="fr" script="Latn" type="main">Information géographique — Référencement par coordonnées</title>
+
+  <uri type="src">https://www.iso.org/standard/74039.html</uri>
+  <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:74039:en</uri>
+  <uri type="rss">https://www.iso.org/contents/data/standard/07/40/74039.detail.rss</uri>
+  <docidentifier type="ISO" primary="true">ISO 19111:2019</docidentifier>
+  <docidentifier type="iso-undated">ISO 19111</docidentifier>
+  <docidentifier type="iso-reference">ISO 19111:2019(E)</docidentifier>
+  <docidentifier type="URN">urn:iso:std:iso:19111:stage-90.92</docidentifier>
+  <docnumber>19111</docnumber>
+  <date type="published">
+    <on>2019-01-31</on>
+  </date>
+  <contributor>
+    <role type="publisher"/>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <abbreviation>ISO</abbreviation>
+      <uri>www.iso.org</uri>
+    </organization>
+  </contributor>
+  <contributor>
+    <role type="author">
+      <description>committee</description>
+    </role>
+    <organization>
+      
+<name>International Organization for Standardization</name>
+
+      <subdivision type="technical-committee" subtype="TC">
+        
+<name>Geographic information/Geomatics</name>
+
+        <identifier>ISO/TC 211</identifier>
+      </subdivision>
+      <abbreviation>ISO</abbreviation>
+    </organization>
+  </contributor>
+  <edition>3</edition>
+  <language>en</language>
+  <language>fr</language>
+  <script>Latn</script>
+  <abstract language="en" script="Latn">This document defines the conceptual schema for the description of referencing by coordinates. It describes the minimum data required to define coordinate reference systems. This document supports the definition of: — spatial coordinate reference systems where coordinate values do not change with time. The system may: — be geodetic and apply on a national or regional basis, or — apply locally such as for a building or construction site, or — apply locally to an image or image sensor; — be referenced to a moving platform such as a car, a ship, an aircraft or a spacecraft. Such a coordinate reference system can be related to a second coordinate reference system which is referenced to the Earth through a transformation that includes a time element; — spatial coordinate reference systems in which coordinate values of points on or near the surface of the earth change with time due to tectonic plate motion or other crustal deformation. Such dynamic systems include time evolution, however they remain spatial in nature; — parametric coordinate reference systems which use a non-spatial parameter that varies monotonically with height or depth; — temporal coordinate reference systems which use dateTime, temporal count or temporal measure quantities that vary monotonically with time; — mixed spatial, parametric or temporal coordinate reference systems. The definition of a coordinate reference system does not change with time, although in some cases some of the defining parameters can include a rate of change of the parameter. The coordinate values within a dynamic and in a temporal coordinate reference system can change with time. This document also describes the conceptual schema for defining the information required to describe operations that change coordinate values. In addition to the minimum data required for the definition of the coordinate reference system or coordinate operation, the conceptual schema allows additional descriptive information — coordinate reference system metadata — to be provided. This document is applicable to producers and users of geographic information. Although it is applicable to digital geographic data, the principles described in this document can be extended to many other forms of spatial data such as maps, charts and text documents.</abstract>
+  <status>
+    <stage>90</stage>
+    <substage>92</substage>
+  </status>
+  <copyright>
+    <from>2019</from>
+    <owner>
+      <organization>
+        
+<name>ISO</name>
+
+      </organization>
+    </owner>
+  </copyright>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 19111:2007</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 19111:2007</docidentifier>
+      <date type="published">
+        <on>2007-06-26</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletes">
+    <bibitem>
+      <formattedref>ISO 19111-2:2009</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 19111-2:2009</docidentifier>
+      <date type="published">
+        <on>2009-08-14</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="obsoletedBy">
+    <bibitem>
+      <formattedref>ISO/AWI 19111.2</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/AWI 19111.2</docidentifier>
+    </bibitem>
+
+  </relation>
+  <relation type="updatedBy">
+    <bibitem>
+      <formattedref>ISO 19111:2019/Amd 1:2021</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 19111:2019/Amd 1:2021</docidentifier>
+      <date type="published">
+        <on>2021-06-21</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <relation type="updatedBy">
+    <bibitem>
+      <formattedref>ISO 19111:2019/Amd 2:2023</formattedref>
+      <docidentifier type="ISO" primary="true">ISO 19111:2019/Amd 2:2023</docidentifier>
+      <date type="published">
+        <on>2023-08-08</on>
+      </date>
+    </bibitem>
+
+  </relation>
+  <place>
+    <city>Geneva</city>
+  </place>
+</bibitem><bibitem anchor="zarr-extensions" id="_76c549be-1ecc-385f-1da5-fd9768922e5e">
+  <formattedref format="application/x-isodoc+xml">Zarr Format Working Group: Zarr extensions registry. <link target="https://github.com/zarr-developers/zarr-extensions"/></formattedref>
+  <docidentifier>Zarr extensions</docidentifier>
+  <language>en</language>
+  <script>Latn</script>
+</bibitem>
+
+
 </references></bibliography>
 </metanorma>
