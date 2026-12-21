@@ -103,45 +103,54 @@
 <title id="_dfb2eab2-f980-6365-3c47-81d0eb272962">Terms and definitions</title><p id="_e5876e78-fa42-efa9-f5ba-a93535689e8d">No terms and definitions are listed in this document.</p>
 </terms>
 
-<clause id="_b791992d-92fd-e53c-4a19-c18cb3835cc7" obligation="normative">
+<clause id="_7fb20627-ad6a-2d6b-29d4-4a70378c0803" obligation="normative">
 <title id="_6948b4ae-f705-e7f5-8bc1-a5f5e5f04db2">Conventions</title>
-<clause id="_ecd309c9-7919-c362-5378-f1e3029e2249" obligation="normative">
-<title id="_2140f877-d057-801e-b87d-ac0bb52885b2">Zarr conventions that this Standard refers to</title>
-<p id="_6014ec09-7e45-19fe-09a8-eaca962ad8b8">This Standard refers to the Zarr conventions <tt>proj</tt>, <tt>spatial</tt> and <tt>multiscales</tt> at the tag <tt>v1.0</tt>. <xref target="table-convention-identifiers"/> gives their identifiers.</p>
+<clause id="_c5e8f745-94a2-61bd-4ccf-5a94372d1177" obligation="normative">
+<title id="_e71f8dcf-bf6e-6074-fa63-35dbef04e0b7">Identifiers</title>
+<p id="_54c61e61-b039-cda5-f4d9-5f88384a4965">The normative provisions in this Standard are denoted by the URI</p>
 
-<p id="_745a5759-1e66-3c39-873a-71e6cd806d8e">The normative statements of each convention stay in the convention text. This Standard does not repeat them. Each requirement in this Standard points to a clause of a convention.</p>
+<p id="_7b0bf8d6-3f3e-17f6-21af-0d61a574fc96"><tt><link target="http://www.opengis.net/spec/geozarr/1.0"/></tt></p>
 
-<table id="_9672755d-63be-810d-a817-13f35737f3d8" anchor="table-convention-identifiers"><colgroup><col width="11.1111%"/><col width="22.2222%"/><col width="33.3333%"/><col width="33.3334%"/></colgroup>
-<name id="_1b7ad1bb-51c4-fc39-03ba-ba40c3bb553c">Identifiers of the GeoZarr conventions at tag <tt>v1.0</tt></name>
-<thead><tr id="_91df2b05-c16d-8ea6-2661-4e61cfdb19d5"><th id="_7ebca383-141e-bc78-075d-2e7829500167" valign="middle" align="left">Convention</th>
-<th id="_7b7a5e76-5733-de68-1af1-00e2c92745c4" valign="middle" align="left"><tt>uuid</tt></th>
-<th id="_c5fce685-5324-a3b8-9285-c6153317b4cf" valign="middle" align="left"><tt>schema_url</tt></th>
-<th id="_840a9904-860e-27dc-bb9b-49654c81b2e8" valign="middle" align="left"><tt>spec_url</tt></th>
+<p id="_70a9dd22-c2f8-4c36-952c-530ad2afbd46">All requirements and conformance tests that appear in this document are denoted by partial URIs which are relative to this base.</p>
+</clause>
+
+<clause id="_ed695d77-af8a-f82c-5e11-2836db19365d" obligation="normative">
+<title id="_79713d04-6f89-2f76-c12a-2eac05e98aa0">Zarr Conventions that this Standard refers to</title>
+<p id="_c3c6b312-70a3-b828-79e1-abb5f3702534">This Standard refers to the Zarr Conventions <tt>proj</tt> (<eref type="inline" bibitemid="zc-proj" citeas="Zarr Convention proj 1.0"/>), <tt>spatial</tt> (<eref type="inline" bibitemid="zc-spatial" citeas="Zarr Convention spatial 1.0"/>) and <tt>multiscales</tt> (<eref type="inline" bibitemid="zc-multiscales" citeas="Zarr Convention multiscales 1.0"/>), each at version 1.0. <xref target="table-convention-identifiers"/> gives their identifiers.</p>
+
+<p id="_f0c8d10b-a4da-4e6d-da15-b443aa6b0dbb">The normative statements of each Zarr Convention stay in the text of that Zarr Convention. This Standard does not repeat them. Each requirement of the Proj, Spatial and Multiscales requirements classes points to a clause or to the JSON Schema of a Zarr Convention.</p>
+
+<table id="_7b9f1af9-3951-7d38-8016-73d07ff7f74b" anchor="table-convention-identifiers"><colgroup><col width="11.1111%"/><col width="22.2222%"/><col width="33.3333%"/><col width="33.3334%"/></colgroup>
+<name id="_b0f5ab7e-80f2-babc-98c5-fb208b59ecd2">Identifiers of the GeoZarr conventions at version 1.0</name>
+<thead><tr id="_1e16c6b9-11d9-fc32-4219-987a906a75fd"><th id="_f5c23ed8-7262-d1c7-4be2-8eb09a03abc5" valign="middle" align="left">Convention</th>
+<th id="_ed6cbcc8-4eae-729a-6fad-6dc611fb50b1" valign="middle" align="left"><tt>uuid</tt></th>
+<th id="_c4cb66c9-21f6-0753-87d5-3fed2c47ac8b" valign="middle" align="left"><tt>schema_url</tt></th>
+<th id="_17158ca5-f002-a07f-7d6e-367b9f6c1146" valign="middle" align="left"><tt>spec_url</tt></th>
 </tr></thead>
-<tbody><tr id="_86997dca-9f71-4368-6590-82ebb8b402f0"><td id="_937fb4b0-22c9-2ed9-8f28-0312b02781b4" valign="middle" align="left">proj</td>
-<td id="_31346c1a-a558-5455-76b0-931d0699d12d" valign="middle" align="left"><tt>f17cb550-5864-4468-aeb7-f3180cfb622f</tt></td>
-<td id="_c522b39a-294e-33a5-3178-813af871d226" valign="middle" align="left"><tt><link target="https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json"/></tt></td>
-<td id="_e9b21363-42fe-5c15-6719-af1c69534827" valign="middle" align="left"><tt><link target="https://github.com/zarr-conventions/proj/blob/v1.0/README.md"/></tt></td>
-</tr><tr id="_fe672e61-fc46-76f3-8979-6ce8dcf768a5"><td id="_aa2de8c2-469c-4892-990c-f19ec9014d99" valign="middle" align="left">spatial</td>
-<td id="_ec00da70-146f-273c-bf92-794798c90aa0" valign="middle" align="left"><tt>689b58e2-cf7b-45e0-9fff-9cfc0883d6b4</tt></td>
-<td id="_e1b7d66f-9e11-28b5-5478-3d570dad570f" valign="middle" align="left"><tt><link target="https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json"/></tt></td>
-<td id="_fcc045b2-e39d-4570-0d9e-9b02b472ea44" valign="middle" align="left"><tt><link target="https://github.com/zarr-conventions/spatial/blob/v1.0/README.md"/></tt></td>
-</tr><tr id="_f29e1222-1970-27fe-0c06-d265c49f175a"><td id="_5469463e-7fbe-7042-77db-e624b364711b" valign="middle" align="left">multiscales</td>
-<td id="_b60f4571-baa9-b54c-a988-1cfb1096f4c1" valign="middle" align="left"><tt>d35379db-88df-4056-af3a-620245f8e347</tt></td>
-<td id="_717eee2e-4638-556f-6dd2-a6a3eceffb60" valign="middle" align="left"><tt><link target="https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json"/></tt></td>
-<td id="_3ac2f041-8af0-2957-088e-6ef295d64a90" valign="middle" align="left"><tt><link target="https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md"/></tt></td>
+<tbody><tr id="_9f8c789f-759c-4e61-c9a9-934de633db65"><td id="_372baf94-22f7-8014-e910-6eaada3e4e50" valign="middle" align="left">proj</td>
+<td id="_e9636778-66c0-c51b-1e5e-61924de15cb9" valign="middle" align="left"><tt>f17cb550-5864-4468-aeb7-f3180cfb622f</tt></td>
+<td id="_e8fe982c-1206-07cb-d249-ff39d7595a2a" valign="middle" align="left"><tt><link target="https://zarr-conventions.github.io/proj/v1.0/schema.json"/></tt></td>
+<td id="_f54bf5ed-400a-85ad-2561-0d742f46adf8" valign="middle" align="left"><tt><link target="https://zarr-conventions.github.io/proj/v1.0/"/></tt></td>
+</tr><tr id="_95a8e961-5470-96b1-8bab-d769d0cd3794"><td id="_bad26bdb-44ae-9560-da59-cafa67011391" valign="middle" align="left">spatial</td>
+<td id="_c9813bcb-770b-f228-a625-a5a9e51d0fba" valign="middle" align="left"><tt>689b58e2-cf7b-45e0-9fff-9cfc0883d6b4</tt></td>
+<td id="_04a18740-a716-11ec-7212-6144b7672c8c" valign="middle" align="left"><tt><link target="https://zarr-conventions.github.io/spatial/v1.0/schema.json"/></tt></td>
+<td id="_388e40f3-880d-dc10-cb1f-41b064448198" valign="middle" align="left"><tt><link target="https://zarr-conventions.github.io/spatial/v1.0/"/></tt></td>
+</tr><tr id="_08fa117f-b8a6-6a4e-89fb-5876f3ce6aa0"><td id="_0e78e332-2360-fdea-ae7f-363fe8b09f29" valign="middle" align="left">multiscales</td>
+<td id="_b18990c2-02db-8a7e-d51d-fb006ad06611" valign="middle" align="left"><tt>d35379db-88df-4056-af3a-620245f8e347</tt></td>
+<td id="_fd64aba4-a9fa-b947-2948-d16e65b758e1" valign="middle" align="left"><tt><link target="https://zarr-conventions.github.io/multiscales/v1.0/schema.json"/></tt></td>
+<td id="_03f36427-1ba0-8585-65a0-1742e97368e5" valign="middle" align="left"><tt><link target="https://zarr-conventions.github.io/multiscales/v1.0/"/></tt></td>
 </tr></tbody>
-<note id="_18ce00f1-9c72-342d-dbb5-bc9cace6bfd3"><p id="_b7140a58-cfee-c52c-b8af-4e3196f2eb1e">The tags are planned for December 2026, after the SWG meeting of 10 December. The URLs of <xref target="table-convention-identifiers"/> resolve from that date.</p>
+<note id="_72e730c2-643a-b4ab-19f9-f67f375c0a5f"><p id="_b7278517-1746-2ab7-413e-578dcb6c9654">The <tt>v1.0</tt> tags of the three Zarr Conventions are planned for 8 January 2027. The URLs of <xref target="table-convention-identifiers"/> resolve from that date.</p>
 </note></table>
 
 
 </clause>
 
-<clause id="_3fcde772-28b2-7bea-a5af-15aa3663485d" obligation="normative">
-<title id="_55958e67-8144-d7e1-d1e2-965f80a608fa">Requirement keywords</title>
-<p id="_243e6a2d-e465-4181-b8cc-9cb5988b4a05">This Standard uses the keywords SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY as described in OGC Policy Directive 49.</p>
+<clause id="_3fbb69f1-8f6d-69f9-3059-096ff54ae723" obligation="normative">
+<title id="_0beb6570-3dea-52ae-32af-64e937ad04fc">Requirement keywords</title>
+<p id="_37a42d09-5808-650d-cb54-3e6834ab883a">This Standard uses the keywords SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY as described in OGC Policy Directive 49.</p>
 
-<p id="_44050837-9cae-8068-d1c0-763cfceaf850">The convention texts use the keywords MUST, MUST NOT, SHOULD, SHOULD NOT and MAY as described in RFC 2119. In this Standard, MUST in a convention text has the same meaning as SHALL, and MUST NOT has the same meaning as SHALL NOT.</p>
+<p id="_f3ff1cf7-709b-5b0b-1e0d-94538b34aded">The texts of the Zarr Conventions use the keywords MUST, MUST NOT, SHOULD, SHOULD NOT and MAY as described in <eref type="inline" bibitemid="rfc2119" citeas="IETF RFC 2119"/>. In this Standard, MUST in the text of a Zarr Convention has the same meaning as SHALL, and MUST NOT has the same meaning as SHALL NOT.</p>
 </clause>
 </clause>
 
