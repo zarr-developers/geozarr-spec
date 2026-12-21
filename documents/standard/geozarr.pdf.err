@@ -1,8 +1,8 @@
-The contents of fo:inline line 1 exceed the available area in the inline-progression direction by 474 millipoints. (See position 393:537)
+The contents of fo:inline line 1 exceed the available area in the inline-progression direction by 474 millipoints. (See position 397:537)
 Please check the PDF and if necessary, report this issue at the following link: https://github.com/metanorma/mn-native-pdf/issues/new, and attach the XSL-FO file or fragment: '/__w/geozarr-spec/geozarr-spec/_site/documents/standard/geozarr.pdf.fo.xml'.
-The contents of fo:inline line 1 exceed the available area in the inline-progression direction by 474 millipoints. (See position 399:573)
+The contents of fo:inline line 1 exceed the available area in the inline-progression direction by 474 millipoints. (See position 403:573)
 Please check the PDF and if necessary, report this issue at the following link: https://github.com/metanorma/mn-native-pdf/issues/new, and attach the XSL-FO file or fragment: '/__w/geozarr-spec/geozarr-spec/_site/documents/standard/geozarr.pdf.fo.xml'.
-The contents of fo:inline line 1 exceed the available area in the inline-progression direction by 474 millipoints. (See position 405:570)
+The contents of fo:inline line 1 exceed the available area in the inline-progression direction by 474 millipoints. (See position 409:570)
 Please check the PDF and if necessary, report this issue at the following link: https://github.com/metanorma/mn-native-pdf/issues/new, and attach the XSL-FO file or fragment: '/__w/geozarr-spec/geozarr-spec/_site/documents/standard/geozarr.pdf.fo.xml'.
 Page #3: Font "Fira Code,normal,700" not found. Substituting with "Fira Code,normal,400".
 WARNING: Font file '/github/home/.metanorma/fonts/Lato-Regular.ttf' (font family 'Lato', style 'normal', weight 'normal/400') doesn't exist. Replaced by 'NotoSans-Regular' (/github/home/.metanorma/fonts/NotoSans-Regular.ttf).
