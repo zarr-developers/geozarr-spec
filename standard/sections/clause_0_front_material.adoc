@@ -15,10 +15,10 @@ if that array has an X and a Y spatial dimension, a relationship between its ind
 
 This document is the OGC Standard for version 1.0 of GeoZarr.
 GeoZarr is developed in the open by the GeoZarr community and the OGC GeoZarr Standards Working Group at https://github.com/zarr-developers/geozarr-spec.
-GeoZarr builds on version 3 of the Zarr Core Specification, which is available at https://zarr-specs.readthedocs.io/en/latest/v3/core/index.html.
+GeoZarr builds on version 3 of the Zarr Core Specification (<<zarr-core>>).
 
 GeoZarr also builds on Zarr Conventions.
-A Zarr Convention is a documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose, as defined by version 1 of the Zarr Conventions Specification, which is available at https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md.
+A Zarr Convention is a documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose, as defined by version 1 of the Zarr Conventions Specification (<<zarr-conventions-spec>>).
 GeoZarr 1.0 refers to three Zarr Conventions, `proj`, `spatial` and `multiscales`, each at version 1.0.
 <<table-convention-identifiers>> gives the identifier, specification and JSON Schema of each.
 
