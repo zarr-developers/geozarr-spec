@@ -3,7 +3,7 @@
 ====
 [%metadata]
 identifier:: http://www.opengis.net/spec/geozarr/1.0/req/dataset
-subject:: Zarr hierarchy (a Zarr store, or a group in a Zarr store with all its descendants)
+subject:: Zarr hierarchy
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/core
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/proj
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/spatial
