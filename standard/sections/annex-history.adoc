@@ -1,0 +1,8 @@
+== Revision History
+
+.Revision history
+[width="90%",options="header"]
+|===
+|Date |Release |Editor |Primary clauses modified |Description
+|To be completed |1.0 draft |GeoZarr SWG |all |Initial version
+|===

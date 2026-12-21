@@ -1,4 +1,4 @@
-== GeoZarr dataset
+== Requirements Class "GeoZarr dataset"
 
 The GeoZarr dataset requirements class defines the minimum for a GeoZarr dataset: a hierarchy that conforms to the Core requirements class and that has at least one array with a coordinate reference system.
 

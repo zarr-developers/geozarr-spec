@@ -1,0 +1,8 @@
+[bibliography]
+[[Bibliography]]
+== Bibliography
+
+////
+Skeleton. Informative references only (documents that no requirement depends on).
+Entry form: * [[[anchor,Label]]], Author: Title. URL
+////

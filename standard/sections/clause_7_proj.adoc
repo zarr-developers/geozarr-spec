@@ -1,4 +1,4 @@
-== Proj
+== Requirements Class "Proj"
 
 The Proj requirements class defines an array that identifies a coordinate reference system (CRS). The CRS is given with the Zarr convention `proj`, on the array or on its parent group.
 
