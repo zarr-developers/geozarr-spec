@@ -1,31 +1,30 @@
-////
-Skeleton. The text of each part is added in its own pull request.
-Order and headings follow the OGC Standard template (opengeospatial/templates, standard/template).
-////
-
 [abstract]
 == Abstract
 
-////
-One paragraph: what Zarr is, what GeoZarr specifies, and the requirements classes of this Standard.
-////
-
-_To be added._
+Zarr is an open, community-developed data format for storing chunked, compressed, n-dimensional arrays.
+GeoZarr specifies how geospatial data is stored in Zarr.
+This Standard defines the requirements that a Zarr hierarchy has to meet to conform to GeoZarr 1.0, organized into five requirements classes:
+Core, which applies to every GeoZarr hierarchy and requires it to declare the Zarr Conventions it uses;
+Proj, which specifies how to record a Coordinate Reference System (CRS) associated with one or more arrays;
+Spatial, which specifies how to record the relationship between array indices and spatial coordinates using an affine transformation;
+Multiscales, which specifies how to record the relationship between multiple groups or arrays representing the same data at different resolutions (often called overviews or pyramids);
+and GeoZarr dataset, which sets the minimum requirements for a GeoZarr dataset as at least one array with a CRS and,
+if that array has an X and a Y spatial dimension, a relationship between its indices and spatial coordinates.
 
 == Preface
 
-////
-Where the Standard comes from and how it relates to the Zarr conventions that it refers to.
-Metanorma adds the OGC patent declaration after the preface; do not repeat it here.
-////
+This document is the OGC Standard for version 1.0 of GeoZarr.
+GeoZarr is developed in the open by the GeoZarr community and the OGC GeoZarr Standards Working Group at https://github.com/zarr-developers/geozarr-spec.
+GeoZarr builds on version 3 of the Zarr Core Specification (<<zarr-core>>).
 
-_To be added._
+GeoZarr also builds on Zarr Conventions.
+A Zarr Convention is a documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose, as defined by version 1 of the Zarr Conventions Specification (<<zarr-conventions-spec>>).
+GeoZarr 1.0 refers to three Zarr Conventions, `proj`, `spatial` and `multiscales`, each at version 1.0.
+<<table-convention-identifiers>> gives the identifier, specification and JSON Schema of each.
 
-////
-Security considerations: Metanorma adds "No security considerations have been made for this
-document." when this part is absent. Add a "== Security considerations" clause here only if
-the SWG has considerations to state.
-////
+This Standard does not repeat the normative text of these Zarr Conventions.
+Instead, readers use their specifications and schemas to apply this Standard.
+This Standard defines requirements classes that refer to the Zarr Conventions, abstract tests for the requirements, and an annex with evidence of implementation.
 
 == Submitters
 
