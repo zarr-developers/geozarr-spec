@@ -1,10 +1,20 @@
 # GeoZarr Specification
 
-GeoZarr defines geospatial conventions for storing multidimensional georeferenced grids using the Zarr format. The work now focuses on concrete and thematic Zarr conventions that address specific community needs. Each convention provides a clear and self-contained extension for a defined topic and supports practical adoption.
+GeoZarr specifies how geospatial data is stored in Zarr, an open, community-developed data format for storing chunked, compressed, n-dimensional arrays.
 
-A [Zarr convention](https://github.com/zarr-conventions/zarr-conventions-spec) describes how to encode a given domain or structure in Zarr. It specifies required attributes, metadata structures, and rules that enable consistent interpretation by tools and users.
+GeoZarr builds on version 3 of the Zarr Core Specification and on Zarr Conventions. A [Zarr Convention](https://github.com/zarr-conventions/zarr-conventions-spec) is a documented way of structuring and describing Zarr data through metadata for a particular domain, application or purpose.
 
-The GeoZarr specification will be produced once a set of mature conventions forms a coherent and recommended suite.
+The OGC GeoZarr Standard is developed in the open by the GeoZarr community and the OGC GeoZarr Standards Working Group (SWG). GeoZarr 1.0 refers to three Zarr Conventions, `proj`, `spatial` and `multiscales`, each at version 1.0. The Standard does not repeat the normative text of these Zarr Conventions. It defines requirements classes that refer to them, abstract tests for the requirements, and an annex with evidence of implementation.
+
+## Draft Standard
+
+The Editor's draft of the OGC GeoZarr Standard is published at [https://zarr.dev/geozarr-spec/](https://zarr.dev/geozarr-spec/). It is built from the `standard/` folder of this repository and follows the `main` branch.
+
+The text of version 1.0 was frozen for review on 22 December 2026. Comments and objections are welcome until 5 January 2027. The SWG decides on them at its meeting on 7 January, the agreed changes are made by 12 January, and the SWG vote opens on that text on 12 January.
+
+Feedback is welcome as [GitHub issues](https://github.com/zarr-developers/geozarr-spec/issues). OGC members can also post on the [Agora portal](https://agora.ogc.org/c/overview-716766), which requires an OGC login.
+
+Content in this repository is licensed CC BY 4.0. The compiled Standard will be published by OGC under the OGC document licence and Intellectual Property Rights policy. Please comment or suggest text only if you are comfortable with your contribution being used on those terms.
 
 ## Contributing
 
@@ -12,36 +22,36 @@ Contribution guidelines are available in the repository’s contributing documen
 
 ## Roadmap
 
-The draft roadmap is available at [geozarr.org](https://geozarr.org).
+The roadmap for version 1.0 is available at [geozarr.org/roadmap](https://geozarr.org/roadmap).
 
 ## Conventions
 
-The following conventions are developed or supported:
+GeoZarr 1.0 refers to the following Zarr Conventions:
 
-* **Multiscales Convention** – support for pyramidal map overviews and multidimensional multiscale structures.
-  Repository: [https://github.com/zarr-conventions/multiscales](https://github.com/zarr-conventions/multiscales)
-* **Geospatial Projection Convention** - defines properties that encode datum and coordinate reference system (CRS) information for geospatial data
+* **`proj`** – how to record a Coordinate Reference System (CRS) associated with one or more arrays.
   Repository: [https://github.com/zarr-conventions/proj](https://github.com/zarr-conventions/proj)
-* **Spatial Convention** - describes the relationship between positional indexes and spatial coordinates (e.g., affine transformations). May be developed to support explicit coordinates and ground control points (GCPs)
+* **`spatial`** – how to record the relationship between array indices and spatial coordinates using an affine transformation.
   Repository: [https://github.com/zarr-conventions/spatial](https://github.com/zarr-conventions/spatial)
+* **`multiscales`** – how to record the relationship between multiple groups or arrays representing the same data at different resolutions (often called overviews or pyramids).
+  Repository: [https://github.com/zarr-conventions/multiscales](https://github.com/zarr-conventions/multiscales)
 
-Additional conventions under consideration include:
+GeoZarr 1.0 does not cover georeferencing by explicit coordinates or discrete global grid systems. Conventions under consideration for later versions include:
 
-* CF in Zarr (repository and structure TBD)
+* explicit coordinates (see [#138](https://github.com/zarr-developers/geozarr-spec/issues/138))
 * DGGS in Zarr (see [https://github.com/zarr-conventions/dggs](https://github.com/zarr-conventions/dggs) to participate in development)
-* TileMatrixSet (repository and structure TBD)
+* CF in Zarr
+* TileMatrixSet
 
 ## Meetings Information
 
-The GeoZarr SWG meets monthly. Agendas and meeting notes are available at:
-[https://hackmd.io/team/geozarr/folders/bMJiJHjvbga0Ce5YaR6oq?nav=overview](https://hackmd.io/team/geozarr/folders/bMJiJHjvbga0Ce5YaR6oq?nav=overview)
+Meeting dates, how to join, and minutes are available at [geozarr.org/get-involved](https://geozarr.org/get-involved) and [geozarr.org/minutes](https://geozarr.org/minutes/).
 
 To receive updates and participate, join the Google group:
-[https://groups.google.com/u/2/g/geozarr](https://groups.google.com/u/2/g/geozarr)
+[https://groups.google.com/g/geozarr](https://groups.google.com/g/geozarr)
 
 ## Documents and Resources
 
-Specification draft: `geozarr-spec.md`
+SWG charter: [geozarr_swg_charter_2026.md](geozarr_swg_charter_2026.md)
 
 Background material and conceptual references:
 
@@ -67,6 +77,7 @@ OpenLayers extension prototype: https://github.com/spacebel/geozarr-openlayers
 ## License
 
 Content is provided under the CC BY 4.0 licence. Attribution is required.
+
 [http://creativecommons.org/licenses/by/4.0/](http://creativecommons.org/licenses/by/4.0/)
 
 GeoZarr was created initially by Spacebel for the European Space Agency under the GSTP programme.
