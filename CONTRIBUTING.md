@@ -118,8 +118,6 @@ Qualifying implementations are tracked in the [implementation matrix](https://ge
 
 ## 7. Versioning and releases
 
-## 7. Versioning and releases
-
 ### 7.1 How conventions are versioned
 
 Each constituent convention (proj, spatial, multiscales, and any future GeoZarr
@@ -184,21 +182,57 @@ example, a snapshot on a project-controlled domain, a Zenodo DOI, or Software
 Heritage), and the conventions registry maintains the permanent UUID → versions
 mapping as the layer of last resort.
 
-### 7.4 Out of scope (tracked in [#102](https://github.com/zarr-developers/geozarr-spec/issues/102))
+### 7.4 Version numbers and compatibility
 
-- The version-numbering scheme for conventions and for GeoZarr (integer vs.
-  `major.minor` vs. Semantic Versioning), including reader/writer compatibility
-  rules such as tolerance of unrecognized members. This is framework-level
-  policy and should be defined once in
-  [zarr-conventions-spec](https://github.com/zarr-conventions/zarr-conventions-spec)
-  (see
-  [zarr-conventions-spec#29](https://github.com/zarr-conventions/zarr-conventions-spec/issues/29))
-  so that validators and tooling resolve versions uniformly across all
-  conventions, rather than per convention or in this document.
-- How the GeoZarr specification references and versions against its constituent
-  conventions (follow-up PR).
-- The release gate for a stable GeoZarr release and its sequencing with the OGC
-  process (follow-up PR).
+The questions that this section used to list as out of scope were settled in
+[#102](https://github.com/zarr-developers/geozarr-spec/issues/102) and in the
+conventions themselves.
+
+- A convention is released with a git tag of the form `vMAJOR.MINOR`, for
+  example `v1.0`. There is no patch number.
+- From `v1.0`, a convention follows the compatibility rules of
+  [Semantic Versioning](https://semver.org/): data that is valid for `v1.0`
+  stays valid, with the same meaning, for each later `v1.x` version, and a
+  change that makes valid data invalid or changes its meaning needs a new major
+  version. The `v0.x` versions are pre-stable.
+- The rules are stated in each convention, in a section called "Versioning and
+  Compatibility", and the convention is the source of truth for them. This
+  document does not repeat them. See the sections of
+  [proj](https://github.com/zarr-conventions/proj#versioning-and-compatibility),
+  [spatial](https://github.com/zarr-conventions/spatial#versioning-and-compatibility)
+  and
+  [multiscales](https://github.com/zarr-conventions/multiscales#versioning-and-compatibility).
+- A convention that is proposed for GeoZarr is expected to have the same
+  section before it reaches Candidate maturity
+  ([§6](#6-implementation-criteria-for-candidate-maturity)).
+- The Zarr Conventions Specification may later define versioning rules that
+  apply to all conventions
+  ([zarr-conventions-spec#29](https://github.com/zarr-conventions/zarr-conventions-spec/issues/29)).
+  Until it does, the rules of each convention apply.
+
+### 7.5 How the GeoZarr Standard refers to conventions
+
+- The GeoZarr Standard refers to each convention at one released version. It
+  does not repeat the text of the convention. GeoZarr 1.0 refers to `proj`,
+  `spatial` and `multiscales` at `v1.0`.
+- Clause 5 of the Standard lists, for each convention, the `uuid`, the
+  `schema_url` and the `spec_url` of that version.
+- From `v1.0`, each released version of these conventions is published at
+  `https://zarr-conventions.github.io/<name>/<version>/`, with its JSON Schema
+  at `https://zarr-conventions.github.io/<name>/<version>/schema.json`
+  ([#152](https://github.com/zarr-developers/geozarr-spec/issues/152)).
+- A new version of a convention does not change what a published version of the
+  Standard refers to. The SWG decides when a later version of the Standard
+  refers to a later version of a convention.
+- Changes to a convention are proposed in the repository of that convention,
+  not in the Standard.
+
+### 7.6 Releases of the GeoZarr Standard
+
+The steps and dates for a release of the Standard, from the text freeze to the
+SWG vote and the OGC review, are on the [roadmap](https://geozarr.org/roadmap).
+Approval and publication of the Standard follow the OGC Technical Committee
+Policies and Procedures.
 
 ## 8. Roadmap
 
