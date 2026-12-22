@@ -5,7 +5,7 @@
 identifier:: http://www.opengis.net/spec/geozarr/1.0/req/multiscales
 subject:: Zarr group
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/core
-dependency:: Zarr convention `multiscales`, tag `v1.0` (https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md)
+dependency:: Zarr convention `multiscales`, tag `v1.0` (https://zarr-conventions.github.io/multiscales/v1.0/)
 requirement:: /req/multiscales/layout
 requirement:: /req/multiscales/assets
 requirement:: /req/multiscales/schema
