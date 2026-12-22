@@ -1,6 +1,7 @@
 == Examples
 
-The examples in this annex are `zarr.json` documents. They come from the examples of the `spatial` convention, with the identifiers of the tag `v1.0`.
+The examples in this annex are `zarr.json` documents.
+They come from the examples of the `spatial` convention, with the identifiers that <<table-convention-identifiers>> gives for version 1.0.
 
 === Array with a coordinate reference system and a transform
 
@@ -18,15 +19,15 @@ This array conforms to the requirements classes "Proj" and "Spatial". A hierarch
   "attributes": {
     "zarr_conventions": [
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/proj/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/proj/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/proj/v1.0/",
         "uuid": "f17cb550-5864-4468-aeb7-f3180cfb622f",
         "name": "proj",
         "description": "Coordinate reference system information for geospatial data"
       },
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/spatial/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/spatial/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/spatial/v1.0/",
         "uuid": "689b58e2-cf7b-45e0-9fff-9cfc0883d6b4",
         "name": "spatial",
         "description": "Spatial coordinate information"
@@ -67,22 +68,22 @@ This group conforms to the requirements class "Multiscales". It also declares th
   "attributes": {
     "zarr_conventions": [
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/multiscales/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/multiscales/v1.0/",
         "uuid": "d35379db-88df-4056-af3a-620245f8e347",
         "name": "multiscales",
         "description": "Multiscale layout of zarr datasets"
       },
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/proj/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/proj/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/proj/v1.0/",
         "uuid": "f17cb550-5864-4468-aeb7-f3180cfb622f",
         "name": "proj",
         "description": "Coordinate reference system information for geospatial data"
       },
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/spatial/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/spatial/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/spatial/v1.0/",
         "uuid": "689b58e2-cf7b-45e0-9fff-9cfc0883d6b4",
         "name": "spatial",
         "description": "Spatial coordinate information"
