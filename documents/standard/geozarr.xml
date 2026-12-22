@@ -520,9 +520,9 @@
 </note>
 </clause>
 
-<clause id="_8f879ddb-f772-5169-8742-172bc68329a3" obligation="normative">
+<clause id="_97c4473e-79e3-2eab-f52c-c489ac1dc6f0" obligation="normative">
 <title id="_de1a1b02-1736-f100-ac0a-cd8efcc762f8">Media types</title>
-<p id="_acaf8233-3fbc-a3cb-288b-23a36dc37bcc"><em>To be added.</em></p>
+<p id="_195a977b-1d2f-b0d2-25de-fe62af55a692">This Standard does not define a media type. No media type is registered for Zarr, and a Zarr hierarchy is a set of metadata documents and chunks, not a single file. The  <tt>zarr.json</tt> metadata documents in a hierarchy are JSON documents.</p>
 </clause>
 
 
@@ -918,9 +918,9 @@
 <title id="_bf50c9f6-1130-14ec-0a83-c3a61eb6f44d">Public data</title>
 <p id="_7b3106b4-c3ce-f720-5561-799e3acb17ce">The EOPF Explorer catalogue (<link target="https://api.explorer.eopf.copernicus.eu/stac"/>) serves Sentinel-2 L2A products as Zarr version 3 with the three conventions.</p>
 </clause>
-</annex><annex id="_60b9702a-b471-2c5d-9dd6-d43d9cb1d4aa" obligation="informative">
+</annex><annex id="_e22f49c2-7f9e-d30e-57d6-1042185a4076" obligation="informative">
 <title id="_5cc20adb-4acd-dd97-512c-db200c11b630">Revision History</title>
-<table id="_7473f22f-1a1a-3718-c6a7-f601de6956f4" width="90%">
+<table id="_9931e3e4-8b9a-dd4c-341a-393d8a1869e7" width="90%">
 <name id="_5018f642-99aa-d704-9911-645f671b957a">Revision history</name>
 <thead><tr id="_589c5cd8-6554-2716-d925-303ae5fadc66"><th id="_8872c3b5-9b0e-c8d1-4da4-289d5235021c" valign="middle" align="left">Date</th>
 <th id="_89b28351-1440-e8d0-8c77-5bed1b759276" valign="middle" align="left">Release</th>
@@ -928,11 +928,11 @@
 <th id="_79fcf1bf-d48a-28f5-7cb4-9526e98f1d5f" valign="middle" align="left">Primary clauses modified</th>
 <th id="_669810c6-a922-1c57-3d48-043b852059e3" valign="middle" align="left">Description</th>
 </tr></thead>
-<tbody><tr id="_53bc2171-c865-618b-65a4-c0e2c489a891"><td id="_ca2cad7f-e113-90e6-3e39-790dea676d6e" valign="middle" align="left">To be completed</td>
+<tbody><tr id="_6dc1f30e-7083-4349-01ad-303e9c6d749d"><td id="_6879e3dd-e09e-c109-ed08-eb43b3276856" valign="middle" align="left">2026-12-22</td>
 <td id="_b0678a72-d8f9-dadf-9d54-afaa3661b797" valign="middle" align="left">1.0 draft</td>
 <td id="_13b2897d-aed7-fce2-36e0-7927e4abe0f9" valign="middle" align="left">GeoZarr SWG</td>
 <td id="_6f2622f4-697d-4f52-c7c6-7dd3010e0e27" valign="middle" align="left">all</td>
-<td id="_6fd06490-232b-09d3-fa9e-127934ed64db" valign="middle" align="left">Initial version</td>
+<td id="_8df72bf8-60d6-188c-aaa6-6d58f8949b60" valign="middle" align="left">Draft frozen for review by the GeoZarr SWG</td>
 </tr></tbody>
 </table>
 </annex><bibliography><references id="_32b2efc9-4aa1-f5e9-a02e-1e0c3fe239b5" normative="true" obligation="informative">
