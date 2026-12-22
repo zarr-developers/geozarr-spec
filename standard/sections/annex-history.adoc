@@ -4,5 +4,5 @@
 [width="90%",options="header"]
 |===
 |Date |Release |Editor |Primary clauses modified |Description
-|To be completed |1.0 draft |GeoZarr SWG |all |Initial version
+|2026-12-22 |1.0 draft |GeoZarr SWG |all |Draft frozen for review by the GeoZarr SWG
 |===
