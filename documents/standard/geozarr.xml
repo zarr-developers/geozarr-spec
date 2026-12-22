@@ -637,15 +637,15 @@
 <component exclude="false" class="step"><p id="_b9510c5e-6b38-e4f2-a914-aebd182e5145">Verify that at least one of these arrays has fewer than two dimensions, or passes the abstract tests of the conformance class “Spatial”.</p>
 </component></component></requirement>
 </clause>
-</annex><annex id="_fe6473c8-b2bf-d5fb-44d8-4a26e950c184" obligation="informative">
+</annex><annex id="_3a496099-9463-3772-c82a-513b9d0287c9" obligation="informative">
 <title id="_5facef73-0a7c-aa43-ce47-3e5719c52a06">Examples</title>
-<p id="_8d6eed42-81d5-f830-9f28-849ee349e0b4">The examples in this annex are <tt>zarr.json</tt> documents. They come from the examples of the <tt>spatial</tt> convention, with the identifiers of the tag <tt>v1.0</tt>.</p>
+<p id="_92624aa1-386a-f19b-08ef-71c19cf2f504">The examples in this annex are <tt>zarr.json</tt> documents. They come from the examples of the  <tt>spatial</tt> convention, with the identifiers that <xref target="table-convention-identifiers"/> gives for version 1.0.</p>
 
-<clause id="_d19f60b9-ad3c-ae54-413f-d1fce4de8b95" obligation="informative">
+<clause id="_156547e8-6783-9675-971b-21818a155df1" obligation="informative">
 <title id="_c30584f1-bb4c-5ad4-baaf-b5c2e135add4">Array with a coordinate reference system and a transform</title>
 <p id="_0fc8a725-b56f-e6cf-3d95-25286ad83ae6">This array conforms to the requirements classes “Proj” and “Spatial”. A hierarchy that contains it and that conforms to the requirements class “Core” is a GeoZarr dataset.</p>
 
-<sourcecode id="_13e54e7d-cb59-aa9b-49ab-466055261efb" lang="json"><body>{
+<sourcecode id="_45da8d53-37a7-f11a-f6df-ca8af45b2d66" lang="json"><body>{
   "zarr_format": 3,
   "node_type": "array",
   "dimension_names": [
@@ -655,15 +655,15 @@
   "attributes": {
     "zarr_conventions": [
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/proj/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/proj/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/proj/v1.0/",
         "uuid": "f17cb550-5864-4468-aeb7-f3180cfb622f",
         "name": "proj",
         "description": "Coordinate reference system information for geospatial data"
       },
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/spatial/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/spatial/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/spatial/v1.0/",
         "uuid": "689b58e2-cf7b-45e0-9fff-9cfc0883d6b4",
         "name": "spatial",
         "description": "Spatial coordinate information"
@@ -693,32 +693,32 @@
 
 </clause>
 
-<clause id="_772c4ca5-8ee4-5983-b166-520845a36663" obligation="informative">
+<clause id="_1cfad309-4a13-dd03-2f80-8a5a77506f5f" obligation="informative">
 <title id="_09748d95-af81-1b78-4b6a-2816fc934fdc">Group with resolution levels</title>
 <p id="_fd98489a-1eb3-4121-42df-673f96be45f5">This group conforms to the requirements class “Multiscales”. It also declares the <tt>proj</tt> and <tt>spatial</tt> conventions: the coordinate reference system is on the group, and each item of the <tt>layout</tt> has its <tt>spatial:transform</tt>.</p>
 
-<sourcecode id="_41b2f4a8-fe1d-c742-0d9f-372eeaab70fb" lang="json"><body>{
+<sourcecode id="_1c67ca21-d0cf-1c6a-df13-8d19643bb910" lang="json"><body>{
   "zarr_format": 3,
   "node_type": "group",
   "attributes": {
     "zarr_conventions": [
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/multiscales/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/multiscales/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/multiscales/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/multiscales/v1.0/",
         "uuid": "d35379db-88df-4056-af3a-620245f8e347",
         "name": "multiscales",
         "description": "Multiscale layout of zarr datasets"
       },
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/proj/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/proj/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/proj/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/proj/v1.0/",
         "uuid": "f17cb550-5864-4468-aeb7-f3180cfb622f",
         "name": "proj",
         "description": "Coordinate reference system information for geospatial data"
       },
       {
-        "schema_url": "https://raw.githubusercontent.com/zarr-conventions/spatial/refs/tags/v1.0/schema.json",
-        "spec_url": "https://github.com/zarr-conventions/spatial/blob/v1.0/README.md",
+        "schema_url": "https://zarr-conventions.github.io/spatial/v1.0/schema.json",
+        "spec_url": "https://zarr-conventions.github.io/spatial/v1.0/",
         "uuid": "689b58e2-cf7b-45e0-9fff-9cfc0883d6b4",
         "name": "spatial",
         "description": "Spatial coordinate information"
@@ -935,15 +935,15 @@
 <td id="_6fd06490-232b-09d3-fa9e-127934ed64db" valign="middle" align="left">Initial version</td>
 </tr></tbody>
 </table>
-</annex><bibliography><references id="_54bb8610-380e-341c-1536-4af37765f670" normative="true" obligation="informative">
+</annex><bibliography><references id="_32b2efc9-4aa1-f5e9-a02e-1e0c3fe239b5" normative="true" obligation="informative">
 <title id="_270c5ee6-077e-f285-ff95-287984a30140">Normative references</title><p id="_49996d2b-65c1-916b-9bbf-42b933aa0025">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
 <bibitem anchor="zarr-core" id="_90ba2e62-f872-5c3f-30ee-98187d22e170"><formattedref format="application/x-isodoc+xml">Zarr Format Working Group: Zarr core specification, version 3.1 (2025). <link target="https://zarr-specs.readthedocs.io/en/latest/v3/core/"/></formattedref><docidentifier>Zarr Core Specification 3</docidentifier><docnumber>3</docnumber><language>en</language><script>Latn</script></bibitem>
 <bibitem anchor="zarr-conventions-spec" id="_2c64d626-9524-8e10-5554-7afc86f7f058"><formattedref format="application/x-isodoc+xml">Zarr Conventions Core Developer Group: Zarr Conventions Specification, version 1 (2025). <link target="https://github.com/zarr-conventions/zarr-conventions-spec/blob/v1/README.md"/></formattedref><docidentifier>Zarr Conventions Specification 1</docidentifier><docnumber>1</docnumber><language>en</language><script>Latn</script></bibitem>
 <bibitem anchor="zc-proj" id="_2c03e220-f01b-304e-859a-c64471bcde35"><formattedref format="application/x-isodoc+xml"><tt>proj</tt> contributors: Geospatial projection convention for Zarr (<tt>proj</tt>), version 1.0, specification and JSON Schema (2027). <link target="https://zarr-conventions.github.io/proj/v1.0/"/> and <link target="https://zarr-conventions.github.io/proj/v1.0/schema.json"/></formattedref><docidentifier>Zarr Convention proj 1.0</docidentifier><docnumber>1.0</docnumber><language>en</language><script>Latn</script></bibitem>
 <bibitem anchor="zc-spatial" id="_3a572c74-e0cf-e43f-7cd6-bc604ad8d28d"><formattedref format="application/x-isodoc+xml"><tt>spatial</tt> contributors: Spatial convention for Zarr (<tt>spatial</tt>), version 1.0, specification and JSON Schema (2027). <link target="https://zarr-conventions.github.io/spatial/v1.0/"/> and <link target="https://zarr-conventions.github.io/spatial/v1.0/schema.json"/></formattedref><docidentifier>Zarr Convention spatial 1.0</docidentifier><docnumber>1.0</docnumber><language>en</language><script>Latn</script></bibitem>
 <bibitem anchor="zc-multiscales" id="_368ef3de-b0ff-0b5e-7841-71035801cd9c"><formattedref format="application/x-isodoc+xml"><tt>multiscales</tt> contributors: Multiscales convention for Zarr (<tt>multiscales</tt>), version 1.0, specification and JSON Schema (2027). <link target="https://zarr-conventions.github.io/multiscales/v1.0/"/> and <link target="https://zarr-conventions.github.io/multiscales/v1.0/schema.json"/></formattedref><docidentifier>Zarr Convention multiscales 1.0</docidentifier><docnumber>1.0</docnumber><language>en</language><script>Latn</script></bibitem>
-<bibitem id="_18c66ca0-ea40-94ee-0190-45474129e7bb" type="standard" schema-version="v1.5.6" anchor="rfc2119">
-  <fetched>2026-12-21</fetched>
+<bibitem id="_39a0e330-df83-0cc8-64aa-ecb21c1fc5f7" type="standard" schema-version="v1.5.6" anchor="rfc2119">
+  <fetched>2026-12-22</fetched>
   
 <title type="main">Key words for use in RFCs to Indicate Requirement Levels</title>
 
@@ -1009,9 +1009,9 @@
     <vocab>Documents</vocab>
   </keyword>
 </bibitem>
-</references><references id="_3b77f8da-07ee-1fba-5984-1d8a82feec9b" anchor="Bibliography" normative="false" obligation="informative">
-<title id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title><bibitem id="_5ac9feb1-0731-6c76-0ba9-50994967de03" type="standard" schema-version="v1.5.6" anchor="ISO19111_2019">
-  <fetched>2026-12-21</fetched>
+</references><references id="_6ceef5cc-2396-1299-643b-cee7a7d266ca" anchor="Bibliography" normative="false" obligation="informative">
+<title id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title><bibitem id="_be54bab5-a80b-0aa6-de74-2fddd7158416" type="standard" schema-version="v1.5.6" anchor="ISO19111_2019">
+  <fetched>2026-12-22</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
