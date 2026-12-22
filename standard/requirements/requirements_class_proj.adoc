@@ -5,7 +5,7 @@
 identifier:: http://www.opengis.net/spec/geozarr/1.0/req/proj
 subject:: Zarr array
 dependency:: http://www.opengis.net/spec/geozarr/1.0/req/core
-dependency:: Zarr convention `proj`, tag `v1.0` (https://github.com/zarr-conventions/proj/blob/v1.0/README.md)
+dependency:: Zarr convention `proj`, tag `v1.0` (https://zarr-conventions.github.io/proj/v1.0/)
 requirement:: /req/proj/crs
 requirement:: /req/proj/values
 requirement:: /req/proj/schema
